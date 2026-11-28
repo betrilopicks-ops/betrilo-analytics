@@ -1,10 +1,10 @@
 {
   "result": "PASS",
   "file": "E:\\Betrilo\\NBA\\outputs\\site\\nba_player_projections_latest.json",
-  "run_at": "2026-11-28T15:16:24.375825+00:00",
+  "run_at": "2026-11-28T22:46:23.217602+00:00",
   "slate_date": "2026-11-28",
   "today_et": "2026-11-28",
-  "player_count": 98,
+  "player_count": 96,
   "game_count": 5,
   "checks": {
     "1_slate_date_and_sample": {
@@ -51,42 +51,74 @@
         }
       ],
       "exempted": [],
-      "players_checked": 78,
+      "players_checked": 63,
       "players_dropped": 2
     },
     "7_integrity": {
       "passed": true,
       "issues": [],
       "players_dropped": 0,
-      "skipped_clamp_teams": 0
+      "skipped_clamp_teams": 20
     },
     "6_7_systemic_guard": {
       "passed": true,
-      "total_players": 98,
+      "total_players": 96,
       "players_dropped": 2,
-      "drop_pct": 0.02,
+      "drop_pct": 0.021,
       "threshold": 0.05
     },
     "8_plausible_projections": {
       "passed": true,
       "issues": [],
-      "rotation_count": 98,
-      "median_rotation_pts": 9.0,
+      "rotation_count": 40,
+      "median_rotation_pts": 10.0,
       "team_scores": {
-        "ORL": 105.0,
-        "WAS": 100.0,
-        "BKN": 98.0,
+        "ORL": 106.0,
+        "BKN": 96.0,
         "CHA": 96.0,
-        "IND": 103.0,
+        "IND": 108.0,
         "CHI": 110.0,
-        "OKC": 111.0,
-        "MIL": 106.0,
-        "PHI": 92.0,
+        "OKC": 101.0,
         "HOU": 99.0
       },
       "zero_pts_pct": 0.0,
-      "dropped_games": [],
-      "thin_teams": {}
+      "dropped_games": [
+        {
+          "game": "ORL@WAS",
+          "game_id": "21718204",
+          "reasons": [
+            "WAS: score=0<85"
+          ],
+          "label": "insufficient roster data"
+        },
+        {
+          "game": "OKC@MIL",
+          "game_id": "21718207",
+          "reasons": [
+            "MIL: score=0<85"
+          ],
+          "label": "insufficient roster data"
+        },
+        {
+          "game": "PHI@HOU",
+          "game_id": "21718208",
+          "reasons": [
+            "PHI: players=7<8"
+          ],
+          "label": "insufficient roster data"
+        }
+      ],
+      "thin_teams": {
+        "MIL": [
+          "score=0<85"
+        ],
+        "PHI": [
+          "players=7<8"
+        ],
+        "WAS": [
+          "score=0<85"
+        ]
+      }
     },
     "9_core_player_missing": {
       "passed": true,
@@ -95,14 +127,46 @@
     },
     "10_vegas_cal_clamp": {
       "passed": true,
-      "clamped_teams": []
+      "clamped_teams": [
+        {
+          "team": "WAS",
+          "raw_total": 88.0,
+          "calibrated_total": 105.0,
+          "scale": 1.1
+        },
+        {
+          "team": "MIL",
+          "raw_total": 77.0,
+          "calibrated_total": 94.0,
+          "scale": 1.1
+        }
+      ]
     }
   },
   "failures": [],
   "matchups_checks": {
     "slate_date_match": true,
     "game_count_before": 5,
-    "game_count_after": 5,
-    "dropped_games": []
+    "game_count_after": 2,
+    "dropped_games": [
+      {
+        "game": "ORL@WAS",
+        "reasons": [
+          "thin roster: WAS"
+        ]
+      },
+      {
+        "game": "OKC@MIL",
+        "reasons": [
+          "thin roster: MIL"
+        ]
+      },
+      {
+        "game": "PHI@HOU",
+        "reasons": [
+          "thin roster: PHI"
+        ]
+      }
+    ]
   }
 }
