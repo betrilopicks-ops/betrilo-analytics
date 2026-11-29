@@ -1,22 +1,22 @@
 {
   "result": "PASS",
   "file": "E:\\Betrilo\\NBA\\outputs\\site\\nba_player_projections_latest.json",
-  "run_at": "2026-11-28T22:46:23.217602+00:00",
-  "slate_date": "2026-11-28",
-  "today_et": "2026-11-28",
-  "player_count": 96,
-  "game_count": 5,
+  "run_at": "2026-11-29T12:05:22.848234+00:00",
+  "slate_date": "2026-11-29",
+  "today_et": "2026-11-29",
+  "player_count": 198,
+  "game_count": 10,
   "checks": {
     "1_slate_date_and_sample": {
       "passed": true,
-      "slate_date": "2026-11-28",
-      "expected_date": "2026-11-28",
+      "slate_date": "2026-11-29",
+      "expected_date": "2026-11-29",
       "is_sample": false
     },
     "2_game_count": {
       "passed": true,
-      "json_games": 5,
-      "scoreboard_games": 5
+      "json_games": 10,
+      "scoreboard_games": 10
     },
     "3_game_coverage": {
       "passed": true,
@@ -34,91 +34,54 @@
     },
     "6_prior_season_cap": {
       "passed": true,
-      "dropped": [
-        {
-          "player": "Buddy Hield",
-          "player_id": "210",
-          "proj_pts": 19.0,
-          "avg_pts": 7.5,
-          "ratio": 2.52
-        },
-        {
-          "player": "Jordan Hawkins",
-          "player_id": "56677837",
-          "proj_pts": 13.0,
-          "avg_pts": 5.1,
-          "ratio": 2.57
-        }
-      ],
+      "dropped": [],
       "exempted": [],
-      "players_checked": 63,
-      "players_dropped": 2
+      "players_checked": 159,
+      "players_dropped": 0
     },
     "7_integrity": {
       "passed": true,
       "issues": [],
       "players_dropped": 0,
-      "skipped_clamp_teams": 20
+      "skipped_clamp_teams": 0
     },
     "6_7_systemic_guard": {
       "passed": true,
-      "total_players": 96,
-      "players_dropped": 2,
-      "drop_pct": 0.021,
+      "total_players": 198,
+      "players_dropped": 0,
+      "drop_pct": 0.0,
       "threshold": 0.05
     },
     "8_plausible_projections": {
       "passed": true,
       "issues": [],
-      "rotation_count": 40,
-      "median_rotation_pts": 10.0,
+      "rotation_count": 198,
+      "median_rotation_pts": 8.0,
       "team_scores": {
-        "ORL": 106.0,
-        "BKN": 96.0,
-        "CHA": 96.0,
-        "IND": 108.0,
-        "CHI": 110.0,
-        "OKC": 101.0,
-        "HOU": 99.0
+        "MIA": 113.0,
+        "CLE": 111.0,
+        "LAL": 102.0,
+        "MEM": 105.0,
+        "BOS": 95.0,
+        "SAS": 96.0,
+        "PHX": 103.0,
+        "UTA": 108.0,
+        "ORL": 89.0,
+        "DET": 97.0,
+        "ATL": 100.0,
+        "NYK": 99.0,
+        "DEN": 103.0,
+        "TOR": 107.0,
+        "NOP": 101.0,
+        "POR": 112.0,
+        "LAC": 102.0,
+        "GSW": 101.0,
+        "MIN": 100.0,
+        "SAC": 97.0
       },
       "zero_pts_pct": 0.0,
-      "dropped_games": [
-        {
-          "game": "ORL@WAS",
-          "game_id": "21718204",
-          "reasons": [
-            "WAS: score=0<85"
-          ],
-          "label": "insufficient roster data"
-        },
-        {
-          "game": "OKC@MIL",
-          "game_id": "21718207",
-          "reasons": [
-            "MIL: score=0<85"
-          ],
-          "label": "insufficient roster data"
-        },
-        {
-          "game": "PHI@HOU",
-          "game_id": "21718208",
-          "reasons": [
-            "PHI: players=7<8"
-          ],
-          "label": "insufficient roster data"
-        }
-      ],
-      "thin_teams": {
-        "MIL": [
-          "score=0<85"
-        ],
-        "PHI": [
-          "players=7<8"
-        ],
-        "WAS": [
-          "score=0<85"
-        ]
-      }
+      "dropped_games": [],
+      "thin_teams": {}
     },
     "9_core_player_missing": {
       "passed": true,
@@ -127,46 +90,14 @@
     },
     "10_vegas_cal_clamp": {
       "passed": true,
-      "clamped_teams": [
-        {
-          "team": "WAS",
-          "raw_total": 88.0,
-          "calibrated_total": 105.0,
-          "scale": 1.1
-        },
-        {
-          "team": "MIL",
-          "raw_total": 77.0,
-          "calibrated_total": 94.0,
-          "scale": 1.1
-        }
-      ]
+      "clamped_teams": []
     }
   },
   "failures": [],
   "matchups_checks": {
     "slate_date_match": true,
-    "game_count_before": 5,
-    "game_count_after": 2,
-    "dropped_games": [
-      {
-        "game": "ORL@WAS",
-        "reasons": [
-          "thin roster: WAS"
-        ]
-      },
-      {
-        "game": "OKC@MIL",
-        "reasons": [
-          "thin roster: MIL"
-        ]
-      },
-      {
-        "game": "PHI@HOU",
-        "reasons": [
-          "thin roster: PHI"
-        ]
-      }
-    ]
+    "game_count_before": 10,
+    "game_count_after": 10,
+    "dropped_games": []
   }
 }
