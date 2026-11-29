@@ -1,10 +1,10 @@
 {
   "result": "PASS",
   "file": "E:\\Betrilo\\NBA\\outputs\\site\\nba_player_projections_latest.json",
-  "run_at": "2026-11-29T15:16:10.690309+00:00",
+  "run_at": "2026-11-29T22:47:15.093664+00:00",
   "slate_date": "2026-11-29",
   "today_et": "2026-11-29",
-  "player_count": 198,
+  "player_count": 197,
   "game_count": 10,
   "checks": {
     "1_slate_date_and_sample": {
@@ -36,18 +36,18 @@
       "passed": true,
       "dropped": [],
       "exempted": [],
-      "players_checked": 159,
+      "players_checked": 153,
       "players_dropped": 0
     },
     "7_integrity": {
       "passed": true,
       "issues": [],
       "players_dropped": 0,
-      "skipped_clamp_teams": 0
+      "skipped_clamp_teams": 10
     },
     "6_7_systemic_guard": {
       "passed": true,
-      "total_players": 198,
+      "total_players": 197,
       "players_dropped": 0,
       "drop_pct": 0.0,
       "threshold": 0.05
@@ -55,33 +55,45 @@
     "8_plausible_projections": {
       "passed": true,
       "issues": [],
-      "rotation_count": 198,
+      "rotation_count": 179,
       "median_rotation_pts": 8.0,
       "team_scores": {
         "MIA": 113.0,
         "CLE": 111.0,
-        "LAL": 113.0,
-        "MEM": 106.0,
-        "BOS": 95.0,
-        "SAS": 98.0,
+        "LAL": 92.0,
+        "MEM": 100.0,
+        "BOS": 98.0,
+        "SAS": 103.0,
         "PHX": 103.0,
-        "UTA": 108.0,
-        "ORL": 89.0,
-        "DET": 97.0,
+        "UTA": 105.0,
+        "ORL": 87.0,
+        "DET": 93.0,
         "ATL": 100.0,
-        "NYK": 99.0,
+        "NYK": 102.0,
         "DEN": 103.0,
         "TOR": 107.0,
         "NOP": 101.0,
-        "POR": 112.0,
+        "POR": 105.0,
         "LAC": 102.0,
         "GSW": 101.0,
-        "MIN": 100.0,
-        "SAC": 97.0
+        "MIN": 100.0
       },
       "zero_pts_pct": 0.0,
-      "dropped_games": [],
-      "thin_teams": {}
+      "dropped_games": [
+        {
+          "game": "MIN@SAC",
+          "game_id": "21718218",
+          "reasons": [
+            "SAC: score=0<85"
+          ],
+          "label": "insufficient roster data"
+        }
+      ],
+      "thin_teams": {
+        "SAC": [
+          "score=0<85"
+        ]
+      }
     },
     "9_core_player_missing": {
       "passed": true,
@@ -90,14 +102,28 @@
     },
     "10_vegas_cal_clamp": {
       "passed": true,
-      "clamped_teams": []
+      "clamped_teams": [
+        {
+          "team": "SAC",
+          "raw_total": 88.0,
+          "calibrated_total": 107.0,
+          "scale": 1.1
+        }
+      ]
     }
   },
   "failures": [],
   "matchups_checks": {
     "slate_date_match": true,
     "game_count_before": 10,
-    "game_count_after": 10,
-    "dropped_games": []
+    "game_count_after": 9,
+    "dropped_games": [
+      {
+        "game": "MIN@SAC",
+        "reasons": [
+          "thin roster: SAC"
+        ]
+      }
+    ]
   }
 }
