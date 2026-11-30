@@ -1,669 +1,176 @@
 {
-  "generated_at": "2026-11-29T22:47:13.863035+00:00",
-  "slate_date": "2026-11-29",
+  "generated_at": "2026-11-30T12:03:52.132474+00:00",
+  "slate_date": "2026-11-30",
   "season": "2026-27",
   "is_sample": false,
-  "game_count": 9,
+  "game_count": 6,
   "games": [
     {
-      "away_team": "MIA",
-      "home_team": "CLE",
-      "tip_time_et": "3:30 PM ET",
-      "away_proj_score": 123,
-      "home_proj_score": 121,
-      "proj_total": 244,
+      "away_team": "WAS",
+      "home_team": "CHA",
+      "tip_time_et": "7:00 PM ET",
+      "away_proj_score": 109,
+      "home_proj_score": 111,
+      "proj_total": 220,
       "injuries": [
         {
-          "player": "Giannis Antetokounmpo",
-          "status": "Available"
-        },
-        {
-          "player": "Tre Donaldson",
+          "player": "Tristan Vukcevic",
           "status": "Out"
         },
         {
-          "player": "Simone Fontecchio",
-          "status": "Available"
-        },
-        {
-          "player": "Vladislav Goldin",
+          "player": "Jamir Watkins",
           "status": "Out"
         },
         {
-          "player": "Andrew Wiggins",
-          "status": "Available"
-        },
-        {
-          "player": "Evan Mobley",
+          "player": "Justin Champagnie",
           "status": "Out"
         },
         {
-          "player": "Nae'Qwan Tomlin",
+          "player": "Reece Beekman",
           "status": "Out"
         },
         {
-          "player": "Zack Austin",
-          "status": "Available"
-        },
-        {
-          "player": "Khalifa Diop",
-          "status": "Available"
-        },
-        {
-          "player": "Ernest Udeh, Jr.",
+          "player": "Felix Okpara",
           "status": "Out"
         },
         {
-          "player": "Norchad Omier",
+          "player": "Kon Knueppel",
+          "status": "Out"
+        },
+        {
+          "player": "Dennis Schroder",
+          "status": "Out"
+        },
+        {
+          "player": "Michael Ajayi",
+          "status": "Out"
+        },
+        {
+          "player": "Kylan Boswell",
+          "status": "Out"
+        },
+        {
+          "player": "PJ Hall",
           "status": "Out"
         }
       ],
       "blowout_flag": false,
       "away_top_players": [
         {
-          "player": "Bam Adebayo",
-          "player_id": "4",
-          "position": "C",
+          "player": "Anthony Davis",
+          "player_id": "117",
+          "position": "F",
           "confidence_rate": 70,
           "proj_pts": 24,
           "proj_reb": 10,
-          "proj_ast": 4,
-          "proj_3pm": 1
-        },
-        {
-          "player": "Giannis Antetokounmpo",
-          "player_id": "15",
-          "position": "F",
-          "confidence_rate": 80,
-          "proj_pts": 21,
-          "proj_reb": 13,
-          "proj_ast": 5,
+          "proj_ast": 2,
           "proj_3pm": 0
         },
         {
-          "player": "Davion Mitchell",
-          "player_id": "17553994",
+          "player": "Trae Young",
+          "player_id": "490",
           "position": "G",
-          "confidence_rate": 80,
+          "confidence_rate": 0,
           "proj_pts": 13,
-          "proj_reb": 3,
+          "proj_reb": 2,
           "proj_ast": 9,
           "proj_3pm": 2
         },
         {
-          "player": "Klay Thompson",
-          "player_id": "443",
-          "position": "G",
+          "player": "AJ Dybantsa",
+          "player_id": "1091340077",
+          "position": "F",
           "confidence_rate": 70,
-          "proj_pts": 13,
-          "proj_reb": 2,
-          "proj_ast": 4,
-          "proj_3pm": 3
-        },
-        {
-          "player": "Pelle Larsson",
-          "player_id": "1028036986",
-          "position": "G",
-          "confidence_rate": 70,
-          "proj_pts": 10,
-          "proj_reb": 3,
-          "proj_ast": 3,
-          "proj_3pm": 1
-        }
-      ],
-      "home_top_players": [
-        {
-          "player": "James Harden",
-          "player_id": "192",
-          "position": "G",
-          "confidence_rate": 70,
-          "proj_pts": 26,
-          "proj_reb": 4,
-          "proj_ast": 6,
-          "proj_3pm": 2
-        },
-        {
-          "player": "Donovan Mitchell",
-          "player_id": "322",
-          "position": "G",
-          "confidence_rate": 80,
-          "proj_pts": 26,
-          "proj_reb": 4,
-          "proj_ast": 4,
-          "proj_3pm": 2
-        },
-        {
-          "player": "Meleek Thomas",
-          "player_id": "1091467074",
-          "position": "G",
-          "confidence_rate": 80,
-          "proj_pts": 10,
-          "proj_reb": 3,
-          "proj_ast": 2,
-          "proj_3pm": 2
-        },
-        {
-          "player": "Jarrett Allen",
-          "player_id": "9",
-          "position": "C",
-          "confidence_rate": 0,
-          "proj_pts": 8,
+          "proj_pts": 12,
           "proj_reb": 8,
-          "proj_ast": 2,
-          "proj_3pm": 0
-        },
-        {
-          "player": "Sam Merrill",
-          "player_id": "3547299",
-          "position": "G",
-          "confidence_rate": 70,
-          "proj_pts": 8,
-          "proj_reb": 2,
-          "proj_ast": 1,
-          "proj_3pm": 1
-        }
-      ]
-    },
-    {
-      "away_team": "LAL",
-      "home_team": "MEM",
-      "tip_time_et": "4:00 PM ET",
-      "away_proj_score": 102,
-      "home_proj_score": 110,
-      "proj_total": 212,
-      "injuries": [
-        {
-          "player": "Quentin Grimes",
-          "status": "Available"
-        },
-        {
-          "player": "Bronny James",
-          "status": "Out"
-        },
-        {
-          "player": "Scotty Pippen Jr.",
-          "status": "Out"
-        },
-        {
-          "player": "Richie Saunders",
-          "status": "Out"
-        },
-        {
-          "player": "GG Jackson",
-          "status": "Out"
-        },
-        {
-          "player": "Jerami Grant",
-          "status": "Out"
-        },
-        {
-          "player": "Cameron Boozer",
-          "status": "Out"
-        },
-        {
-          "player": "Isaiah Stewart",
-          "status": "Available"
-        },
-        {
-          "player": "Zach Edey",
-          "status": "Out"
-        },
-        {
-          "player": "Karim Lopez",
-          "status": "Out"
-        }
-      ],
-      "blowout_flag": false,
-      "away_top_players": [
-        {
-          "player": "Luka Doncic",
-          "player_id": "132",
-          "position": "F",
-          "confidence_rate": 70,
-          "proj_pts": 26,
-          "proj_reb": 5,
-          "proj_ast": 7,
-          "proj_3pm": 2
-        },
-        {
-          "player": "Austin Reaves",
-          "player_id": "17553995",
-          "position": "G",
-          "confidence_rate": 0,
-          "proj_pts": 17,
-          "proj_reb": 5,
-          "proj_ast": 3,
-          "proj_3pm": 2
-        },
-        {
-          "player": "Walker Kessler",
-          "player_id": "38017705",
-          "position": "C",
-          "confidence_rate": 80,
-          "proj_pts": 9,
-          "proj_reb": 10,
-          "proj_ast": 2,
-          "proj_3pm": 0
-        },
-        {
-          "player": "Collin Sexton",
-          "player_id": "413",
-          "position": "G",
-          "confidence_rate": 0,
-          "proj_pts": 8,
-          "proj_reb": 2,
-          "proj_ast": 3,
-          "proj_3pm": 1
-        },
-        {
-          "player": "Quentin Grimes",
-          "player_id": "17895858",
-          "position": "G",
-          "confidence_rate": 0,
-          "proj_pts": 6,
-          "proj_reb": 3,
-          "proj_ast": 4,
-          "proj_3pm": 2
-        }
-      ],
-      "home_top_players": [
-        {
-          "player": "Ty Jerome",
-          "player_id": "666676",
-          "position": "G",
-          "confidence_rate": 80,
-          "proj_pts": 21,
-          "proj_reb": 3,
-          "proj_ast": 5,
-          "proj_3pm": 2
-        },
-        {
-          "player": "Cedric Coward",
-          "player_id": "1057266649",
-          "position": "G",
-          "confidence_rate": 90,
-          "proj_pts": 18,
-          "proj_reb": 7,
-          "proj_ast": 4,
-          "proj_3pm": 2
-        },
-        {
-          "player": "Cam Spencer",
-          "player_id": "1028048549",
-          "position": "G",
-          "confidence_rate": 80,
-          "proj_pts": 18,
-          "proj_reb": 3,
-          "proj_ast": 7,
-          "proj_3pm": 2
-        },
-        {
-          "player": "Isaiah Stewart",
-          "player_id": "3547267",
-          "position": "F",
-          "confidence_rate": 0,
-          "proj_pts": 10,
-          "proj_reb": 3,
-          "proj_ast": 1,
-          "proj_3pm": 1
-        },
-        {
-          "player": "Jaylen Wells",
-          "player_id": "1028039105",
-          "position": "F",
-          "confidence_rate": 0,
-          "proj_pts": 8,
-          "proj_reb": 3,
-          "proj_ast": 1,
-          "proj_3pm": 2
-        }
-      ]
-    },
-    {
-      "away_team": "BOS",
-      "home_team": "SAS",
-      "tip_time_et": "4:00 PM ET",
-      "away_proj_score": 108,
-      "home_proj_score": 113,
-      "proj_total": 221,
-      "injuries": [
-        {
-          "player": "Mitchell Robinson",
-          "status": "Out"
-        },
-        {
-          "player": "Devin Carter",
-          "status": "Out"
-        },
-        {
-          "player": "Dillon Mitchell",
-          "status": "Out"
-        },
-        {
-          "player": "Amari Williams",
-          "status": "Available"
-        },
-        {
-          "player": "Jayden Quaintance",
-          "status": "Out"
-        },
-        {
-          "player": "Tobias Harris",
-          "status": "Out"
-        },
-        {
-          "player": "Keldon Johnson",
-          "status": "Available"
-        },
-        {
-          "player": "Maliq Brown",
-          "status": "Out"
-        },
-        {
-          "player": "Ja'Kobi Gillespie",
-          "status": "Out"
-        },
-        {
-          "player": "David Jones",
-          "status": "Out"
-        }
-      ],
-      "blowout_flag": false,
-      "away_top_players": [
-        {
-          "player": "Jayson Tatum",
-          "player_id": "434",
-          "position": "F",
-          "confidence_rate": 0,
-          "proj_pts": 25,
-          "proj_reb": 8,
-          "proj_ast": 6,
-          "proj_3pm": 3
-        },
-        {
-          "player": "Paul George",
-          "player_id": "172",
-          "position": "F",
-          "confidence_rate": 70,
-          "proj_pts": 17,
-          "proj_reb": 5,
-          "proj_ast": 4,
-          "proj_3pm": 3
-        },
-        {
-          "player": "Derrick White",
-          "player_id": "473",
-          "position": "G",
-          "confidence_rate": 0,
-          "proj_pts": 10,
-          "proj_reb": 4,
-          "proj_ast": 4,
-          "proj_3pm": 2
-        },
-        {
-          "player": "Payton Pritchard",
-          "player_id": "3547276",
-          "position": "G",
-          "confidence_rate": 0,
-          "proj_pts": 10,
-          "proj_reb": 3,
-          "proj_ast": 4,
-          "proj_3pm": 2
-        },
-        {
-          "player": "Neemias Queta",
-          "player_id": "17553967",
-          "position": "C",
-          "confidence_rate": 0,
-          "proj_pts": 10,
-          "proj_reb": 12,
-          "proj_ast": 3,
-          "proj_3pm": 0
-        }
-      ],
-      "home_top_players": [
-        {
-          "player": "Victor Wembanyama",
-          "player_id": "56677822",
-          "position": "F",
-          "confidence_rate": 80,
-          "proj_pts": 31,
-          "proj_reb": 17,
-          "proj_ast": 3,
-          "proj_3pm": 2
-        },
-        {
-          "player": "Stephon Castle",
-          "player_id": "1028025261",
-          "position": "G",
-          "confidence_rate": 0,
-          "proj_pts": 16,
-          "proj_reb": 5,
-          "proj_ast": 10,
-          "proj_3pm": 2
-        },
-        {
-          "player": "Dylan Harper",
-          "player_id": "1057262518",
-          "position": "G",
-          "confidence_rate": 0,
-          "proj_pts": 13,
-          "proj_reb": 5,
           "proj_ast": 4,
           "proj_3pm": 1
         },
         {
-          "player": "Julian Champagnie",
-          "player_id": "38017649",
+          "player": "KyShawn George",
+          "player_id": "1028026060",
           "position": "F",
-          "confidence_rate": 0,
-          "proj_pts": 9,
-          "proj_reb": 5,
-          "proj_ast": 2,
-          "proj_3pm": 2
-        },
-        {
-          "player": "De'Aaron Fox",
-          "player_id": "161",
-          "position": "G",
-          "confidence_rate": 0,
-          "proj_pts": 8,
-          "proj_reb": 3,
-          "proj_ast": 4,
-          "proj_3pm": 0
-        }
-      ]
-    },
-    {
-      "away_team": "PHX",
-      "home_team": "UTA",
-      "tip_time_et": "5:00 PM ET",
-      "away_proj_score": 113,
-      "home_proj_score": 115,
-      "proj_total": 228,
-      "injuries": [
-        {
-          "player": "Mark Williams",
-          "status": "Out"
-        },
-        {
-          "player": "Duop Reath",
-          "status": "Out"
-        },
-        {
-          "player": "Drew Timme",
-          "status": "Out"
-        },
-        {
-          "player": "Jaren Jackson Jr.",
-          "status": "Out"
-        },
-        {
-          "player": "Lauri Markkanen",
-          "status": "Out"
-        },
-        {
-          "player": "Mo Bamba",
-          "status": "Available"
-        },
-        {
-          "player": "Jonas Aidoo",
-          "status": "Out"
-        },
-        {
-          "player": "Kobe Bufkin",
-          "status": "Out"
-        },
-        {
-          "player": "Harrison Ingram",
-          "status": "Out"
-        },
-        {
-          "player": "Svi Mykhailiuk",
-          "status": "Out"
-        }
-      ],
-      "blowout_flag": false,
-      "away_top_players": [
-        {
-          "player": "Devin Booker",
-          "player_id": "57",
-          "position": "G",
-          "confidence_rate": 70,
-          "proj_pts": 26,
-          "proj_reb": 3,
-          "proj_ast": 5,
-          "proj_3pm": 2
-        },
-        {
-          "player": "Jalen Green",
-          "player_id": "17895966",
-          "position": "G",
-          "confidence_rate": 0,
-          "proj_pts": 13,
-          "proj_reb": 3,
-          "proj_ast": 2,
-          "proj_3pm": 1
-        },
-        {
-          "player": "Dillon Brooks",
-          "player_id": "66",
-          "position": "G",
           "confidence_rate": 0,
           "proj_pts": 12,
-          "proj_reb": 4,
-          "proj_ast": 3,
-          "proj_3pm": 1
-        },
-        {
-          "player": "Miles Bridges",
-          "player_id": "62",
-          "position": "F",
-          "confidence_rate": 0,
-          "proj_pts": 11,
-          "proj_reb": 6,
-          "proj_ast": 3,
-          "proj_3pm": 1
-        },
-        {
-          "player": "Collin Gillespie",
-          "player_id": "38017727",
-          "position": "G",
-          "confidence_rate": 0,
-          "proj_pts": 9,
-          "proj_reb": 4,
+          "proj_reb": 5,
           "proj_ast": 3,
           "proj_3pm": 2
+        },
+        {
+          "player": "Bilal Coulibaly",
+          "player_id": "56677844",
+          "position": "G",
+          "confidence_rate": 70,
+          "proj_pts": 10,
+          "proj_reb": 4,
+          "proj_ast": 1,
+          "proj_3pm": 1
         }
       ],
       "home_top_players": [
         {
-          "player": "Keyonte George",
-          "player_id": "56677834",
-          "position": "G",
+          "player": "Naz Reid",
+          "player_id": "667378",
+          "position": "F",
           "confidence_rate": 80,
-          "proj_pts": 23,
-          "proj_reb": 4,
-          "proj_ast": 7,
+          "proj_pts": 20,
+          "proj_reb": 8,
+          "proj_ast": 3,
           "proj_3pm": 2
         },
         {
-          "player": "Darryn Peterson",
-          "player_id": "1091342427",
+          "player": "Brandon Miller",
+          "player_id": "56677823",
+          "position": "F",
+          "confidence_rate": 70,
+          "proj_pts": 16,
+          "proj_reb": 3,
+          "proj_ast": 3,
+          "proj_3pm": 2
+        },
+        {
+          "player": "Coby White",
+          "player_id": "666956",
           "position": "G",
           "confidence_rate": 70,
-          "proj_pts": 20,
-          "proj_reb": 5,
+          "proj_pts": 16,
+          "proj_reb": 3,
           "proj_ast": 4,
           "proj_3pm": 1
         },
         {
-          "player": "Brice Sensabaugh",
-          "player_id": "56677842",
-          "position": "F",
+          "player": "Grayson Allen",
+          "player_id": "8",
+          "position": "G",
           "confidence_rate": 70,
-          "proj_pts": 15,
-          "proj_reb": 5,
-          "proj_ast": 2,
+          "proj_pts": 11,
+          "proj_reb": 3,
+          "proj_ast": 3,
           "proj_3pm": 2
         },
         {
-          "player": "Airious Bailey",
-          "player_id": "1057260888",
+          "player": "Moussa Diabate",
+          "player_id": "38017725",
           "position": "F",
-          "confidence_rate": 70,
-          "proj_pts": 11,
-          "proj_reb": 5,
-          "proj_ast": 2,
-          "proj_3pm": 1
-        },
-        {
-          "player": "Jaxson Hayes",
-          "player_id": "666626",
-          "position": "C",
-          "confidence_rate": 0,
+          "confidence_rate": 80,
           "proj_pts": 9,
-          "proj_reb": 6,
-          "proj_ast": 1,
+          "proj_reb": 12,
+          "proj_ast": 2,
           "proj_3pm": 0
         }
       ]
     },
     {
-      "away_team": "ORL",
+      "away_team": "DEN",
       "home_team": "DET",
-      "tip_time_et": "6:00 PM ET",
-      "away_proj_score": 97,
-      "home_proj_score": 103,
-      "proj_total": 200,
+      "tip_time_et": "7:00 PM ET",
+      "away_proj_score": null,
+      "home_proj_score": null,
+      "proj_total": null,
       "injuries": [
         {
-          "player": "Jonathan Isaac",
-          "status": "Out"
-        },
-        {
-          "player": "Izaiyah Nelson",
-          "status": "Out"
-        },
-        {
-          "player": "Noah Penda",
-          "status": "Out"
-        },
-        {
-          "player": "Paolo Banchero",
-          "status": "Out"
-        },
-        {
-          "player": "Anthony Black",
-          "status": "Available"
-        },
-        {
-          "player": "Kevin Porter Jr.",
-          "status": "Out"
-        },
-        {
-          "player": "Colin Castleton",
-          "status": "Out"
+          "player": "Spencer Jones",
+          "status": "Day-To-Day"
         },
         {
           "player": "Jalen Duren",
@@ -684,63 +191,59 @@
         {
           "player": "Cade Cunningham",
           "status": "Out"
-        },
-        {
-          "player": "Ugonna Onyenso",
-          "status": "Out"
         }
       ],
       "blowout_flag": false,
       "away_top_players": [
         {
-          "player": "Franz Wagner",
-          "player_id": "17896026",
-          "position": "F",
-          "confidence_rate": 70,
-          "proj_pts": 18,
-          "proj_reb": 6,
-          "proj_ast": 6,
-          "proj_3pm": 1
-        },
-        {
-          "player": "Desmond Bane",
-          "player_id": "3547287",
+          "player": "Jamal Murray",
+          "player_id": "335",
           "position": "G",
           "confidence_rate": 0,
-          "proj_pts": 14,
-          "proj_reb": 3,
+          "proj_pts": 23,
+          "proj_reb": 4,
           "proj_ast": 4,
-          "proj_3pm": 3
-        },
-        {
-          "player": "Tristan Da Silva",
-          "player_id": "1028025497",
-          "position": "F",
-          "confidence_rate": 0,
-          "proj_pts": 11,
-          "proj_reb": 3,
-          "proj_ast": 1,
           "proj_3pm": 2
         },
         {
-          "player": "Anthony Black",
-          "player_id": "56677827",
+          "player": "Nikola Jokic",
+          "player_id": "246",
+          "position": "C",
+          "confidence_rate": 70,
+          "proj_pts": 20,
+          "proj_reb": 10,
+          "proj_ast": 8,
+          "proj_3pm": 1
+        },
+        {
+          "player": "Christian Braun",
+          "player_id": "38017709",
           "position": "G",
           "confidence_rate": 0,
           "proj_pts": 10,
           "proj_reb": 5,
-          "proj_ast": 5,
+          "proj_ast": 4,
           "proj_3pm": 1
         },
         {
-          "player": "Wendell Carter Jr.",
-          "player_id": "85",
+          "player": "Cameron Johnson",
+          "player_id": "666679",
+          "position": "F",
+          "confidence_rate": 0,
+          "proj_pts": 9,
+          "proj_reb": 3,
+          "proj_ast": 3,
+          "proj_3pm": 1
+        },
+        {
+          "player": "Aaron Gordon",
+          "player_id": "177",
           "position": "F",
           "confidence_rate": 0,
           "proj_pts": 8,
-          "proj_reb": 7,
+          "proj_reb": 5,
           "proj_ast": 2,
-          "proj_3pm": 1
+          "proj_3pm": 0
         }
       ],
       "home_top_players": [
@@ -749,20 +252,30 @@
           "player_id": "3547272",
           "position": "G",
           "confidence_rate": 0,
-          "proj_pts": 13,
+          "proj_pts": 18,
           "proj_reb": 2,
-          "proj_ast": 1,
+          "proj_ast": 2,
           "proj_3pm": 2
         },
         {
           "player": "Daniss Jenkins",
           "player_id": "1028240128",
           "position": "G",
-          "confidence_rate": 70,
+          "confidence_rate": 0,
           "proj_pts": 12,
           "proj_reb": 4,
           "proj_ast": 5,
           "proj_3pm": 2
+        },
+        {
+          "player": "Paul Reed",
+          "player_id": "3547270",
+          "position": "F",
+          "confidence_rate": 0,
+          "proj_pts": 11,
+          "proj_reb": 6,
+          "proj_ast": 2,
+          "proj_3pm": 0
         },
         {
           "player": "John Collins",
@@ -775,244 +288,518 @@
           "proj_3pm": 2
         },
         {
-          "player": "Paul Reed",
-          "player_id": "3547270",
+          "player": "Ronald Holland II",
+          "player_id": "1028026508",
           "position": "F",
           "confidence_rate": 0,
-          "proj_pts": 10,
-          "proj_reb": 7,
-          "proj_ast": 2,
-          "proj_3pm": 0
-        },
-        {
-          "player": "Elijah Harkless",
-          "player_id": "1028264794",
-          "position": "G",
-          "confidence_rate": 0,
-          "proj_pts": 10,
-          "proj_reb": 2,
-          "proj_ast": 5,
+          "proj_pts": 11,
+          "proj_reb": 4,
+          "proj_ast": 1,
           "proj_3pm": 1
         }
-      ]
+      ],
+      "status": "unavailable",
+      "unavailable_reason": "Projections under review"
     },
     {
-      "away_team": "ATL",
-      "home_team": "NYK",
-      "tip_time_et": "6:00 PM ET",
-      "away_proj_score": 110,
+      "away_team": "OKC",
+      "home_team": "BKN",
+      "tip_time_et": "7:30 PM ET",
+      "away_proj_score": 119,
       "home_proj_score": 112,
-      "proj_total": 222,
+      "proj_total": 231,
       "injuries": [
         {
-          "player": "Henri Veesaar",
+          "player": "Cason Wallace",
           "status": "Out"
         },
         {
-          "player": "Mouhamed Gueye",
+          "player": "Jalen Williams",
           "status": "Out"
         },
         {
-          "player": "Asa Newell",
+          "player": "Chet Holmgren",
           "status": "Out"
         },
         {
-          "player": "Jock Landale",
+          "player": "Thomas Sorber",
           "status": "Out"
         },
         {
-          "player": "CJ McCollum",
+          "player": "Nikola Topic",
           "status": "Out"
         },
         {
-          "player": "Rafael Castro",
+          "player": "Jaylin Williams",
           "status": "Out"
         },
         {
-          "player": "Jalen Wilson",
+          "player": "Aday Mara",
           "status": "Out"
         },
         {
-          "player": "OG Anunoby",
-          "status": "Available"
-        },
-        {
-          "player": "Jordan Clarkson",
-          "status": "Available"
-        },
-        {
-          "player": "Miles McBride",
-          "status": "Available"
-        },
-        {
-          "player": "Andre Drummond",
+          "player": "Nolan Traor\u00e9",
           "status": "Out"
         },
         {
-          "player": "Josh Hart",
+          "player": "Moritz Wagner",
           "status": "Out"
         }
       ],
       "blowout_flag": false,
       "away_top_players": [
         {
-          "player": "Jalen Johnson",
-          "player_id": "17896040",
-          "position": "F",
-          "confidence_rate": 0,
-          "proj_pts": 18,
-          "proj_reb": 10,
-          "proj_ast": 5,
-          "proj_3pm": 1
-        },
-        {
-          "player": "Nickeil Alexander-Walker",
-          "player_id": "666400",
+          "player": "Shai Gilgeous-Alexander",
+          "player_id": "175",
           "position": "G",
           "confidence_rate": 80,
-          "proj_pts": 18,
-          "proj_reb": 4,
-          "proj_ast": 3,
-          "proj_3pm": 2
-        },
-        {
-          "player": "Onyeka Okongwu",
-          "player_id": "3547244",
-          "position": "F",
-          "confidence_rate": 70,
-          "proj_pts": 11,
-          "proj_reb": 9,
-          "proj_ast": 2,
-          "proj_3pm": 1
-        },
-        {
-          "player": "Aaron Wiggins",
-          "player_id": "17896078",
-          "position": "G",
-          "confidence_rate": 0,
-          "proj_pts": 11,
-          "proj_reb": 3,
-          "proj_ast": 2,
-          "proj_3pm": 2
-        },
-        {
-          "player": "Corey Kispert",
-          "player_id": "17896045",
-          "position": "F",
-          "confidence_rate": 0,
-          "proj_pts": 9,
-          "proj_reb": 2,
-          "proj_ast": 1,
-          "proj_3pm": 1
-        }
-      ],
-      "home_top_players": [
-        {
-          "player": "Jalen Brunson",
-          "player_id": "73",
-          "position": "G",
-          "confidence_rate": 80,
-          "proj_pts": 21,
+          "proj_pts": 34,
           "proj_reb": 3,
           "proj_ast": 6,
           "proj_3pm": 2
         },
         {
-          "player": "Karl-Anthony Towns",
-          "player_id": "447",
-          "position": "C",
+          "player": "Ajay Mitchell",
+          "player_id": "1028037477",
+          "position": "G",
           "confidence_rate": 70,
           "proj_pts": 20,
-          "proj_reb": 13,
-          "proj_ast": 6,
+          "proj_reb": 3,
+          "proj_ast": 4,
+          "proj_3pm": 1
+        },
+        {
+          "player": "Jared McCain",
+          "player_id": "1028027372",
+          "position": "G",
+          "confidence_rate": 0,
+          "proj_pts": 11,
+          "proj_reb": 3,
+          "proj_ast": 1,
           "proj_3pm": 2
         },
         {
-          "player": "OG Anunoby",
-          "player_id": "18",
-          "position": "F",
-          "confidence_rate": 70,
-          "proj_pts": 15,
-          "proj_reb": 6,
-          "proj_ast": 2,
-          "proj_3pm": 2
-        },
-        {
-          "player": "Mikal Bridges",
-          "player_id": "61",
-          "position": "F",
-          "confidence_rate": 70,
-          "proj_pts": 10,
+          "player": "Kenrich Williams",
+          "player_id": "480",
+          "position": "G",
+          "confidence_rate": 0,
+          "proj_pts": 9,
           "proj_reb": 5,
           "proj_ast": 2,
           "proj_3pm": 1
         },
         {
-          "player": "Landry Shamet",
-          "player_id": "414",
+          "player": "Alex Caruso",
+          "player_id": "89",
           "position": "G",
           "confidence_rate": 70,
           "proj_pts": 8,
           "proj_reb": 3,
+          "proj_ast": 3,
+          "proj_3pm": 1
+        }
+      ],
+      "home_top_players": [
+        {
+          "player": "Julius Randle",
+          "player_id": "387",
+          "position": "F",
+          "confidence_rate": 80,
+          "proj_pts": 25,
+          "proj_reb": 5,
+          "proj_ast": 4,
+          "proj_3pm": 1
+        },
+        {
+          "player": "Michael Porter Jr.",
+          "player_id": "375",
+          "position": "F",
+          "confidence_rate": 0,
+          "proj_pts": 17,
+          "proj_reb": 6,
+          "proj_ast": 2,
+          "proj_3pm": 2
+        },
+        {
+          "player": "Mikel Brown Jr.",
+          "player_id": "1091339436",
+          "position": "G",
+          "confidence_rate": 70,
+          "proj_pts": 11,
+          "proj_reb": 2,
+          "proj_ast": 3,
+          "proj_3pm": 2
+        },
+        {
+          "player": "Day'Ron Sharpe",
+          "player_id": "17896038",
+          "position": "C",
+          "confidence_rate": 70,
+          "proj_pts": 10,
+          "proj_reb": 10,
+          "proj_ast": 4,
+          "proj_3pm": 0
+        },
+        {
+          "player": "Egor Demin",
+          "player_id": "1057266813",
+          "position": "G",
+          "confidence_rate": 0,
+          "proj_pts": 10,
+          "proj_reb": 2,
           "proj_ast": 2,
           "proj_3pm": 2
         }
       ]
     },
     {
-      "away_team": "DEN",
-      "home_team": "TOR",
-      "tip_time_et": "6:00 PM ET",
-      "away_proj_score": 113,
-      "home_proj_score": 117,
-      "proj_total": 230,
+      "away_team": "LAL",
+      "home_team": "HOU",
+      "tip_time_et": "7:30 PM ET",
+      "away_proj_score": 117,
+      "home_proj_score": 111,
+      "proj_total": 228,
       "injuries": [
         {
-          "player": "DaRon Holmes II",
+          "player": "Steven Adams",
           "status": "Out"
         },
         {
-          "player": "Bryce Hopkins",
+          "player": "Quadir Copeland",
           "status": "Out"
         },
         {
-          "player": "Cam Whitmore",
+          "player": "Julian Phillips",
           "status": "Out"
-        },
-        {
-          "player": "Kawhi Leonard",
-          "status": "Out"
-        },
-        {
-          "player": "RJ Barrett",
-          "status": "Out"
-        },
-        {
-          "player": "Ja'Kobe Walter",
-          "status": "Available"
-        },
-        {
-          "player": "Nate Bittle",
-          "status": "Out"
-        },
-        {
-          "player": "Kevin McCullar Jr.",
-          "status": "Out"
-        },
-        {
-          "player": "Collin Murray-Boyles",
-          "status": "Available"
-        },
-        {
-          "player": "Immanuel Quickley",
-          "status": "Available"
         }
       ],
       "blowout_flag": false,
       "away_top_players": [
         {
-          "player": "Jamal Murray",
-          "player_id": "335",
+          "player": "Luka Doncic",
+          "player_id": "132",
+          "position": "F",
+          "confidence_rate": 70,
+          "proj_pts": 24,
+          "proj_reb": 5,
+          "proj_ast": 7,
+          "proj_3pm": 2
+        },
+        {
+          "player": "Austin Reaves",
+          "player_id": "17553995",
+          "position": "G",
+          "confidence_rate": 70,
+          "proj_pts": 23,
+          "proj_reb": 5,
+          "proj_ast": 3,
+          "proj_3pm": 1
+        },
+        {
+          "player": "Collin Sexton",
+          "player_id": "413",
+          "position": "G",
+          "confidence_rate": 70,
+          "proj_pts": 12,
+          "proj_reb": 2,
+          "proj_ast": 3,
+          "proj_3pm": 1
+        },
+        {
+          "player": "Walker Kessler",
+          "player_id": "38017705",
+          "position": "C",
+          "confidence_rate": 70,
+          "proj_pts": 11,
+          "proj_reb": 11,
+          "proj_ast": 3,
+          "proj_3pm": 0
+        },
+        {
+          "player": "Quentin Grimes",
+          "player_id": "17895858",
+          "position": "G",
+          "confidence_rate": 0,
+          "proj_pts": 8,
+          "proj_reb": 3,
+          "proj_ast": 3,
+          "proj_3pm": 2
+        }
+      ],
+      "home_top_players": [
+        {
+          "player": "Amen Thompson",
+          "player_id": "56677825",
+          "position": "G",
+          "confidence_rate": 80,
+          "proj_pts": 21,
+          "proj_reb": 7,
+          "proj_ast": 4,
+          "proj_3pm": 0
+        },
+        {
+          "player": "Alperen Sengun",
+          "player_id": "17896062",
+          "position": "F",
+          "confidence_rate": 0,
+          "proj_pts": 19,
+          "proj_reb": 9,
+          "proj_ast": 7,
+          "proj_3pm": 1
+        },
+        {
+          "player": "Kevin Durant",
+          "player_id": "140",
+          "position": "F",
+          "confidence_rate": 70,
+          "proj_pts": 18,
+          "proj_reb": 6,
+          "proj_ast": 4,
+          "proj_3pm": 1
+        },
+        {
+          "player": "Fred VanVleet",
+          "player_id": "458",
+          "position": "G",
+          "confidence_rate": 0,
+          "proj_pts": 10,
+          "proj_reb": 2,
+          "proj_ast": 5,
+          "proj_3pm": 2
+        },
+        {
+          "player": "Jabari Smith Jr.",
+          "player_id": "38017684",
+          "position": "F",
+          "confidence_rate": 70,
+          "proj_pts": 9,
+          "proj_reb": 5,
+          "proj_ast": 1,
+          "proj_3pm": 1
+        }
+      ]
+    },
+    {
+      "away_team": "BOS",
+      "home_team": "DAL",
+      "tip_time_et": "8:00 PM ET",
+      "away_proj_score": 112,
+      "home_proj_score": 105,
+      "proj_total": 217,
+      "injuries": [
+        {
+          "player": "Mitchell Robinson",
+          "status": "Out"
+        },
+        {
+          "player": "Dereck Lively II",
+          "status": "Out"
+        },
+        {
+          "player": "Tarik Biberovic",
+          "status": "Out"
+        },
+        {
+          "player": "Sergio De Larrea",
+          "status": "Out"
+        },
+        {
+          "player": "Tobi Lawal",
+          "status": "Out"
+        },
+        {
+          "player": "Caleb Martin",
+          "status": "Doubtful"
+        },
+        {
+          "player": "Daniel Gafford",
+          "status": "Questionable"
+        }
+      ],
+      "blowout_flag": false,
+      "away_top_players": [
+        {
+          "player": "Jayson Tatum",
+          "player_id": "434",
+          "position": "F",
+          "confidence_rate": 0,
+          "proj_pts": 27,
+          "proj_reb": 7,
+          "proj_ast": 5,
+          "proj_3pm": 3
+        },
+        {
+          "player": "Paul George",
+          "player_id": "172",
+          "position": "F",
+          "confidence_rate": 0,
+          "proj_pts": 17,
+          "proj_reb": 4,
+          "proj_ast": 3,
+          "proj_3pm": 3
+        },
+        {
+          "player": "Derrick White",
+          "player_id": "473",
+          "position": "G",
+          "confidence_rate": 0,
+          "proj_pts": 11,
+          "proj_reb": 4,
+          "proj_ast": 4,
+          "proj_3pm": 1
+        },
+        {
+          "player": "Payton Pritchard",
+          "player_id": "3547276",
+          "position": "G",
+          "confidence_rate": 0,
+          "proj_pts": 11,
+          "proj_reb": 3,
+          "proj_ast": 5,
+          "proj_3pm": 2
+        },
+        {
+          "player": "Neemias Queta",
+          "player_id": "17553967",
+          "position": "C",
+          "confidence_rate": 0,
+          "proj_pts": 10,
+          "proj_reb": 13,
+          "proj_ast": 2,
+          "proj_3pm": 0
+        }
+      ],
+      "home_top_players": [
+        {
+          "player": "Cooper Flagg",
+          "player_id": "1057262088",
+          "position": "F",
+          "confidence_rate": 80,
+          "proj_pts": 24,
+          "proj_reb": 6,
+          "proj_ast": 7,
+          "proj_3pm": 1
+        },
+        {
+          "player": "Kyrie Irving",
+          "player_id": "228",
+          "position": "G",
+          "confidence_rate": 0,
+          "proj_pts": 15,
+          "proj_reb": 4,
+          "proj_ast": 6,
+          "proj_3pm": 2
+        },
+        {
+          "player": "P.J. Washington",
+          "player_id": "666950",
+          "position": "F",
+          "confidence_rate": 70,
+          "proj_pts": 11,
+          "proj_reb": 5,
+          "proj_ast": 1,
+          "proj_3pm": 2
+        },
+        {
+          "player": "Naji Marshall",
+          "player_id": "3547293",
+          "position": "F",
+          "confidence_rate": 70,
+          "proj_pts": 8,
+          "proj_reb": 2,
+          "proj_ast": 3,
+          "proj_3pm": 1
+        },
+        {
+          "player": "Zaccharie Risacher",
+          "player_id": "1028028244",
+          "position": "F",
+          "confidence_rate": 0,
+          "proj_pts": 8,
+          "proj_reb": 6,
+          "proj_ast": 1,
+          "proj_3pm": 1
+        }
+      ]
+    },
+    {
+      "away_team": "SAS",
+      "home_team": "MIL",
+      "tip_time_et": "8:00 PM ET",
+      "away_proj_score": 111,
+      "home_proj_score": 114,
+      "proj_total": 225,
+      "injuries": [
+        {
+          "player": "Jayden Quaintance",
+          "status": "Out"
+        },
+        {
+          "player": "Tobias Harris",
+          "status": "Out"
+        },
+        {
+          "player": "Myles Turner",
+          "status": "Out"
+        }
+      ],
+      "blowout_flag": false,
+      "away_top_players": [
+        {
+          "player": "Victor Wembanyama",
+          "player_id": "56677822",
+          "position": "F",
+          "confidence_rate": 70,
+          "proj_pts": 28,
+          "proj_reb": 14,
+          "proj_ast": 3,
+          "proj_3pm": 2
+        },
+        {
+          "player": "Stephon Castle",
+          "player_id": "1028025261",
+          "position": "G",
+          "confidence_rate": 70,
+          "proj_pts": 19,
+          "proj_reb": 5,
+          "proj_ast": 10,
+          "proj_3pm": 2
+        },
+        {
+          "player": "Dylan Harper",
+          "player_id": "1057262518",
+          "position": "G",
+          "confidence_rate": 0,
+          "proj_pts": 15,
+          "proj_reb": 5,
+          "proj_ast": 4,
+          "proj_3pm": 1
+        },
+        {
+          "player": "Julian Champagnie",
+          "player_id": "38017649",
+          "position": "F",
+          "confidence_rate": 0,
+          "proj_pts": 8,
+          "proj_reb": 6,
+          "proj_ast": 2,
+          "proj_3pm": 2
+        },
+        {
+          "player": "Devin Vassell",
+          "player_id": "3547246",
+          "position": "G",
+          "confidence_rate": 0,
+          "proj_pts": 7,
+          "proj_reb": 4,
+          "proj_ast": 2,
+          "proj_3pm": 1
+        }
+      ],
+      "home_top_players": [
+        {
+          "player": "Tyler Herro",
+          "player_id": "666633",
           "position": "G",
           "confidence_rate": 70,
           "proj_pts": 24,
@@ -1021,106 +808,54 @@
           "proj_3pm": 2
         },
         {
-          "player": "Nikola Jokic",
-          "player_id": "246",
-          "position": "C",
-          "confidence_rate": 0,
-          "proj_pts": 22,
-          "proj_reb": 12,
-          "proj_ast": 10,
-          "proj_3pm": 1
-        },
-        {
-          "player": "Christian Braun",
-          "player_id": "38017709",
+          "player": "Brayden Burries",
+          "player_id": "1091349754",
           "position": "G",
           "confidence_rate": 0,
-          "proj_pts": 11,
-          "proj_reb": 5,
+          "proj_pts": 14,
+          "proj_reb": 7,
           "proj_ast": 3,
           "proj_3pm": 1
         },
         {
-          "player": "Cameron Johnson",
-          "player_id": "666679",
+          "player": "Kyle Kuzma",
+          "player_id": "265",
           "position": "F",
           "confidence_rate": 0,
           "proj_pts": 10,
-          "proj_reb": 3,
-          "proj_ast": 3,
-          "proj_3pm": 1
-        },
-        {
-          "player": "Aaron Gordon",
-          "player_id": "177",
-          "position": "F",
-          "confidence_rate": 0,
-          "proj_pts": 8,
-          "proj_reb": 4,
-          "proj_ast": 3,
-          "proj_3pm": 0
-        }
-      ],
-      "home_top_players": [
-        {
-          "player": "Scottie Barnes",
-          "player_id": "17896055",
-          "position": "G",
-          "confidence_rate": 0,
-          "proj_pts": 28,
-          "proj_reb": 6,
-          "proj_ast": 6,
-          "proj_3pm": 1
-        },
-        {
-          "player": "Immanuel Quickley",
-          "player_id": "3547269",
-          "position": "G",
-          "confidence_rate": 80,
-          "proj_pts": 17,
-          "proj_reb": 5,
-          "proj_ast": 9,
-          "proj_3pm": 2
-        },
-        {
-          "player": "Jamison Battle",
-          "player_id": "1028243201",
-          "position": "F",
-          "confidence_rate": 80,
-          "proj_pts": 12,
-          "proj_reb": 3,
-          "proj_ast": 0,
-          "proj_3pm": 2
-        },
-        {
-          "player": "Ja'Kobe Walter",
-          "player_id": "1028029111",
-          "position": "G",
-          "confidence_rate": 70,
-          "proj_pts": 9,
           "proj_reb": 4,
           "proj_ast": 2,
           "proj_3pm": 2
         },
         {
-          "player": "Jakob Poeltl",
-          "player_id": "373",
-          "position": "C",
+          "player": "Jaime Jaquez Jr.",
+          "player_id": "56677785",
+          "position": "G",
           "confidence_rate": 0,
-          "proj_pts": 8,
-          "proj_reb": 9,
+          "proj_pts": 10,
+          "proj_reb": 5,
           "proj_ast": 3,
-          "proj_3pm": 0
+          "proj_3pm": 1
+        },
+        {
+          "player": "Kel'el Ware",
+          "player_id": "1028029127",
+          "position": "C",
+          "confidence_rate": 70,
+          "proj_pts": 10,
+          "proj_reb": 10,
+          "proj_ast": 1,
+          "proj_3pm": 1
         }
       ]
     },
     {
       "away_team": "NOP",
-      "home_team": "POR",
-      "tip_time_et": "6:00 PM ET",
-      "away_proj_score": 111,
-      "home_proj_score": 115,
-      "proj_total": 226,
+      "home_team": "SAC",
+      "tip_time_et": "10:00 PM ET",
+      "away_proj_score": 114,
+      "home_proj_score": 113,
+      "proj_total": 227,
       "injuries": [
         {
           "player": "Dejounte Murray",
@@ -1132,344 +867,10 @@
         },
         {
           "player": "Julian Reese",
-          "status": "Out"
-        },
-        {
-          "player": "Malik Dia",
-          "status": "Out"
-        },
-        {
-          "player": "Jaron Pierre Jr.",
-          "status": "Out"
+          "status": "Day-To-Day"
         },
         {
           "player": "Zion Williamson",
-          "status": "Out"
-        },
-        {
-          "player": "Shaedon Sharpe",
-          "status": "Out"
-        },
-        {
-          "player": "Ja Morant",
-          "status": "Available"
-        },
-        {
-          "player": "Vit Krejci",
-          "status": "Out"
-        },
-        {
-          "player": "Chris Youngblood",
-          "status": "Out"
-        },
-        {
-          "player": "Damian Lillard",
-          "status": "Out"
-        },
-        {
-          "player": "Hansen Yang",
-          "status": "Out"
-        },
-        {
-          "player": "Robert Williams III",
-          "status": "Out"
-        }
-      ],
-      "blowout_flag": false,
-      "away_top_players": [
-        {
-          "player": "Jordan Poole",
-          "player_id": "666848",
-          "position": "G",
-          "confidence_rate": 70,
-          "proj_pts": 22,
-          "proj_reb": 2,
-          "proj_ast": 3,
-          "proj_3pm": 2
-        },
-        {
-          "player": "Trey Murphy III",
-          "player_id": "18677986",
-          "position": "F",
-          "confidence_rate": 0,
-          "proj_pts": 15,
-          "proj_reb": 5,
-          "proj_ast": 3,
-          "proj_3pm": 2
-        },
-        {
-          "player": "Jeremiah Fears",
-          "player_id": "1057267077",
-          "position": "G",
-          "confidence_rate": 0,
-          "proj_pts": 13,
-          "proj_reb": 5,
-          "proj_ast": 6,
-          "proj_3pm": 1
-        },
-        {
-          "player": "Derik Queen",
-          "player_id": "1057274415",
-          "position": "C",
-          "confidence_rate": 80,
-          "proj_pts": 13,
-          "proj_reb": 8,
-          "proj_ast": 1,
-          "proj_3pm": 1
-        },
-        {
-          "player": "Saddiq Bey",
-          "player_id": "3547256",
-          "position": "F",
-          "confidence_rate": 0,
-          "proj_pts": 12,
-          "proj_reb": 6,
-          "proj_ast": 3,
-          "proj_3pm": 2
-        }
-      ],
-      "home_top_players": [
-        {
-          "player": "Deni Avdija",
-          "player_id": "3547242",
-          "position": "F",
-          "confidence_rate": 80,
-          "proj_pts": 30,
-          "proj_reb": 8,
-          "proj_ast": 7,
-          "proj_3pm": 2
-        },
-        {
-          "player": "Ja Morant",
-          "player_id": "666786",
-          "position": "G",
-          "confidence_rate": 0,
-          "proj_pts": 17,
-          "proj_reb": 2,
-          "proj_ast": 7,
-          "proj_3pm": 1
-        },
-        {
-          "player": "Scoot Henderson",
-          "player_id": "56677747",
-          "position": "G",
-          "confidence_rate": 70,
-          "proj_pts": 14,
-          "proj_reb": 3,
-          "proj_ast": 3,
-          "proj_3pm": 2
-        },
-        {
-          "player": "Jrue Holiday",
-          "player_id": "214",
-          "position": "G",
-          "confidence_rate": 0,
-          "proj_pts": 12,
-          "proj_reb": 4,
-          "proj_ast": 7,
-          "proj_3pm": 2
-        },
-        {
-          "player": "Donovan Clingan",
-          "player_id": "1028025344",
-          "position": "C",
-          "confidence_rate": 70,
-          "proj_pts": 10,
-          "proj_reb": 14,
-          "proj_ast": 3,
-          "proj_3pm": 1
-        }
-      ]
-    },
-    {
-      "away_team": "LAC",
-      "home_team": "GSW",
-      "tip_time_et": "8:30 PM ET",
-      "away_proj_score": 112,
-      "home_proj_score": 111,
-      "proj_total": 223,
-      "injuries": [
-        {
-          "player": "Bradley Beal",
-          "status": "Out"
-        },
-        {
-          "player": "Jordan Miller",
-          "status": "Out"
-        },
-        {
-          "player": "Yanic Konan Niederhauser",
-          "status": "Out"
-        },
-        {
-          "player": "Cam Christie",
-          "status": "Out"
-        },
-        {
-          "player": "Nick Martinelli",
-          "status": "Out"
-        },
-        {
-          "player": "Kristaps Porzingis",
-          "status": "Out"
-        },
-        {
-          "player": "Jimmy Butler",
-          "status": "Out"
-        },
-        {
-          "player": "Moses Moody",
-          "status": "Out"
-        },
-        {
-          "player": "Stephen Curry",
-          "status": "Out"
-        },
-        {
-          "player": "Gui Santos",
-          "status": "Questionable"
-        }
-      ],
-      "blowout_flag": false,
-      "away_top_players": [
-        {
-          "player": "Brandon Ingram",
-          "player_id": "227",
-          "position": "F",
-          "confidence_rate": null,
-          "proj_pts": 20,
-          "proj_reb": 5,
-          "proj_ast": 3,
-          "proj_3pm": 1
-        },
-        {
-          "player": "Darius Garland",
-          "player_id": "666581",
-          "position": "G",
-          "confidence_rate": 70,
-          "proj_pts": 16,
-          "proj_reb": 2,
-          "proj_ast": 6,
-          "proj_3pm": 2
-        },
-        {
-          "player": "Rui Hachimura",
-          "player_id": "666609",
-          "position": "F",
-          "confidence_rate": 70,
-          "proj_pts": 12,
-          "proj_reb": 7,
-          "proj_ast": 3,
-          "proj_3pm": 2
-        },
-        {
-          "player": "Brook Lopez",
-          "player_id": "283",
-          "position": "C",
-          "confidence_rate": 70,
-          "proj_pts": 12,
-          "proj_reb": 5,
-          "proj_ast": 2,
-          "proj_3pm": 2
-        },
-        {
-          "player": "Derrick Jones Jr.",
-          "player_id": "247",
-          "position": "F",
-          "confidence_rate": 70,
-          "proj_pts": 9,
-          "proj_reb": 3,
-          "proj_ast": 1,
-          "proj_3pm": 1
-        }
-      ],
-      "home_top_players": [
-        {
-          "player": "Yaxel Lendeborg",
-          "player_id": "1091351802",
-          "position": "F",
-          "confidence_rate": 70,
-          "proj_pts": 19,
-          "proj_reb": 9,
-          "proj_ast": 3,
-          "proj_3pm": 1
-        },
-        {
-          "player": "Brandin Podziemski",
-          "player_id": "56677858",
-          "position": "G",
-          "confidence_rate": 70,
-          "proj_pts": 14,
-          "proj_reb": 4,
-          "proj_ast": 3,
-          "proj_3pm": 2
-        },
-        {
-          "player": "Gui Santos",
-          "player_id": "57875092",
-          "position": "F",
-          "confidence_rate": 0,
-          "proj_pts": 13,
-          "proj_reb": 4,
-          "proj_ast": 2,
-          "proj_3pm": 1
-        },
-        {
-          "player": "De'Anthony Melton",
-          "player_id": "313",
-          "position": "G",
-          "confidence_rate": 70,
-          "proj_pts": 12,
-          "proj_reb": 3,
-          "proj_ast": 6,
-          "proj_3pm": 2
-        },
-        {
-          "player": "Charles Bassey",
-          "player_id": "17895854",
-          "position": "G",
-          "confidence_rate": 70,
-          "proj_pts": 9,
-          "proj_reb": 8,
-          "proj_ast": 1,
-          "proj_3pm": 0
-        }
-      ]
-    },
-    {
-      "away_team": "MIN",
-      "home_team": "SAC",
-      "tip_time_et": "9:00 PM ET",
-      "away_proj_score": null,
-      "home_proj_score": null,
-      "proj_total": null,
-      "injuries": [
-        {
-          "player": "Donte DiVincenzo",
-          "status": "Out"
-        },
-        {
-          "player": "Anthony Edwards",
-          "status": "Out"
-        },
-        {
-          "player": "Jaylen Clark",
-          "status": "Out"
-        },
-        {
-          "player": "LaMelo Ball",
-          "status": "Out"
-        },
-        {
-          "player": "Joan Beringer",
-          "status": "Available"
-        },
-        {
-          "player": "Rudy Gobert",
-          "status": "Questionable"
-        },
-        {
-          "player": "Rocco Zikarsky",
           "status": "Out"
         },
         {
@@ -1483,67 +884,59 @@
         {
           "player": "Zach LaVine",
           "status": "Out"
-        },
-        {
-          "player": "Jonathan Mogbo",
-          "status": "Out"
-        },
-        {
-          "player": "Sean Pedulla",
-          "status": "Out"
         }
       ],
       "blowout_flag": false,
       "away_top_players": [
         {
-          "player": "Jaden McDaniels",
-          "player_id": "3547259",
+          "player": "Trey Murphy III",
+          "player_id": "18677986",
           "position": "F",
-          "confidence_rate": 80,
-          "proj_pts": 28,
-          "proj_reb": 9,
-          "proj_ast": 5,
+          "confidence_rate": 70,
+          "proj_pts": 19,
+          "proj_reb": 5,
+          "proj_ast": 3,
           "proj_3pm": 2
         },
         {
-          "player": "Ayo Dosunmu",
-          "player_id": "17895983",
-          "position": "G",
-          "confidence_rate": 0,
-          "proj_pts": 21,
-          "proj_reb": 4,
-          "proj_ast": 5,
-          "proj_3pm": 3
-        },
-        {
-          "player": "Terrence Shannon Jr.",
-          "player_id": "1028028501",
+          "player": "Jordan Poole",
+          "player_id": "666848",
           "position": "G",
           "confidence_rate": 70,
-          "proj_pts": 12,
-          "proj_reb": 4,
-          "proj_ast": 5,
-          "proj_3pm": 1
+          "proj_pts": 19,
+          "proj_reb": 2,
+          "proj_ast": 3,
+          "proj_3pm": 2
         },
         {
-          "player": "Jonathan Kuminga",
-          "player_id": "17553979",
-          "position": "F",
-          "confidence_rate": 0,
-          "proj_pts": 11,
-          "proj_reb": 6,
-          "proj_ast": 2,
-          "proj_3pm": 1
-        },
-        {
-          "player": "Nah'Shon Hyland",
-          "player_id": "17896031",
+          "player": "Jeremiah Fears",
+          "player_id": "1057267077",
           "position": "G",
           "confidence_rate": 0,
-          "proj_pts": 10,
-          "proj_reb": 2,
-          "proj_ast": 5,
+          "proj_pts": 12,
+          "proj_reb": 5,
+          "proj_ast": 7,
+          "proj_3pm": 1
+        },
+        {
+          "player": "Saddiq Bey",
+          "player_id": "3547256",
+          "position": "F",
+          "confidence_rate": 0,
+          "proj_pts": 12,
+          "proj_reb": 6,
+          "proj_ast": 4,
           "proj_3pm": 2
+        },
+        {
+          "player": "Derik Queen",
+          "player_id": "1057274415",
+          "position": "C",
+          "confidence_rate": 70,
+          "proj_pts": 12,
+          "proj_reb": 8,
+          "proj_ast": 1,
+          "proj_3pm": 1
         }
       ],
       "home_top_players": [
@@ -1551,8 +944,8 @@
           "player": "Darius Acuff Jr.",
           "player_id": "1091338860",
           "position": "G",
-          "confidence_rate": 0,
-          "proj_pts": 24,
+          "confidence_rate": 70,
+          "proj_pts": 27,
           "proj_reb": 3,
           "proj_ast": 7,
           "proj_3pm": 2
@@ -1562,8 +955,8 @@
           "player_id": "406",
           "position": "F",
           "confidence_rate": 0,
-          "proj_pts": 14,
-          "proj_reb": 11,
+          "proj_pts": 15,
+          "proj_reb": 13,
           "proj_ast": 4,
           "proj_3pm": 0
         },
@@ -1571,20 +964,20 @@
           "player": "De'Andre Hunter",
           "player_id": "666656",
           "position": "F",
-          "confidence_rate": 70,
+          "confidence_rate": 0,
           "proj_pts": 12,
-          "proj_reb": 6,
-          "proj_ast": 4,
+          "proj_reb": 5,
+          "proj_ast": 3,
           "proj_3pm": 2
         },
         {
           "player": "Keegan Murray",
           "player_id": "38017688",
           "position": "F",
-          "confidence_rate": 80,
-          "proj_pts": 11,
+          "confidence_rate": 0,
+          "proj_pts": 10,
           "proj_reb": 5,
-          "proj_ast": 2,
+          "proj_ast": 1,
           "proj_3pm": 1
         },
         {
@@ -1592,14 +985,12 @@
           "player_id": "3547249",
           "position": "F",
           "confidence_rate": 70,
-          "proj_pts": 8,
-          "proj_reb": 4,
+          "proj_pts": 10,
+          "proj_reb": 5,
           "proj_ast": 1,
           "proj_3pm": 0
         }
-      ],
-      "status": "unavailable",
-      "unavailable_reason": "Projections under review"
+      ]
     }
   ]
 }
