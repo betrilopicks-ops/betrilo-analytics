@@ -1,8 +1,8 @@
 {
   "season": 2026,
-  "generated_at": "2026-11-24T06:01:18.990794-05:00",
-  "through_week": 11,
-  "player_count": 581,
+  "generated_at": "2026-12-01T06:01:08.066661-05:00",
+  "through_week": 12,
+  "player_count": 589,
   "players": {
     "00-0023459": {
       "player_name": "A.Rodgers",
@@ -206,6 +206,19 @@
             "carries": 2
           },
           "snap_pct": 100
+        },
+        {
+          "week": 12,
+          "opponent": "WAS",
+          "is_home": true,
+          "stats": {
+            "pass_yds": 66,
+            "pass_tds": 1,
+            "completions": 7,
+            "rush_yds": 2,
+            "carries": 2
+          },
+          "snap_pct": 76
         }
       ]
     },
@@ -389,6 +402,27 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "GB",
+          "is_home": true,
+          "stats": {
+            "pass_yds": 140,
+            "completions": 16,
+            "carries": 1
+          },
+          "snap_pct": 100,
+          "projected": {
+            "pass_tds": {
+              "projection": 1.5,
+              "model_version": "v2"
+            },
+            "pass_yds": {
+              "projection": 225.5,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -664,6 +698,29 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "ATL",
+          "is_home": true,
+          "stats": {
+            "pass_yds": 186,
+            "pass_tds": 1,
+            "completions": 19,
+            "rush_yds": -2,
+            "carries": 5
+          },
+          "snap_pct": 100,
+          "projected": {
+            "pass_tds": {
+              "projection": 1.5,
+              "model_version": "v2"
+            },
+            "pass_yds": {
+              "projection": 223.2,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -709,6 +766,13 @@
         {
           "week": 10,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "DAL",
+          "is_home": false,
+          "stats": {},
+          "snap_pct": 48
         }
       ]
     },
@@ -847,6 +911,28 @@
           },
           "snap_pct": 57,
           "target_share": 0.154
+        },
+        {
+          "week": 12,
+          "opponent": "SEA",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 13,
+            "receptions": 2,
+            "targets": 3
+          },
+          "snap_pct": 53,
+          "target_share": 0.086,
+          "projected": {
+            "receptions": {
+              "projection": 4.3,
+              "model_version": "v2"
+            },
+            "rec_yds": {
+              "projection": 36.9,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -1024,6 +1110,28 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "BUF",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 71,
+            "receptions": 4,
+            "targets": 7
+          },
+          "snap_pct": 79,
+          "target_share": 0.25,
+          "projected": {
+            "receptions": {
+              "projection": 3.7,
+              "model_version": "v2"
+            },
+            "rec_yds": {
+              "projection": 47.1,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -1192,6 +1300,29 @@
             "carries": 1
           },
           "snap_pct": 100
+        },
+        {
+          "week": 12,
+          "opponent": "MIA",
+          "is_home": false,
+          "stats": {
+            "pass_yds": 243,
+            "pass_tds": 1,
+            "completions": 14,
+            "rush_yds": -2,
+            "carries": 2
+          },
+          "snap_pct": 100,
+          "projected": {
+            "pass_tds": {
+              "projection": 1.2,
+              "model_version": "v2"
+            },
+            "pass_yds": {
+              "projection": 223.9,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -1507,6 +1638,28 @@
           },
           "snap_pct": 43,
           "target_share": 0.269
+        },
+        {
+          "week": 12,
+          "opponent": "SEA",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 39,
+            "receptions": 2,
+            "targets": 8
+          },
+          "snap_pct": 67,
+          "target_share": 0.229,
+          "projected": {
+            "rec_yds": {
+              "projection": 54.8,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 4.1,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -1678,6 +1831,17 @@
             "carries": 3
           },
           "snap_pct": 7
+        },
+        {
+          "week": 12,
+          "opponent": "IND",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 2,
+            "rush_tds": 1,
+            "carries": 2
+          },
+          "snap_pct": 5
         }
       ]
     },
@@ -1820,6 +1984,7 @@
             "receptions": 4,
             "targets": 6
           },
+          "snap_pct": 66,
           "target_share": 0.188,
           "projected": {
             "receptions": {
@@ -1831,6 +1996,18 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "ARI",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 66,
+            "receptions": 7,
+            "targets": 7
+          },
+          "snap_pct": 56,
+          "target_share": 0.233
         }
       ]
     },
@@ -2023,6 +2200,27 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "TB",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 14,
+            "receptions": 1,
+            "targets": 3
+          },
+          "target_share": 0.107,
+          "projected": {
+            "receptions": {
+              "projection": 2.5,
+              "model_version": "v2"
+            },
+            "rec_yds": {
+              "projection": 34.4,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -2069,6 +2267,12 @@
         {
           "week": 11,
           "opponent": "TB",
+          "is_home": true,
+          "stats": {}
+        },
+        {
+          "week": 12,
+          "opponent": "CHI",
           "is_home": true,
           "stats": {}
         }
@@ -2167,6 +2371,20 @@
           "opponent": "NYG",
           "is_home": false,
           "stats": {}
+        },
+        {
+          "week": 12,
+          "opponent": "TEN",
+          "is_home": true,
+          "stats": {
+            "rush_yds": 43,
+            "carries": 8,
+            "rec_yds": 22,
+            "receptions": 2,
+            "targets": 2
+          },
+          "snap_pct": 32,
+          "target_share": 0.067
         }
       ]
     },
@@ -2216,6 +2434,16 @@
         {
           "week": 7,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "ARI",
+          "is_home": false,
+          "stats": {
+            "rush_yds": -3,
+            "carries": 3
+          },
+          "snap_pct": 5
         }
       ]
     },
@@ -2582,6 +2810,28 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "DET",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 20,
+            "receptions": 3,
+            "targets": 5
+          },
+          "snap_pct": 56,
+          "target_share": 0.114,
+          "projected": {
+            "rec_yds": {
+              "projection": 34.9,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 3.5,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -2788,6 +3038,20 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "HOU",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 83,
+            "carries": 20,
+            "rec_yds": 3,
+            "receptions": 1,
+            "targets": 3
+          },
+          "snap_pct": 56,
+          "target_share": 0.143
         }
       ]
     },
@@ -3043,6 +3307,18 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "NYG",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 12,
+            "receptions": 1,
+            "targets": 3
+          },
+          "snap_pct": 77,
+          "target_share": 0.12
         }
       ]
     },
@@ -3253,6 +3529,30 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "PHI",
+          "is_home": true,
+          "stats": {
+            "pass_yds": 291,
+            "pass_tds": 2,
+            "completions": 19,
+            "rush_yds": 19,
+            "rush_tds": 1,
+            "carries": 2
+          },
+          "snap_pct": 100,
+          "projected": {
+            "pass_tds": {
+              "projection": 1.2,
+              "model_version": "v2"
+            },
+            "pass_yds": {
+              "projection": 225.3,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -3426,6 +3726,18 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "LAC",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 38,
+            "receptions": 5,
+            "targets": 5
+          },
+          "snap_pct": 63,
+          "target_share": 0.25
         }
       ]
     },
@@ -3624,6 +3936,30 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "CHI",
+          "is_home": true,
+          "stats": {
+            "pass_yds": 313,
+            "pass_tds": 1,
+            "completions": 25,
+            "rush_yds": 10,
+            "carries": 3,
+            "rec_yds": 3
+          },
+          "snap_pct": 100,
+          "projected": {
+            "pass_yds": {
+              "projection": 231.7,
+              "model_version": "v2"
+            },
+            "pass_tds": {
+              "projection": 2.0,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -3775,6 +4111,28 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "GB",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 14,
+            "receptions": 1,
+            "targets": 3
+          },
+          "snap_pct": 51,
+          "target_share": 0.143,
+          "projected": {
+            "rec_yds": {
+              "projection": 26.1,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 2.9,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -3941,6 +4299,29 @@
             },
             "pass_yds": {
               "projection": 227.1,
+              "model_version": "v2"
+            }
+          }
+        },
+        {
+          "week": 12,
+          "opponent": "HOU",
+          "is_home": false,
+          "stats": {
+            "pass_yds": 251,
+            "pass_tds": 1,
+            "completions": 13,
+            "rush_yds": 4,
+            "carries": 4
+          },
+          "snap_pct": 100,
+          "projected": {
+            "pass_tds": {
+              "projection": 1.2,
+              "model_version": "v2"
+            },
+            "pass_yds": {
+              "projection": 229.9,
               "model_version": "v2"
             }
           }
@@ -4300,6 +4681,35 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "SEA",
+          "is_home": true,
+          "stats": {
+            "rush_yds": 55,
+            "carries": 13,
+            "rec_yds": 26,
+            "rec_tds": 1,
+            "receptions": 5,
+            "targets": 6
+          },
+          "snap_pct": 84,
+          "target_share": 0.171,
+          "projected": {
+            "rec_yds": {
+              "projection": 49.9,
+              "model_version": "v2"
+            },
+            "rush_yds": {
+              "projection": 48.3,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 5.6,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -4486,6 +4896,29 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "SEA",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 55,
+            "rec_tds": 1,
+            "receptions": 2,
+            "targets": 8
+          },
+          "snap_pct": 92,
+          "target_share": 0.229,
+          "projected": {
+            "receptions": {
+              "projection": 5.2,
+              "model_version": "v2"
+            },
+            "rec_yds": {
+              "projection": 60.7,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -4664,6 +5097,31 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "ATL",
+          "is_home": true,
+          "stats": {
+            "rush_yds": 40,
+            "rush_tds": 1,
+            "carries": 9,
+            "rec_yds": 10,
+            "receptions": 3,
+            "targets": 3
+          },
+          "snap_pct": 41,
+          "target_share": 0.107,
+          "projected": {
+            "rush_yds": {
+              "projection": 53.0,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 2.1,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -4839,6 +5297,13 @@
           },
           "snap_pct": 42,
           "target_share": 0.05
+        },
+        {
+          "week": 12,
+          "opponent": "MIA",
+          "is_home": false,
+          "stats": {},
+          "snap_pct": 19
         }
       ]
     },
@@ -4872,6 +5337,18 @@
         {
           "week": 8,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "IND",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 5,
+            "receptions": 1,
+            "targets": 1
+          },
+          "snap_pct": 41,
+          "target_share": 0.045
         }
       ]
     },
@@ -5049,6 +5526,7 @@
             "receptions": 4,
             "targets": 4
           },
+          "snap_pct": 50,
           "target_share": 0.1,
           "projected": {
             "rush_yds": {
@@ -5056,6 +5534,16 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "NO",
+          "is_home": true,
+          "stats": {
+            "rush_yds": 64,
+            "carries": 14
+          },
+          "snap_pct": 49
         }
       ]
     },
@@ -5226,6 +5714,25 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "LV",
+          "is_home": true,
+          "stats": {
+            "pass_yds": 270,
+            "pass_tds": 1,
+            "completions": 24,
+            "rush_yds": 26,
+            "carries": 4
+          },
+          "snap_pct": 99,
+          "projected": {
+            "pass_yds": {
+              "projection": 223.6,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -5310,6 +5817,19 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "LAC",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 32,
+            "rec_tds": 1,
+            "receptions": 3,
+            "targets": 3
+          },
+          "snap_pct": 77,
+          "target_share": 0.15
         }
       ]
     },
@@ -5399,6 +5919,13 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "SF",
+          "is_home": false,
+          "stats": {},
+          "snap_pct": 19
         }
       ]
     },
@@ -5604,7 +6131,22 @@
             "receptions": 2,
             "targets": 3
           },
+          "snap_pct": 35,
           "target_share": 0.094
+        },
+        {
+          "week": 12,
+          "opponent": "ARI",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 30,
+            "carries": 6,
+            "rec_yds": 9,
+            "receptions": 2,
+            "targets": 4
+          },
+          "snap_pct": 31,
+          "target_share": 0.133
         }
       ]
     },
@@ -5935,6 +6477,28 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "BUF",
+          "is_home": false,
+          "stats": {
+            "pass_yds": 174,
+            "completions": 16,
+            "rush_yds": 2,
+            "carries": 3
+          },
+          "snap_pct": 100,
+          "projected": {
+            "pass_yds": {
+              "projection": 228.4,
+              "model_version": "v2"
+            },
+            "pass_tds": {
+              "projection": 1.8,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -6103,6 +6667,26 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "PIT",
+          "is_home": false,
+          "stats": {
+            "targets": 2
+          },
+          "snap_pct": 54,
+          "target_share": 0.05,
+          "projected": {
+            "receptions": {
+              "projection": 2.4,
+              "model_version": "v2"
+            },
+            "rec_yds": {
+              "projection": 23.6,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -6150,6 +6734,16 @@
           },
           "snap_pct": 42,
           "target_share": 0.19
+        },
+        {
+          "week": 12,
+          "opponent": "NE",
+          "is_home": true,
+          "stats": {
+            "targets": 2
+          },
+          "snap_pct": 40,
+          "target_share": 0.067
         }
       ]
     },
@@ -6181,6 +6775,18 @@
           },
           "snap_pct": 57,
           "target_share": 0.065
+        },
+        {
+          "week": 12,
+          "opponent": "WAS",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 6,
+            "receptions": 1,
+            "targets": 2
+          },
+          "snap_pct": 37,
+          "target_share": 0.074
         }
       ]
     },
@@ -6347,6 +6953,18 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "CIN",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 13,
+            "receptions": 1,
+            "targets": 2
+          },
+          "snap_pct": 20,
+          "target_share": 0.053
         }
       ]
     },
@@ -6521,6 +7139,29 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "SF",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 38,
+            "rec_tds": 1,
+            "receptions": 4,
+            "targets": 5
+          },
+          "snap_pct": 81,
+          "target_share": 0.208,
+          "projected": {
+            "rec_yds": {
+              "projection": 31.9,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 2.8,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -6668,6 +7309,27 @@
             "targets": 3
           },
           "target_share": 0.097
+        },
+        {
+          "week": 12,
+          "opponent": "CAR",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 39,
+            "receptions": 5,
+            "targets": 8
+          },
+          "target_share": 0.178,
+          "projected": {
+            "rec_yds": {
+              "projection": 33.9,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 3.7,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -6783,6 +7445,18 @@
           },
           "snap_pct": 29,
           "target_share": 0.036
+        },
+        {
+          "week": 12,
+          "opponent": "CHI",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 9,
+            "receptions": 1,
+            "targets": 1
+          },
+          "snap_pct": 13,
+          "target_share": 0.028
         }
       ]
     },
@@ -6997,6 +7671,28 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "PIT",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 4,
+            "receptions": 1,
+            "targets": 8
+          },
+          "snap_pct": 70,
+          "target_share": 0.2,
+          "projected": {
+            "receptions": {
+              "projection": 2.8,
+              "model_version": "v2"
+            },
+            "rec_yds": {
+              "projection": 33.9,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -7124,6 +7820,28 @@
             },
             "receptions": {
               "projection": 4.1,
+              "model_version": "v2"
+            }
+          }
+        },
+        {
+          "week": 12,
+          "opponent": "DAL",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 9,
+            "receptions": 1,
+            "targets": 2
+          },
+          "snap_pct": 15,
+          "target_share": 0.067,
+          "projected": {
+            "rec_yds": {
+              "projection": 40.1,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 3.9,
               "model_version": "v2"
             }
           }
@@ -7390,6 +8108,19 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "BAL",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 26,
+            "rec_tds": 1,
+            "receptions": 3,
+            "targets": 5
+          },
+          "snap_pct": 68,
+          "target_share": 0.132
         }
       ]
     },
@@ -7765,6 +8496,18 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "HOU",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 20,
+            "receptions": 2,
+            "targets": 3
+          },
+          "snap_pct": 52,
+          "target_share": 0.143
         }
       ]
     },
@@ -7808,6 +8551,27 @@
             "carries": 1
           },
           "snap_pct": 18
+        },
+        {
+          "week": 12,
+          "opponent": "DEN",
+          "is_home": true,
+          "stats": {
+            "pass_yds": 142,
+            "pass_tds": 1,
+            "completions": 9
+          },
+          "snap_pct": 100,
+          "projected": {
+            "pass_yds": {
+              "projection": 221.7,
+              "model_version": "v2"
+            },
+            "pass_tds": {
+              "projection": 1.1,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -8084,6 +8848,27 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "KC",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 15,
+            "receptions": 2,
+            "targets": 6
+          },
+          "target_share": 0.3,
+          "projected": {
+            "rec_yds": {
+              "projection": 48.7,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 3.7,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -8237,6 +9022,7 @@
             "receptions": 5,
             "targets": 6
           },
+          "snap_pct": 47,
           "target_share": 0.15,
           "projected": {
             "rec_yds": {
@@ -8248,6 +9034,18 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "NO",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 11,
+            "receptions": 1,
+            "targets": 2
+          },
+          "snap_pct": 31,
+          "target_share": 0.111
         }
       ]
     },
@@ -8350,6 +9148,18 @@
           },
           "snap_pct": 38,
           "target_share": 0.214
+        },
+        {
+          "week": 12,
+          "opponent": "JAX",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 9,
+            "receptions": 1,
+            "targets": 1
+          },
+          "snap_pct": 33,
+          "target_share": 0.029
         }
       ]
     },
@@ -8484,6 +9294,22 @@
             },
             "receptions": {
               "projection": 1.5,
+              "model_version": "v2"
+            }
+          }
+        },
+        {
+          "week": 12,
+          "opponent": "DAL",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 7,
+            "carries": 5
+          },
+          "snap_pct": 17,
+          "projected": {
+            "rush_yds": {
+              "projection": 66.6,
               "model_version": "v2"
             }
           }
@@ -8663,6 +9489,32 @@
             "carries": 6
           },
           "snap_pct": 100
+        },
+        {
+          "week": 12,
+          "opponent": "CAR",
+          "is_home": true,
+          "stats": {
+            "pass_yds": 323,
+            "pass_tds": 1,
+            "completions": 31,
+            "rush_yds": 20,
+            "carries": 2
+          },
+          "projected": {
+            "pass_tds": {
+              "projection": 1.1,
+              "model_version": "v2"
+            },
+            "pass_yds": {
+              "projection": 225.4,
+              "model_version": "v2"
+            },
+            "rush_yds": {
+              "projection": 17.9,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -8896,6 +9748,32 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "KC",
+          "is_home": true,
+          "stats": {
+            "pass_yds": 81,
+            "completions": 10,
+            "rush_yds": 43,
+            "carries": 7
+          },
+          "snap_pct": 100,
+          "projected": {
+            "rush_yds": {
+              "projection": 32.7,
+              "model_version": "v2"
+            },
+            "pass_tds": {
+              "projection": 1.1,
+              "model_version": "v2"
+            },
+            "pass_yds": {
+              "projection": 226.6,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -9034,6 +9912,29 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "SF",
+          "is_home": false,
+          "stats": {
+            "pass_yds": 211,
+            "pass_tds": 2,
+            "completions": 19,
+            "rush_yds": 26,
+            "carries": 2
+          },
+          "snap_pct": 100,
+          "projected": {
+            "pass_yds": {
+              "projection": 164.2,
+              "model_version": "v2"
+            },
+            "pass_tds": {
+              "projection": 1.2,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -9210,6 +10111,18 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "TEN",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 60,
+            "receptions": 6,
+            "targets": 8
+          },
+          "snap_pct": 88,
+          "target_share": 0.267
         }
       ]
     },
@@ -9407,6 +10320,21 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "HOU",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 41,
+            "rush_tds": 1,
+            "carries": 8,
+            "rec_yds": 24,
+            "receptions": 2,
+            "targets": 3
+          },
+          "snap_pct": 44,
+          "target_share": 0.143
         }
       ]
     },
@@ -9595,6 +10523,16 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "NYG",
+          "is_home": true,
+          "stats": {
+            "targets": 1
+          },
+          "snap_pct": 38,
+          "target_share": 0.04
         }
       ]
     },
@@ -9613,6 +10551,18 @@
         {
           "week": 10,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "DET",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 30,
+            "receptions": 2,
+            "targets": 4
+          },
+          "snap_pct": 47,
+          "target_share": 0.091
         }
       ]
     },
@@ -9723,6 +10673,16 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "MIN",
+          "is_home": false,
+          "stats": {
+            "targets": 1
+          },
+          "snap_pct": 32,
+          "target_share": 0.048
         }
       ]
     },
@@ -9976,6 +10936,29 @@
           },
           "snap_pct": 51,
           "target_share": 0.163
+        },
+        {
+          "week": 12,
+          "opponent": "ATL",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 73,
+            "rec_tds": 1,
+            "receptions": 5,
+            "targets": 6
+          },
+          "snap_pct": 64,
+          "target_share": 0.214,
+          "projected": {
+            "rec_yds": {
+              "projection": 34.1,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 3.6,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -10135,6 +11118,18 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "IND",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 29,
+            "carries": 8,
+            "targets": 1
+          },
+          "snap_pct": 46,
+          "target_share": 0.045
         }
       ]
     },
@@ -10326,6 +11321,20 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "JAX",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 75,
+            "carries": 20,
+            "rec_yds": 17,
+            "receptions": 5,
+            "targets": 5
+          },
+          "snap_pct": 96,
+          "target_share": 0.143
         }
       ]
     },
@@ -10525,6 +11534,13 @@
           "is_home": true,
           "stats": {},
           "snap_pct": 5
+        },
+        {
+          "week": 12,
+          "opponent": "KC",
+          "is_home": true,
+          "stats": {},
+          "snap_pct": 12
         }
       ]
     },
@@ -10662,6 +11678,28 @@
           },
           "snap_pct": 36,
           "target_share": 0.182
+        },
+        {
+          "week": 12,
+          "opponent": "KC",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 12,
+            "receptions": 2,
+            "targets": 2
+          },
+          "snap_pct": 28,
+          "target_share": 0.1,
+          "projected": {
+            "rec_yds": {
+              "projection": 27.4,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 2.5,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -10916,7 +11954,20 @@
             "receptions": 1,
             "targets": 1
           },
+          "snap_pct": 48,
           "target_share": 0.025
+        },
+        {
+          "week": 12,
+          "opponent": "NO",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 2,
+            "receptions": 1,
+            "targets": 1
+          },
+          "snap_pct": 54,
+          "target_share": 0.056
         }
       ]
     },
@@ -11092,6 +12143,28 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "DEN",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 36,
+            "rec_tds": 1,
+            "receptions": 3,
+            "targets": 4
+          },
+          "target_share": 0.308,
+          "projected": {
+            "rec_yds": {
+              "projection": 38.2,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 3.1,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -11224,6 +12297,18 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "CIN",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 9,
+            "receptions": 1,
+            "targets": 4
+          },
+          "snap_pct": 83,
+          "target_share": 0.105
         }
       ]
     },
@@ -11532,6 +12617,20 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "BAL",
+          "is_home": true,
+          "stats": {
+            "rush_yds": 35,
+            "carries": 13,
+            "rec_yds": 14,
+            "receptions": 2,
+            "targets": 3
+          },
+          "snap_pct": 57,
+          "target_share": 0.079
         }
       ]
     },
@@ -11684,6 +12783,16 @@
           },
           "snap_pct": 60,
           "target_share": 0.068
+        },
+        {
+          "week": 12,
+          "opponent": "KC",
+          "is_home": true,
+          "stats": {
+            "targets": 1
+          },
+          "snap_pct": 71,
+          "target_share": 0.05
         }
       ]
     },
@@ -12140,6 +13249,29 @@
             "targets": 4
           },
           "target_share": 0.154
+        },
+        {
+          "week": 12,
+          "opponent": "SEA",
+          "is_home": true,
+          "stats": {
+            "rush_yds": 22,
+            "carries": 5,
+            "rec_yds": 87,
+            "receptions": 6,
+            "targets": 8
+          },
+          "target_share": 0.229,
+          "projected": {
+            "rec_yds": {
+              "projection": 32.0,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 3.1,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -12347,6 +13479,20 @@
             "carries": 6
           },
           "snap_pct": 16
+        },
+        {
+          "week": 12,
+          "opponent": "DET",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 50,
+            "carries": 3,
+            "rec_yds": 17,
+            "receptions": 2,
+            "targets": 2
+          },
+          "snap_pct": 13,
+          "target_share": 0.045
         }
       ]
     },
@@ -12657,6 +13803,30 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "DEN",
+          "is_home": true,
+          "stats": {
+            "rush_yds": 71,
+            "carries": 11,
+            "rec_yds": 3,
+            "receptions": 1,
+            "targets": 1
+          },
+          "snap_pct": 38,
+          "target_share": 0.077,
+          "projected": {
+            "rush_yds": {
+              "projection": 30.9,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 2.0,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -12848,6 +14018,16 @@
           },
           "snap_pct": 19,
           "target_share": 0.048
+        },
+        {
+          "week": 12,
+          "opponent": "NYG",
+          "is_home": true,
+          "stats": {
+            "targets": 1
+          },
+          "snap_pct": 6,
+          "target_share": 0.04
         }
       ]
     },
@@ -13126,6 +14306,21 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "NYG",
+          "is_home": true,
+          "stats": {
+            "rush_yds": 133,
+            "rush_tds": 2,
+            "carries": 21,
+            "rec_yds": 46,
+            "receptions": 3,
+            "targets": 4
+          },
+          "snap_pct": 89,
+          "target_share": 0.16
         }
       ]
     },
@@ -13262,6 +14457,28 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "GB",
+          "is_home": true,
+          "stats": {
+            "rec_yds": -1,
+            "receptions": 2,
+            "targets": 2
+          },
+          "snap_pct": 83,
+          "target_share": 0.095,
+          "projected": {
+            "rec_yds": {
+              "projection": 16.3,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 2.4,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -13316,6 +14533,17 @@
         {
           "week": 9,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "DEN",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 7,
+            "receptions": 1,
+            "targets": 2
+          },
+          "target_share": 0.154
         }
       ]
     },
@@ -13417,6 +14645,28 @@
           },
           "snap_pct": 78,
           "target_share": 0.14
+        },
+        {
+          "week": 12,
+          "opponent": "ATL",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 10,
+            "receptions": 1,
+            "targets": 1
+          },
+          "snap_pct": 62,
+          "target_share": 0.036,
+          "projected": {
+            "rec_yds": {
+              "projection": 24.0,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 2.3,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -13601,6 +14851,29 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "LA",
+          "is_home": false,
+          "stats": {
+            "pass_yds": 198,
+            "pass_tds": 1,
+            "completions": 17,
+            "rush_yds": 7,
+            "carries": 1
+          },
+          "snap_pct": 100,
+          "projected": {
+            "pass_yds": {
+              "projection": 227.1,
+              "model_version": "v2"
+            },
+            "pass_tds": {
+              "projection": 1.5,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -13679,6 +14952,16 @@
           },
           "snap_pct": 10,
           "target_share": 0.115
+        },
+        {
+          "week": 12,
+          "opponent": "NYG",
+          "is_home": true,
+          "stats": {
+            "targets": 1
+          },
+          "snap_pct": 22,
+          "target_share": 0.04
         }
       ]
     },
@@ -13859,6 +15142,35 @@
             },
             "receptions": {
               "projection": 2.5,
+              "model_version": "v2"
+            }
+          }
+        },
+        {
+          "week": 12,
+          "opponent": "DET",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 65,
+            "rush_tds": 1,
+            "carries": 9,
+            "rec_yds": 97,
+            "receptions": 7,
+            "targets": 8
+          },
+          "snap_pct": 49,
+          "target_share": 0.182,
+          "projected": {
+            "rush_yds": {
+              "projection": 60.9,
+              "model_version": "v2"
+            },
+            "rec_yds": {
+              "projection": 19.8,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 2.6,
               "model_version": "v2"
             }
           }
@@ -14137,6 +15449,20 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "IND",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 4,
+            "carries": 1,
+            "rec_yds": -2,
+            "receptions": 1,
+            "targets": 1
+          },
+          "snap_pct": 50,
+          "target_share": 0.045
         }
       ]
     },
@@ -14313,6 +15639,28 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "ATL",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 74,
+            "receptions": 8,
+            "targets": 13
+          },
+          "snap_pct": 89,
+          "target_share": 0.464,
+          "projected": {
+            "rec_yds": {
+              "projection": 64.0,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 5.2,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -14405,6 +15753,13 @@
           "is_home": false,
           "stats": {},
           "snap_pct": 4
+        },
+        {
+          "week": 12,
+          "opponent": "WAS",
+          "is_home": true,
+          "stats": {},
+          "snap_pct": 8
         }
       ]
     },
@@ -14818,6 +16173,28 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "PHI",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 134,
+            "receptions": 7,
+            "targets": 10
+          },
+          "snap_pct": 88,
+          "target_share": 0.357,
+          "projected": {
+            "rec_yds": {
+              "projection": 104.6,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 8.0,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -15050,6 +16427,19 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "LV",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 70,
+            "rec_tds": 1,
+            "receptions": 5,
+            "targets": 8
+          },
+          "snap_pct": 67,
+          "target_share": 0.216
         }
       ]
     },
@@ -15224,6 +16614,7 @@
             "receptions": 2,
             "targets": 3
           },
+          "snap_pct": 97,
           "target_share": 0.075,
           "projected": {
             "rec_yds": {
@@ -15277,6 +16668,7 @@
           "stats": {
             "targets": 1
           },
+          "snap_pct": 24,
           "target_share": 0.031
         }
       ]
@@ -15358,6 +16750,18 @@
           },
           "snap_pct": 59,
           "target_share": 0.031
+        },
+        {
+          "week": 12,
+          "opponent": "PIT",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 17,
+            "receptions": 2,
+            "targets": 2
+          },
+          "snap_pct": 54,
+          "target_share": 0.05
         }
       ]
     },
@@ -15477,6 +16881,13 @@
           },
           "snap_pct": 19,
           "target_share": 0.023
+        },
+        {
+          "week": 12,
+          "opponent": "ATL",
+          "is_home": true,
+          "stats": {},
+          "snap_pct": 8
         }
       ]
     },
@@ -15565,6 +16976,20 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "MIN",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 11,
+            "carries": 1,
+            "rec_yds": 10,
+            "receptions": 2,
+            "targets": 2
+          },
+          "snap_pct": 87,
+          "target_share": 0.095
         }
       ]
     },
@@ -15748,6 +17173,7 @@
             "rush_yds": -1,
             "carries": 2
           },
+          "snap_pct": 100,
           "projected": {
             "pass_yds": {
               "projection": 228.9,
@@ -15755,6 +17181,30 @@
             },
             "pass_tds": {
               "projection": 2.5,
+              "model_version": "v2"
+            }
+          }
+        },
+        {
+          "week": 12,
+          "opponent": "NO",
+          "is_home": true,
+          "stats": {
+            "pass_yds": 141,
+            "pass_tds": 1,
+            "completions": 11,
+            "rush_yds": 35,
+            "rush_tds": 1,
+            "carries": 8
+          },
+          "snap_pct": 100,
+          "projected": {
+            "pass_yds": {
+              "projection": 226.0,
+              "model_version": "v2"
+            },
+            "pass_tds": {
+              "projection": 1.7,
               "model_version": "v2"
             }
           }
@@ -16031,6 +17481,16 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "HOU",
+          "is_home": false,
+          "stats": {
+            "targets": 1
+          },
+          "snap_pct": 69,
+          "target_share": 0.048
         }
       ]
     },
@@ -16197,6 +17657,18 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "BAL",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 102,
+            "receptions": 6,
+            "targets": 8
+          },
+          "snap_pct": 91,
+          "target_share": 0.211
         }
       ]
     },
@@ -16436,6 +17908,34 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "TB",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 198,
+            "rush_tds": 3,
+            "carries": 25,
+            "rec_yds": 22,
+            "receptions": 4,
+            "targets": 5
+          },
+          "target_share": 0.179,
+          "projected": {
+            "rush_yds": {
+              "projection": 52.4,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 2.8,
+              "model_version": "v2"
+            },
+            "rec_yds": {
+              "projection": 23.9,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -16613,6 +18113,13 @@
           "is_home": false,
           "stats": {},
           "snap_pct": 8
+        },
+        {
+          "week": 12,
+          "opponent": "TEN",
+          "is_home": true,
+          "stats": {},
+          "snap_pct": 10
         }
       ]
     },
@@ -16790,6 +18297,28 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "PIT",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 53,
+            "receptions": 5,
+            "targets": 8
+          },
+          "snap_pct": 66,
+          "target_share": 0.2,
+          "projected": {
+            "receptions": {
+              "projection": 3.0,
+              "model_version": "v2"
+            },
+            "rec_yds": {
+              "projection": 39.0,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -16955,7 +18484,8 @@
           "week": 11,
           "opponent": "CIN",
           "is_home": true,
-          "stats": {}
+          "stats": {},
+          "snap_pct": 31
         }
       ]
     },
@@ -17022,6 +18552,18 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "LV",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 42,
+            "receptions": 3,
+            "targets": 6
+          },
+          "snap_pct": 79,
+          "target_share": 0.162
         }
       ]
     },
@@ -17162,6 +18704,18 @@
           },
           "snap_pct": 65,
           "target_share": 0.135
+        },
+        {
+          "week": 12,
+          "opponent": "BUF",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 23,
+            "receptions": 3,
+            "targets": 3
+          },
+          "snap_pct": 58,
+          "target_share": 0.107
         }
       ]
     },
@@ -17251,6 +18805,18 @@
           },
           "snap_pct": 93,
           "target_share": 0.161
+        },
+        {
+          "week": 12,
+          "opponent": "WAS",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 49,
+            "receptions": 4,
+            "targets": 7
+          },
+          "snap_pct": 92,
+          "target_share": 0.259
         }
       ]
     },
@@ -17341,6 +18907,22 @@
           },
           "snap_pct": 74,
           "target_share": 0.071
+        },
+        {
+          "week": 12,
+          "opponent": "CHI",
+          "is_home": true,
+          "stats": {
+            "targets": 1
+          },
+          "snap_pct": 49,
+          "target_share": 0.028,
+          "projected": {
+            "receptions": {
+              "projection": 1.7,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -17440,6 +19022,24 @@
           "opponent": "BAL",
           "is_home": true,
           "stats": {}
+        }
+      ]
+    },
+    "00-0036841": {
+      "player_name": "A.Trammell",
+      "team": "JAX",
+      "position": "WR",
+      "games": [
+        {
+          "week": 7,
+          "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "TEN",
+          "is_home": true,
+          "stats": {},
+          "snap_pct": 2
         }
       ]
     },
@@ -17853,6 +19453,22 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "LAC",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 109,
+            "rush_tds": 3,
+            "carries": 18,
+            "rec_yds": 31,
+            "rec_tds": 1,
+            "receptions": 4,
+            "targets": 5
+          },
+          "snap_pct": 74,
+          "target_share": 0.25
         }
       ]
     },
@@ -17972,6 +19588,18 @@
           },
           "snap_pct": 48,
           "target_share": 0.038
+        },
+        {
+          "week": 12,
+          "opponent": "SEA",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 5,
+            "receptions": 1,
+            "targets": 2
+          },
+          "snap_pct": 36,
+          "target_share": 0.057
         }
       ]
     },
@@ -18213,6 +19841,28 @@
           },
           "snap_pct": 58,
           "target_share": 0.116
+        },
+        {
+          "week": 12,
+          "opponent": "DEN",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 1,
+            "receptions": 1,
+            "targets": 1
+          },
+          "snap_pct": 75,
+          "target_share": 0.077,
+          "projected": {
+            "rec_yds": {
+              "projection": 30.4,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 2.9,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -18411,6 +20061,7 @@
             "receptions": 5,
             "targets": 9
           },
+          "snap_pct": 97,
           "target_share": 0.225,
           "projected": {
             "receptions": {
@@ -18422,6 +20073,18 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "NO",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 15,
+            "receptions": 1,
+            "targets": 5
+          },
+          "snap_pct": 81,
+          "target_share": 0.278
         }
       ]
     },
@@ -18567,6 +20230,29 @@
             },
             "rec_yds": {
               "projection": 49.4,
+              "model_version": "v2"
+            }
+          }
+        },
+        {
+          "week": 12,
+          "opponent": "DAL",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 200,
+            "rec_tds": 2,
+            "receptions": 11,
+            "targets": 14
+          },
+          "snap_pct": 73,
+          "target_share": 0.467,
+          "projected": {
+            "rec_yds": {
+              "projection": 78.6,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 6.2,
               "model_version": "v2"
             }
           }
@@ -18729,6 +20415,31 @@
           "projected": {
             "rush_yds": {
               "projection": 23.7,
+              "model_version": "v2"
+            }
+          }
+        },
+        {
+          "week": 12,
+          "opponent": "CAR",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 23,
+            "receptions": 4,
+            "targets": 4
+          },
+          "target_share": 0.089,
+          "projected": {
+            "rush_yds": {
+              "projection": 35.6,
+              "model_version": "v2"
+            },
+            "rec_yds": {
+              "projection": 17.0,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 2.5,
               "model_version": "v2"
             }
           }
@@ -19011,6 +20722,28 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "CHI",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 146,
+            "receptions": 7,
+            "targets": 10
+          },
+          "snap_pct": 86,
+          "target_share": 0.278,
+          "projected": {
+            "receptions": {
+              "projection": 8.0,
+              "model_version": "v2"
+            },
+            "rec_yds": {
+              "projection": 104.8,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -19193,6 +20926,28 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "MIN",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 19,
+            "receptions": 3,
+            "targets": 5
+          },
+          "snap_pct": 84,
+          "target_share": 0.238,
+          "projected": {
+            "receptions": {
+              "projection": 2.5,
+              "model_version": "v2"
+            },
+            "rec_yds": {
+              "projection": 26.0,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -19386,6 +21141,19 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "TEN",
+          "is_home": true,
+          "stats": {
+            "pass_yds": 258,
+            "completions": 25,
+            "rush_yds": 1,
+            "rush_tds": 1,
+            "carries": 2
+          },
+          "snap_pct": 100
         }
       ]
     },
@@ -19429,6 +21197,19 @@
             "carries": 3
           },
           "snap_pct": 11
+        },
+        {
+          "week": 12,
+          "opponent": "SEA",
+          "is_home": true,
+          "stats": {
+            "pass_yds": 225,
+            "pass_tds": 2,
+            "completions": 18,
+            "rush_yds": 18,
+            "carries": 6
+          },
+          "snap_pct": 100
         }
       ]
     },
@@ -19522,6 +21303,20 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "CIN",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 47,
+            "carries": 15,
+            "rec_yds": 22,
+            "receptions": 5,
+            "targets": 5
+          },
+          "snap_pct": 39,
+          "target_share": 0.132
         }
       ]
     },
@@ -19569,6 +21364,18 @@
         {
           "week": 10,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "DAL",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 57,
+            "receptions": 3,
+            "targets": 5
+          },
+          "snap_pct": 32,
+          "target_share": 0.167
         }
       ]
     },
@@ -19879,6 +21686,32 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "PHI",
+          "is_home": true,
+          "stats": {
+            "rush_yds": 101,
+            "rush_tds": 2,
+            "carries": 29,
+            "rec_yds": 22,
+            "rec_tds": 1,
+            "receptions": 3,
+            "targets": 3
+          },
+          "snap_pct": 84,
+          "target_share": 0.107,
+          "projected": {
+            "rush_yds": {
+              "projection": 70.4,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 2.3,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -19948,6 +21781,13 @@
           },
           "snap_pct": 41,
           "target_share": 0.032
+        },
+        {
+          "week": 12,
+          "opponent": "WAS",
+          "is_home": true,
+          "stats": {},
+          "snap_pct": 63
         }
       ]
     },
@@ -20121,6 +21961,27 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "TB",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 5,
+            "receptions": 1,
+            "targets": 2
+          },
+          "target_share": 0.071,
+          "projected": {
+            "rec_yds": {
+              "projection": 24.6,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 2.4,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -20198,6 +22059,16 @@
         {
           "week": 10,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "PIT",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 11,
+            "carries": 1
+          },
+          "snap_pct": 20
         }
       ]
     },
@@ -20323,6 +22194,20 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "LA",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 3,
+            "carries": 1,
+            "rec_yds": 20,
+            "receptions": 2,
+            "targets": 3
+          },
+          "snap_pct": 37,
+          "target_share": 0.103
         }
       ]
     },
@@ -20396,6 +22281,13 @@
           "is_home": true,
           "stats": {},
           "snap_pct": 2
+        },
+        {
+          "week": 12,
+          "opponent": "CLE",
+          "is_home": false,
+          "stats": {},
+          "snap_pct": 20
         }
       ]
     },
@@ -20538,6 +22430,13 @@
           "is_home": true,
           "stats": {},
           "snap_pct": 2
+        },
+        {
+          "week": 12,
+          "opponent": "DAL",
+          "is_home": false,
+          "stats": {},
+          "snap_pct": 2
         }
       ]
     },
@@ -20574,6 +22473,12 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "SF",
+          "is_home": false,
+          "stats": {}
         }
       ]
     },
@@ -20667,6 +22572,15 @@
               "projection": 18.0,
               "model_version": "v2"
             }
+          }
+        },
+        {
+          "week": 12,
+          "opponent": "WAS",
+          "is_home": true,
+          "stats": {
+            "rush_yds": 54,
+            "carries": 8
           }
         }
       ]
@@ -20874,6 +22788,33 @@
             },
             "rec_yds": {
               "projection": 21.7,
+              "model_version": "v2"
+            }
+          }
+        },
+        {
+          "week": 12,
+          "opponent": "DEN",
+          "is_home": true,
+          "stats": {
+            "rush_yds": 46,
+            "carries": 20,
+            "receptions": 1,
+            "targets": 2
+          },
+          "snap_pct": 67,
+          "target_share": 0.154,
+          "projected": {
+            "rush_yds": {
+              "projection": 48.5,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 2.4,
+              "model_version": "v2"
+            },
+            "rec_yds": {
+              "projection": 25.6,
               "model_version": "v2"
             }
           }
@@ -21085,6 +23026,28 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "MIN",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 108,
+            "receptions": 6,
+            "targets": 10
+          },
+          "snap_pct": 89,
+          "target_share": 0.476,
+          "projected": {
+            "rec_yds": {
+              "projection": 66.2,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 4.4,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -21268,6 +23231,18 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "CIN",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 129,
+            "receptions": 7,
+            "targets": 11
+          },
+          "snap_pct": 89,
+          "target_share": 0.289
         }
       ]
     },
@@ -21465,6 +23440,30 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "CHI",
+          "is_home": true,
+          "stats": {
+            "rush_yds": 12,
+            "carries": 1,
+            "rec_yds": 68,
+            "receptions": 6,
+            "targets": 9
+          },
+          "snap_pct": 93,
+          "target_share": 0.25,
+          "projected": {
+            "rec_yds": {
+              "projection": 82.8,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 4.2,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -21635,6 +23634,28 @@
             },
             "receptions": {
               "projection": 7.7,
+              "model_version": "v2"
+            }
+          }
+        },
+        {
+          "week": 12,
+          "opponent": "PHI",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 67,
+            "receptions": 5,
+            "targets": 9
+          },
+          "snap_pct": 77,
+          "target_share": 0.321,
+          "projected": {
+            "receptions": {
+              "projection": 6.0,
+              "model_version": "v2"
+            },
+            "rec_yds": {
+              "projection": 86.7,
               "model_version": "v2"
             }
           }
@@ -21860,6 +23881,31 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "KC",
+          "is_home": true,
+          "stats": {
+            "rush_yds": 117,
+            "rush_tds": 1,
+            "carries": 32,
+            "rec_yds": 8,
+            "receptions": 1,
+            "targets": 1
+          },
+          "snap_pct": 62,
+          "target_share": 0.05,
+          "projected": {
+            "rush_yds": {
+              "projection": 81.7,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 1.6,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -21997,6 +24043,29 @@
           },
           "snap_pct": 60,
           "target_share": 0.212
+        },
+        {
+          "week": 12,
+          "opponent": "NYJ",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 48,
+            "rec_tds": 1,
+            "receptions": 7,
+            "targets": 8
+          },
+          "snap_pct": 68,
+          "target_share": 0.2,
+          "projected": {
+            "receptions": {
+              "projection": 2.5,
+              "model_version": "v2"
+            },
+            "rec_yds": {
+              "projection": 28.4,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -22158,7 +24227,22 @@
           "week": 11,
           "opponent": "CIN",
           "is_home": true,
-          "stats": {}
+          "stats": {},
+          "snap_pct": 22
+        },
+        {
+          "week": 12,
+          "opponent": "ARI",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 12,
+            "carries": 4,
+            "rec_yds": 4,
+            "receptions": 1,
+            "targets": 2
+          },
+          "snap_pct": 26,
+          "target_share": 0.067
         }
       ]
     },
@@ -22400,6 +24484,28 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "KC",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 33,
+            "receptions": 3,
+            "targets": 6
+          },
+          "snap_pct": 64,
+          "target_share": 0.3,
+          "projected": {
+            "rec_yds": {
+              "projection": 47.0,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 4.0,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -22577,6 +24683,21 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "WAS",
+          "is_home": true,
+          "stats": {
+            "rush_yds": 83,
+            "carries": 21,
+            "rec_yds": 13,
+            "rec_tds": 1,
+            "receptions": 1,
+            "targets": 1
+          },
+          "snap_pct": 76,
+          "target_share": 0.037
         }
       ]
     },
@@ -22841,6 +24962,16 @@
           "is_home": false,
           "stats": {},
           "snap_pct": 48
+        },
+        {
+          "week": 12,
+          "opponent": "NYG",
+          "is_home": true,
+          "stats": {
+            "targets": 1
+          },
+          "snap_pct": 19,
+          "target_share": 0.04
         }
       ]
     },
@@ -22975,6 +25106,13 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "LV",
+          "is_home": true,
+          "stats": {},
+          "snap_pct": 7
         }
       ]
     },
@@ -23037,6 +25175,16 @@
           },
           "snap_pct": 28,
           "target_share": 0.03
+        },
+        {
+          "week": 12,
+          "opponent": "PHI",
+          "is_home": true,
+          "stats": {
+            "rush_yds": 21,
+            "carries": 5
+          },
+          "snap_pct": 9
         }
       ]
     },
@@ -23118,6 +25266,13 @@
           "is_home": true,
           "stats": {},
           "snap_pct": 15
+        },
+        {
+          "week": 12,
+          "opponent": "CHI",
+          "is_home": true,
+          "stats": {},
+          "snap_pct": 1
         }
       ]
     },
@@ -23217,6 +25372,27 @@
           "projected": {
             "rush_yds": {
               "projection": 44.5,
+              "model_version": "v2"
+            }
+          }
+        },
+        {
+          "week": 12,
+          "opponent": "ATL",
+          "is_home": true,
+          "stats": {
+            "rush_yds": 58,
+            "rush_tds": 1,
+            "carries": 12,
+            "rec_yds": 7,
+            "receptions": 1,
+            "targets": 1
+          },
+          "snap_pct": 52,
+          "target_share": 0.036,
+          "projected": {
+            "rush_yds": {
+              "projection": 47.8,
               "model_version": "v2"
             }
           }
@@ -23364,6 +25540,26 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "SF",
+          "is_home": false,
+          "stats": {
+            "targets": 1
+          },
+          "snap_pct": 69,
+          "target_share": 0.042,
+          "projected": {
+            "rec_yds": {
+              "projection": 28.4,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 2.6,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -23405,6 +25601,12 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "GB",
+          "is_home": true,
+          "stats": {}
         }
       ]
     },
@@ -23457,6 +25659,12 @@
         {
           "week": 11,
           "opponent": "DAL",
+          "is_home": false,
+          "stats": {}
+        },
+        {
+          "week": 12,
+          "opponent": "JAX",
           "is_home": false,
           "stats": {}
         }
@@ -23575,6 +25783,27 @@
             "targets": 3
           },
           "target_share": 0.1
+        },
+        {
+          "week": 12,
+          "opponent": "TB",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 5,
+            "receptions": 1,
+            "targets": 1
+          },
+          "target_share": 0.036,
+          "projected": {
+            "rec_yds": {
+              "projection": 19.5,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 2.0,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -23676,6 +25905,16 @@
           },
           "snap_pct": 14,
           "target_share": 0.03
+        },
+        {
+          "week": 12,
+          "opponent": "NYJ",
+          "is_home": true,
+          "stats": {
+            "targets": 1
+          },
+          "snap_pct": 30,
+          "target_share": 0.025
         }
       ]
     },
@@ -23826,6 +26065,28 @@
           },
           "snap_pct": 90,
           "target_share": 0.25
+        },
+        {
+          "week": 12,
+          "opponent": "MIA",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 94,
+            "receptions": 4,
+            "targets": 5
+          },
+          "snap_pct": 76,
+          "target_share": 0.25,
+          "projected": {
+            "rec_yds": {
+              "projection": 50.4,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 4.3,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -24120,7 +26381,20 @@
             "receptions": 2,
             "targets": 3
           },
+          "snap_pct": 72,
           "target_share": 0.094
+        },
+        {
+          "week": 12,
+          "opponent": "ARI",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 18,
+            "receptions": 1,
+            "targets": 2
+          },
+          "snap_pct": 57,
+          "target_share": 0.067
         }
       ]
     },
@@ -24307,6 +26581,19 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "WAS",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 67,
+            "rec_tds": 1,
+            "receptions": 6,
+            "targets": 9
+          },
+          "snap_pct": 94,
+          "target_share": 0.333
         }
       ]
     },
@@ -24597,6 +26884,21 @@
           },
           "snap_pct": 15,
           "target_share": 0.03
+        },
+        {
+          "week": 12,
+          "opponent": "PHI",
+          "is_home": true,
+          "stats": {
+            "rush_yds": 10,
+            "carries": 1,
+            "rec_yds": 31,
+            "rec_tds": 1,
+            "receptions": 1,
+            "targets": 3
+          },
+          "snap_pct": 14,
+          "target_share": 0.107
         }
       ]
     },
@@ -24780,6 +27082,7 @@
             "receptions": 4,
             "targets": 5
           },
+          "snap_pct": 72,
           "target_share": 0.156,
           "projected": {
             "receptions": {
@@ -24791,6 +27094,18 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "ARI",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 28,
+            "receptions": 4,
+            "targets": 7
+          },
+          "snap_pct": 74,
+          "target_share": 0.233
         }
       ]
     },
@@ -25295,6 +27610,18 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "IND",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 30,
+            "receptions": 1,
+            "targets": 2
+          },
+          "snap_pct": 79,
+          "target_share": 0.091
         }
       ]
     },
@@ -25514,6 +27841,35 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "GB",
+          "is_home": true,
+          "stats": {
+            "rush_yds": 46,
+            "rush_tds": 1,
+            "carries": 12,
+            "rec_yds": 19,
+            "receptions": 4,
+            "targets": 5
+          },
+          "snap_pct": 49,
+          "target_share": 0.238,
+          "projected": {
+            "rec_yds": {
+              "projection": 21.5,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 3.3,
+              "model_version": "v2"
+            },
+            "rush_yds": {
+              "projection": 63.9,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -25773,6 +28129,16 @@
           },
           "snap_pct": 50,
           "target_share": 0.048
+        },
+        {
+          "week": 12,
+          "opponent": "NE",
+          "is_home": true,
+          "stats": {
+            "targets": 1
+          },
+          "snap_pct": 67,
+          "target_share": 0.033
         }
       ]
     },
@@ -25847,6 +28213,13 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "LA",
+          "is_home": false,
+          "stats": {},
+          "snap_pct": 2
         }
       ]
     },
@@ -26139,6 +28512,18 @@
           },
           "snap_pct": 42,
           "target_share": 0.036
+        },
+        {
+          "week": 12,
+          "opponent": "JAX",
+          "is_home": false,
+          "stats": {
+            "rec_yds": -1,
+            "receptions": 1,
+            "targets": 2
+          },
+          "snap_pct": 56,
+          "target_share": 0.057
         }
       ]
     },
@@ -26410,6 +28795,32 @@
           },
           "snap_pct": 63,
           "target_share": 0.15
+        },
+        {
+          "week": 12,
+          "opponent": "MIA",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 23,
+            "carries": 11,
+            "targets": 2
+          },
+          "snap_pct": 35,
+          "target_share": 0.1,
+          "projected": {
+            "rec_yds": {
+              "projection": 30.3,
+              "model_version": "v2"
+            },
+            "rush_yds": {
+              "projection": 56.5,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 3.0,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -26596,6 +29007,29 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "LA",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 65,
+            "rec_tds": 1,
+            "receptions": 4,
+            "targets": 4
+          },
+          "snap_pct": 57,
+          "target_share": 0.138,
+          "projected": {
+            "receptions": {
+              "projection": 3.7,
+              "model_version": "v2"
+            },
+            "rec_yds": {
+              "projection": 67.4,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -26865,6 +29299,27 @@
           },
           "snap_pct": 97,
           "target_share": 0.097
+        },
+        {
+          "week": 12,
+          "opponent": "CAR",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 60,
+            "receptions": 5,
+            "targets": 8
+          },
+          "target_share": 0.178,
+          "projected": {
+            "receptions": {
+              "projection": 2.9,
+              "model_version": "v2"
+            },
+            "rec_yds": {
+              "projection": 28.5,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -27078,6 +29533,20 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "GB",
+          "is_home": true,
+          "stats": {
+            "rush_yds": 11,
+            "carries": 2,
+            "rec_yds": 4,
+            "receptions": 1,
+            "targets": 1
+          },
+          "snap_pct": 23,
+          "target_share": 0.048
         }
       ]
     },
@@ -27229,6 +29698,16 @@
           },
           "snap_pct": 4,
           "target_share": 0.034
+        },
+        {
+          "week": 12,
+          "opponent": "WAS",
+          "is_home": true,
+          "stats": {
+            "rush_yds": 3,
+            "carries": 2
+          },
+          "snap_pct": 5
         }
       ]
     },
@@ -27351,6 +29830,12 @@
           "week": 11,
           "opponent": "PHI",
           "is_home": false,
+          "stats": {}
+        },
+        {
+          "week": 12,
+          "opponent": "DEN",
+          "is_home": true,
           "stats": {}
         }
       ]
@@ -27632,6 +30117,19 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "LAC",
+          "is_home": false,
+          "stats": {
+            "pass_yds": 188,
+            "pass_tds": 2,
+            "completions": 17,
+            "rush_yds": 12,
+            "carries": 2
+          },
+          "snap_pct": 95
         }
       ]
     },
@@ -27749,6 +30247,17 @@
           },
           "snap_pct": 1,
           "target_share": 0.026
+        },
+        {
+          "week": 12,
+          "opponent": "IND",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 49,
+            "rush_tds": 1,
+            "carries": 1
+          },
+          "snap_pct": 2
         }
       ]
     },
@@ -27853,6 +30362,18 @@
           "opponent": "IND",
           "is_home": true,
           "stats": {}
+        },
+        {
+          "week": 12,
+          "opponent": "BAL",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 2,
+            "receptions": 1,
+            "targets": 1
+          },
+          "snap_pct": 1,
+          "target_share": 0.026
         }
       ]
     },
@@ -28077,6 +30598,35 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "MIN",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 151,
+            "rush_tds": 1,
+            "carries": 27,
+            "rec_yds": 32,
+            "receptions": 2,
+            "targets": 2
+          },
+          "snap_pct": 82,
+          "target_share": 0.095,
+          "projected": {
+            "receptions": {
+              "projection": 2.7,
+              "model_version": "v2"
+            },
+            "rec_yds": {
+              "projection": 22.0,
+              "model_version": "v2"
+            },
+            "rush_yds": {
+              "projection": 82.4,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -28281,6 +30831,29 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "SF",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 138,
+            "rec_tds": 1,
+            "receptions": 7,
+            "targets": 8
+          },
+          "snap_pct": 99,
+          "target_share": 0.333,
+          "projected": {
+            "receptions": {
+              "projection": 7.6,
+              "model_version": "v2"
+            },
+            "rec_yds": {
+              "projection": 107.8,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -28419,6 +30992,18 @@
           },
           "snap_pct": 77,
           "target_share": 0.095
+        },
+        {
+          "week": 12,
+          "opponent": "NE",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 22,
+            "receptions": 1,
+            "targets": 3
+          },
+          "snap_pct": 70,
+          "target_share": 0.1
         }
       ]
     },
@@ -29129,6 +31714,18 @@
           },
           "snap_pct": 80,
           "target_share": 0.27
+        },
+        {
+          "week": 12,
+          "opponent": "CLE",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 24,
+            "receptions": 1,
+            "targets": 2
+          },
+          "snap_pct": 67,
+          "target_share": 0.143
         }
       ]
     },
@@ -29276,6 +31873,16 @@
           "is_home": true,
           "stats": {},
           "snap_pct": 8
+        },
+        {
+          "week": 12,
+          "opponent": "NE",
+          "is_home": true,
+          "stats": {
+            "rush_yds": -3,
+            "carries": 1
+          },
+          "snap_pct": 5
         }
       ]
     },
@@ -29521,6 +32128,7 @@
             "receptions": 5,
             "targets": 8
           },
+          "snap_pct": 59,
           "target_share": 0.2,
           "projected": {
             "rush_yds": {
@@ -29536,6 +32144,20 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "NO",
+          "is_home": true,
+          "stats": {
+            "rush_yds": 27,
+            "carries": 12,
+            "rec_yds": 3,
+            "receptions": 1,
+            "targets": 2
+          },
+          "snap_pct": 59,
+          "target_share": 0.111
         }
       ]
     },
@@ -30028,6 +32650,18 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "TEN",
+          "is_home": true,
+          "stats": {
+            "rush_yds": 38,
+            "rush_tds": 3,
+            "carries": 12,
+            "targets": 1
+          },
+          "target_share": 0.033
         }
       ]
     },
@@ -30221,6 +32855,18 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "BAL",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 11,
+            "receptions": 1,
+            "targets": 3
+          },
+          "snap_pct": 79,
+          "target_share": 0.079
         }
       ]
     },
@@ -30256,6 +32902,18 @@
         {
           "week": 6,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "NO",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 51,
+            "receptions": 2,
+            "targets": 3
+          },
+          "snap_pct": 61,
+          "target_share": 0.167
         }
       ]
     },
@@ -30420,6 +33078,20 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "LAC",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 2,
+            "carries": 1,
+            "rec_yds": 18,
+            "receptions": 2,
+            "targets": 3
+          },
+          "snap_pct": 56,
+          "target_share": 0.15
         }
       ]
     },
@@ -30546,6 +33218,13 @@
           "is_home": true,
           "stats": {},
           "snap_pct": 17
+        },
+        {
+          "week": 12,
+          "opponent": "SEA",
+          "is_home": true,
+          "stats": {},
+          "snap_pct": 5
         }
       ]
     },
@@ -30567,6 +33246,13 @@
           },
           "snap_pct": 37,
           "target_share": 0.045
+        },
+        {
+          "week": 12,
+          "opponent": "KC",
+          "is_home": true,
+          "stats": {},
+          "snap_pct": 39
         }
       ]
     },
@@ -30644,6 +33330,20 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "LA",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 4,
+            "carries": 1,
+            "rec_yds": 22,
+            "receptions": 4,
+            "targets": 5
+          },
+          "snap_pct": 41,
+          "target_share": 0.172
         }
       ]
     },
@@ -30719,6 +33419,12 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "BAL",
+          "is_home": true,
+          "stats": {}
         }
       ]
     },
@@ -30806,6 +33512,16 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "LV",
+          "is_home": true,
+          "stats": {
+            "targets": 1
+          },
+          "snap_pct": 45,
+          "target_share": 0.027
         }
       ]
     },
@@ -30966,6 +33682,18 @@
           "is_home": true,
           "stats": {},
           "snap_pct": 29
+        },
+        {
+          "week": 12,
+          "opponent": "PHI",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 3,
+            "receptions": 1,
+            "targets": 1
+          },
+          "snap_pct": 22,
+          "target_share": 0.036
         }
       ]
     },
@@ -31068,6 +33796,18 @@
           },
           "snap_pct": 41,
           "target_share": 0.062
+        },
+        {
+          "week": 12,
+          "opponent": "PIT",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 6,
+            "receptions": 1,
+            "targets": 2
+          },
+          "snap_pct": 37,
+          "target_share": 0.05
         }
       ]
     },
@@ -31436,6 +34176,12 @@
           },
           "snap_pct": 24,
           "target_share": 0.033
+        },
+        {
+          "week": 12,
+          "opponent": "TB",
+          "is_home": false,
+          "stats": {}
         }
       ]
     },
@@ -31507,6 +34253,12 @@
           "is_home": true,
           "stats": {},
           "snap_pct": 3
+        },
+        {
+          "week": 12,
+          "opponent": "CHI",
+          "is_home": true,
+          "stats": {}
         }
       ]
     },
@@ -31701,6 +34453,28 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "KC",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 13,
+            "receptions": 2,
+            "targets": 2
+          },
+          "snap_pct": 38,
+          "target_share": 0.1,
+          "projected": {
+            "receptions": {
+              "projection": 3.0,
+              "model_version": "v2"
+            },
+            "rec_yds": {
+              "projection": 41.7,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -31884,6 +34658,18 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "TEN",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 58,
+            "receptions": 5,
+            "targets": 5
+          },
+          "snap_pct": 58,
+          "target_share": 0.167
         }
       ]
     },
@@ -31917,6 +34703,12 @@
           },
           "snap_pct": 9,
           "target_share": 0.053
+        },
+        {
+          "week": 12,
+          "opponent": "IND",
+          "is_home": false,
+          "stats": {}
         }
       ]
     },
@@ -31972,6 +34764,17 @@
         {
           "week": 10,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "CAR",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 9,
+            "receptions": 1,
+            "targets": 1
+          },
+          "target_share": 0.022
         }
       ]
     },
@@ -32091,6 +34894,25 @@
             "targets": 2
           },
           "target_share": 0.062
+        },
+        {
+          "week": 12,
+          "opponent": "PIT",
+          "is_home": false,
+          "stats": {
+            "rush_yds": -2,
+            "carries": 1
+          },
+          "projected": {
+            "rec_yds": {
+              "projection": 16.3,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 1.5,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -32174,6 +34996,19 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "BAL",
+          "is_home": true,
+          "stats": {
+            "carries": 1,
+            "rec_yds": 64,
+            "receptions": 4,
+            "targets": 6
+          },
+          "snap_pct": 47,
+          "target_share": 0.158
         }
       ]
     },
@@ -32492,6 +35327,28 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "LA",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 24,
+            "receptions": 3,
+            "targets": 5
+          },
+          "snap_pct": 98,
+          "target_share": 0.172,
+          "projected": {
+            "rec_yds": {
+              "projection": 38.2,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 3.6,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -32652,6 +35509,28 @@
             },
             "receptions": {
               "projection": 3.3,
+              "model_version": "v2"
+            }
+          }
+        },
+        {
+          "week": 12,
+          "opponent": "BUF",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 13,
+            "receptions": 1,
+            "targets": 4
+          },
+          "snap_pct": 30,
+          "target_share": 0.143,
+          "projected": {
+            "rec_yds": {
+              "projection": 39.2,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 3.7,
               "model_version": "v2"
             }
           }
@@ -33064,6 +35943,16 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "WAS",
+          "is_home": true,
+          "stats": {
+            "targets": 3
+          },
+          "snap_pct": 65,
+          "target_share": 0.111
         }
       ]
     },
@@ -33366,6 +36255,20 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "HOU",
+          "is_home": false,
+          "stats": {
+            "carries": 2,
+            "rec_yds": 110,
+            "rec_tds": 1,
+            "receptions": 5,
+            "targets": 7
+          },
+          "snap_pct": 84,
+          "target_share": 0.333
         }
       ]
     },
@@ -33562,6 +36465,29 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "CHI",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 44,
+            "rec_tds": 1,
+            "receptions": 4,
+            "targets": 5
+          },
+          "snap_pct": 94,
+          "target_share": 0.139,
+          "projected": {
+            "rec_yds": {
+              "projection": 58.8,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 4.8,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -33734,6 +36660,19 @@
           },
           "snap_pct": 67,
           "target_share": 0.108
+        },
+        {
+          "week": 12,
+          "opponent": "CLE",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 73,
+            "rec_tds": 1,
+            "receptions": 5,
+            "targets": 5
+          },
+          "snap_pct": 76,
+          "target_share": 0.357
         }
       ]
     },
@@ -33848,6 +36787,28 @@
             },
             "rec_yds": {
               "projection": 59.7,
+              "model_version": "v2"
+            }
+          }
+        },
+        {
+          "week": 12,
+          "opponent": "BUF",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 19,
+            "receptions": 2,
+            "targets": 5
+          },
+          "snap_pct": 72,
+          "target_share": 0.179,
+          "projected": {
+            "rec_yds": {
+              "projection": 60.0,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 5.3,
               "model_version": "v2"
             }
           }
@@ -33977,6 +36938,18 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "GB",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 14,
+            "receptions": 2,
+            "targets": 2
+          },
+          "snap_pct": 21,
+          "target_share": 0.095
         }
       ]
     },
@@ -34401,6 +37374,35 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "CHI",
+          "is_home": true,
+          "stats": {
+            "rush_yds": 205,
+            "rush_tds": 3,
+            "carries": 21,
+            "rec_yds": 47,
+            "receptions": 5,
+            "targets": 5
+          },
+          "snap_pct": 75,
+          "target_share": 0.139,
+          "projected": {
+            "rush_yds": {
+              "projection": 122.5,
+              "model_version": "v2"
+            },
+            "rec_yds": {
+              "projection": 46.7,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 5.3,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -34633,6 +37635,26 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "TB",
+          "is_home": false,
+          "stats": {
+            "pass_yds": 304,
+            "pass_tds": 2,
+            "completions": 22
+          },
+          "projected": {
+            "pass_tds": {
+              "projection": 1.6,
+              "model_version": "v2"
+            },
+            "pass_yds": {
+              "projection": 227.2,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -34828,6 +37850,29 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "BAL",
+          "is_home": true,
+          "stats": {
+            "pass_yds": 346,
+            "pass_tds": 2,
+            "completions": 26,
+            "rush_yds": 27,
+            "carries": 5
+          },
+          "snap_pct": 100,
+          "projected": {
+            "pass_tds": {
+              "projection": 1.3,
+              "model_version": "v2"
+            },
+            "pass_yds": {
+              "projection": 225.7,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -34857,6 +37902,33 @@
             "carries": 1
           },
           "snap_pct": 6
+        },
+        {
+          "week": 12,
+          "opponent": "NYG",
+          "is_home": true,
+          "stats": {
+            "pass_yds": 198,
+            "completions": 14,
+            "rush_yds": 53,
+            "rush_tds": 1,
+            "carries": 13,
+            "rec_yds": -8,
+            "receptions": 1,
+            "targets": 1
+          },
+          "snap_pct": 100,
+          "target_share": 0.04,
+          "projected": {
+            "pass_yds": {
+              "projection": 225.1,
+              "model_version": "v2"
+            },
+            "pass_tds": {
+              "projection": 1.0,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -34926,6 +37998,30 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "SF",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 58,
+            "carries": 15,
+            "rec_yds": 12,
+            "receptions": 3,
+            "targets": 3
+          },
+          "snap_pct": 63,
+          "target_share": 0.125,
+          "projected": {
+            "rush_yds": {
+              "projection": 50.2,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 1.7,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -35262,6 +38358,18 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "IND",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 77,
+            "receptions": 4,
+            "targets": 6
+          },
+          "snap_pct": 77,
+          "target_share": 0.273
         }
       ]
     },
@@ -35445,6 +38553,12 @@
         {
           "week": 5,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "TB",
+          "is_home": false,
+          "stats": {}
         }
       ]
     },
@@ -35548,7 +38662,15 @@
           "week": 11,
           "opponent": "CIN",
           "is_home": true,
-          "stats": {}
+          "stats": {},
+          "snap_pct": 15
+        },
+        {
+          "week": 12,
+          "opponent": "ARI",
+          "is_home": false,
+          "stats": {},
+          "snap_pct": 3
         }
       ]
     },
@@ -35619,6 +38741,12 @@
           "week": 10,
           "opponent": "CLE",
           "is_home": false,
+          "stats": {}
+        },
+        {
+          "week": 12,
+          "opponent": "BAL",
+          "is_home": true,
           "stats": {}
         }
       ]
@@ -35826,6 +38954,34 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "CAR",
+          "is_home": true,
+          "stats": {
+            "rush_yds": 144,
+            "rush_tds": 2,
+            "carries": 15,
+            "rec_yds": 13,
+            "receptions": 2,
+            "targets": 2
+          },
+          "target_share": 0.044,
+          "projected": {
+            "rec_yds": {
+              "projection": 16.8,
+              "model_version": "v2"
+            },
+            "rush_yds": {
+              "projection": 92.9,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 2.8,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -35967,6 +39123,20 @@
           },
           "snap_pct": 22,
           "target_share": 0.036
+        },
+        {
+          "week": 12,
+          "opponent": "CHI",
+          "is_home": true,
+          "stats": {
+            "rush_yds": 19,
+            "carries": 6,
+            "rec_yds": -4,
+            "receptions": 2,
+            "targets": 3
+          },
+          "snap_pct": 25,
+          "target_share": 0.083
         }
       ]
     },
@@ -36073,6 +39243,13 @@
           "is_home": true,
           "stats": {},
           "snap_pct": 11
+        },
+        {
+          "week": 12,
+          "opponent": "SEA",
+          "is_home": true,
+          "stats": {},
+          "snap_pct": 14
         }
       ]
     },
@@ -36124,6 +39301,34 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "CIN",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 21,
+            "carries": 6
+          },
+          "snap_pct": 41
+        }
+      ]
+    },
+    "00-0039376": {
+      "player_name": "S.Rattler",
+      "team": "NO",
+      "position": "QB",
+      "games": [
+        {
+          "week": 8,
+          "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "CIN",
+          "is_home": false,
+          "stats": {},
+          "snap_pct": 10
         }
       ]
     },
@@ -36372,6 +39577,20 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "NE",
+          "is_home": true,
+          "stats": {
+            "rush_yds": 19,
+            "carries": 5,
+            "rec_yds": 20,
+            "receptions": 3,
+            "targets": 4
+          },
+          "snap_pct": 33,
+          "target_share": 0.133
         }
       ]
     },
@@ -36412,6 +39631,29 @@
             },
             "rush_yds": {
               "projection": 37.8,
+              "model_version": "v2"
+            }
+          }
+        },
+        {
+          "week": 12,
+          "opponent": "DAL",
+          "is_home": false,
+          "stats": {
+            "pass_yds": 331,
+            "pass_tds": 3,
+            "completions": 21,
+            "rush_yds": 15,
+            "rush_tds": 1,
+            "carries": 3
+          },
+          "projected": {
+            "pass_yds": {
+              "projection": 230.3,
+              "model_version": "v2"
+            },
+            "rush_yds": {
+              "projection": 34.1,
               "model_version": "v2"
             }
           }
@@ -36536,6 +39778,13 @@
           "opponent": "DEN",
           "is_home": false,
           "stats": {}
+        },
+        {
+          "week": 12,
+          "opponent": "CLE",
+          "is_home": false,
+          "stats": {},
+          "snap_pct": 11
         }
       ]
     },
@@ -36904,6 +40153,19 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "CIN",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 27,
+            "rec_tds": 1,
+            "receptions": 3,
+            "targets": 8
+          },
+          "snap_pct": 90,
+          "target_share": 0.211
         }
       ]
     },
@@ -37028,6 +40290,20 @@
           },
           "snap_pct": 70,
           "target_share": 0.175
+        },
+        {
+          "week": 12,
+          "opponent": "MIA",
+          "is_home": false,
+          "stats": {
+            "rush_yds": -3,
+            "carries": 1,
+            "rec_yds": 5,
+            "receptions": 1,
+            "targets": 2
+          },
+          "snap_pct": 41,
+          "target_share": 0.1
         }
       ]
     },
@@ -37277,6 +40553,28 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "TB",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 162,
+            "rec_tds": 1,
+            "receptions": 6,
+            "targets": 7
+          },
+          "target_share": 0.25,
+          "projected": {
+            "rec_yds": {
+              "projection": 42.7,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 3.5,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -37436,6 +40734,38 @@
           },
           "snap_pct": 68,
           "target_share": 0.061
+        },
+        {
+          "week": 12,
+          "opponent": "PHI",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 15,
+            "receptions": 1,
+            "targets": 1
+          },
+          "snap_pct": 74,
+          "target_share": 0.036
+        }
+      ]
+    },
+    "00-0039577": {
+      "player_name": "K.Slovis",
+      "team": "ARI",
+      "position": "QB",
+      "games": [
+        {
+          "week": 12,
+          "opponent": "WAS",
+          "is_home": true,
+          "stats": {
+            "pass_yds": 98,
+            "pass_tds": 1,
+            "completions": 8,
+            "rush_yds": 9,
+            "carries": 1
+          },
+          "snap_pct": 24
         }
       ]
     },
@@ -37655,6 +40985,13 @@
           "opponent": "CIN",
           "is_home": true,
           "stats": {}
+        },
+        {
+          "week": 12,
+          "opponent": "ARI",
+          "is_home": false,
+          "stats": {},
+          "snap_pct": 8
         }
       ]
     },
@@ -37689,6 +41026,16 @@
             "carries": 1
           },
           "snap_pct": 3
+        },
+        {
+          "week": 12,
+          "opponent": "PIT",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 27,
+            "carries": 7
+          },
+          "snap_pct": 10
         }
       ]
     },
@@ -37938,6 +41285,28 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "PIT",
+          "is_home": false,
+          "stats": {
+            "pass_yds": 169,
+            "completions": 22,
+            "rush_yds": 7,
+            "carries": 1
+          },
+          "snap_pct": 100,
+          "projected": {
+            "pass_tds": {
+              "projection": 0.9,
+              "model_version": "v2"
+            },
+            "pass_yds": {
+              "projection": 222.2,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -38116,6 +41485,27 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "GB",
+          "is_home": true,
+          "stats": {
+            "rush_yds": 184,
+            "rush_tds": 1,
+            "carries": 32,
+            "rec_yds": 21,
+            "receptions": 2,
+            "targets": 3
+          },
+          "snap_pct": 74,
+          "target_share": 0.143,
+          "projected": {
+            "rush_yds": {
+              "projection": 45.8,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -38205,6 +41595,28 @@
           },
           "snap_pct": 69,
           "target_share": 0.14
+        },
+        {
+          "week": 12,
+          "opponent": "DEN",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 37,
+            "receptions": 1,
+            "targets": 1
+          },
+          "snap_pct": 10,
+          "target_share": 0.077,
+          "projected": {
+            "rec_yds": {
+              "projection": 23.0,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 1.8,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -38293,6 +41705,18 @@
             "carries": 4
           },
           "snap_pct": 36
+        },
+        {
+          "week": 12,
+          "opponent": "DAL",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 46,
+            "carries": 10,
+            "targets": 1
+          },
+          "snap_pct": 83,
+          "target_share": 0.033
         }
       ]
     },
@@ -38435,6 +41859,18 @@
           },
           "snap_pct": 14,
           "target_share": 0.028
+        },
+        {
+          "week": 12,
+          "opponent": "HOU",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 57,
+            "receptions": 1,
+            "targets": 1
+          },
+          "snap_pct": 31,
+          "target_share": 0.048
         }
       ]
     },
@@ -38625,6 +42061,28 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "SF",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 16,
+            "receptions": 4,
+            "targets": 6
+          },
+          "snap_pct": 100,
+          "target_share": 0.25,
+          "projected": {
+            "rec_yds": {
+              "projection": 23.4,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 2.8,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -38792,6 +42250,26 @@
           },
           "snap_pct": 37,
           "target_share": 0.05
+        },
+        {
+          "week": 12,
+          "opponent": "MIA",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 54,
+            "carries": 13,
+            "rec_yds": 20,
+            "receptions": 1,
+            "targets": 2
+          },
+          "snap_pct": 61,
+          "target_share": 0.1,
+          "projected": {
+            "rush_yds": {
+              "projection": 46.0,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -38855,6 +42333,13 @@
           "opponent": "JAX",
           "is_home": true,
           "stats": {}
+        },
+        {
+          "week": 12,
+          "opponent": "HOU",
+          "is_home": false,
+          "stats": {},
+          "snap_pct": 2
         }
       ]
     },
@@ -38951,6 +42436,13 @@
           "opponent": "LAC",
           "is_home": false,
           "stats": {}
+        },
+        {
+          "week": 12,
+          "opponent": "MIA",
+          "is_home": false,
+          "stats": {},
+          "snap_pct": 4
         }
       ]
     },
@@ -39098,6 +42590,20 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "LA",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 10,
+            "carries": 1,
+            "rec_yds": 6,
+            "receptions": 1,
+            "targets": 1
+          },
+          "snap_pct": 7,
+          "target_share": 0.034
         }
       ]
     },
@@ -39219,6 +42725,18 @@
           },
           "snap_pct": 58,
           "target_share": 0.115
+        },
+        {
+          "week": 12,
+          "opponent": "NYG",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 61,
+            "receptions": 1,
+            "targets": 2
+          },
+          "snap_pct": 66,
+          "target_share": 0.08
         }
       ]
     },
@@ -39432,6 +42950,19 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "BAL",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 63,
+            "rec_tds": 1,
+            "receptions": 4,
+            "targets": 4
+          },
+          "snap_pct": 68,
+          "target_share": 0.105
         }
       ]
     },
@@ -39823,6 +43354,28 @@
           },
           "snap_pct": 33,
           "target_share": 0.062
+        },
+        {
+          "week": 12,
+          "opponent": "PIT",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 1,
+            "receptions": 1,
+            "targets": 1
+          },
+          "snap_pct": 28,
+          "target_share": 0.025,
+          "projected": {
+            "rec_yds": {
+              "projection": 16.6,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 1.5,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -39922,6 +43475,19 @@
             "carries": 5
           },
           "snap_pct": 18
+        },
+        {
+          "week": 12,
+          "opponent": "NYJ",
+          "is_home": true,
+          "stats": {
+            "carries": 2,
+            "rec_yds": 1,
+            "receptions": 1,
+            "targets": 1
+          },
+          "snap_pct": 7,
+          "target_share": 0.025
         }
       ]
     },
@@ -40038,6 +43604,18 @@
           },
           "snap_pct": 12,
           "target_share": 0.045
+        },
+        {
+          "week": 12,
+          "opponent": "KC",
+          "is_home": true,
+          "stats": {
+            "rush_yds": 6,
+            "carries": 4,
+            "targets": 1
+          },
+          "snap_pct": 10,
+          "target_share": 0.05
         }
       ]
     },
@@ -40216,6 +43794,28 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "NYJ",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 13,
+            "receptions": 2,
+            "targets": 2
+          },
+          "snap_pct": 7,
+          "target_share": 0.05,
+          "projected": {
+            "rec_yds": {
+              "projection": 27.8,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 2.8,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -40304,6 +43904,19 @@
           },
           "snap_pct": 62,
           "target_share": 0.15
+        },
+        {
+          "week": 12,
+          "opponent": "MIA",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 65,
+            "rec_tds": 1,
+            "receptions": 3,
+            "targets": 4
+          },
+          "snap_pct": 65,
+          "target_share": 0.2
         }
       ]
     },
@@ -40433,6 +44046,17 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "TEN",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 7,
+            "receptions": 1,
+            "targets": 2
+          },
+          "target_share": 0.067
         }
       ]
     },
@@ -40571,6 +44195,26 @@
             },
             "rec_yds": {
               "projection": 30.6,
+              "model_version": "v2"
+            }
+          }
+        },
+        {
+          "week": 12,
+          "opponent": "BUF",
+          "is_home": false,
+          "stats": {
+            "targets": 3
+          },
+          "snap_pct": 79,
+          "target_share": 0.107,
+          "projected": {
+            "rec_yds": {
+              "projection": 31.6,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 3.2,
               "model_version": "v2"
             }
           }
@@ -40748,6 +44392,26 @@
           },
           "snap_pct": 81,
           "target_share": 0.091
+        },
+        {
+          "week": 12,
+          "opponent": "KC",
+          "is_home": true,
+          "stats": {
+            "targets": 1
+          },
+          "snap_pct": 49,
+          "target_share": 0.05,
+          "projected": {
+            "receptions": {
+              "projection": 2.7,
+              "model_version": "v2"
+            },
+            "rec_yds": {
+              "projection": 31.2,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -40903,6 +44567,7 @@
             "rush_yds": 55,
             "carries": 6
           },
+          "snap_pct": 100,
           "projected": {
             "rush_yds": {
               "projection": 52.6,
@@ -40917,6 +44582,18 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "ARI",
+          "is_home": false,
+          "stats": {
+            "pass_yds": 160,
+            "completions": 21,
+            "rush_yds": 27,
+            "carries": 5
+          },
+          "snap_pct": 95
         }
       ]
     },
@@ -41075,6 +44752,18 @@
           },
           "snap_pct": 78,
           "target_share": 0.381
+        },
+        {
+          "week": 12,
+          "opponent": "NE",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 38,
+            "receptions": 2,
+            "targets": 6
+          },
+          "snap_pct": 77,
+          "target_share": 0.2
         }
       ]
     },
@@ -41230,6 +44919,28 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "MIN",
+          "is_home": false,
+          "stats": {
+            "pass_yds": 175,
+            "completions": 14,
+            "rush_yds": 17,
+            "rush_tds": 1,
+            "carries": 6
+          },
+          "projected": {
+            "pass_yds": {
+              "projection": 227.5,
+              "model_version": "v2"
+            },
+            "pass_tds": {
+              "projection": 1.1,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -41391,6 +45102,33 @@
             },
             "pass_yds": {
               "projection": 224.7,
+              "model_version": "v2"
+            }
+          }
+        },
+        {
+          "week": 12,
+          "opponent": "DET",
+          "is_home": false,
+          "stats": {
+            "pass_yds": 345,
+            "pass_tds": 2,
+            "completions": 30,
+            "rush_yds": 15,
+            "carries": 3
+          },
+          "snap_pct": 100,
+          "projected": {
+            "pass_tds": {
+              "projection": 1.8,
+              "model_version": "v2"
+            },
+            "pass_yds": {
+              "projection": 230.9,
+              "model_version": "v2"
+            },
+            "rush_yds": {
+              "projection": 24.6,
               "model_version": "v2"
             }
           }
@@ -41576,6 +45314,29 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "DET",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 87,
+            "rec_tds": 2,
+            "receptions": 6,
+            "targets": 9
+          },
+          "snap_pct": 99,
+          "target_share": 0.205,
+          "projected": {
+            "rec_yds": {
+              "projection": 73.2,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 4.6,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -41663,6 +45424,13 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "LV",
+          "is_home": true,
+          "stats": {},
+          "snap_pct": 15
         }
       ]
     },
@@ -41781,6 +45549,29 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "IND",
+          "is_home": false,
+          "stats": {
+            "pass_yds": 268,
+            "pass_tds": 1,
+            "completions": 13,
+            "rush_yds": -1,
+            "carries": 3
+          },
+          "snap_pct": 95,
+          "projected": {
+            "pass_tds": {
+              "projection": 0.7,
+              "model_version": "v2"
+            },
+            "pass_yds": {
+              "projection": 223.3,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -41891,6 +45682,30 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "LA",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 18,
+            "carries": 2,
+            "rec_yds": 3,
+            "receptions": 1,
+            "targets": 3
+          },
+          "snap_pct": 76,
+          "target_share": 0.103,
+          "projected": {
+            "rec_yds": {
+              "projection": 16.4,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 1.6,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -41930,6 +45745,25 @@
           "projected": {
             "pass_yds": {
               "projection": 231.4,
+              "model_version": "v2"
+            }
+          }
+        },
+        {
+          "week": 12,
+          "opponent": "NYJ",
+          "is_home": true,
+          "stats": {
+            "pass_yds": 218,
+            "pass_tds": 1,
+            "completions": 27,
+            "rush_yds": 11,
+            "carries": 1
+          },
+          "snap_pct": 100,
+          "projected": {
+            "pass_yds": {
+              "projection": 226.1,
               "model_version": "v2"
             }
           }
@@ -42057,6 +45891,28 @@
           },
           "snap_pct": 92,
           "target_share": 0.238
+        },
+        {
+          "week": 12,
+          "opponent": "DAL",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 14,
+            "receptions": 1,
+            "targets": 2
+          },
+          "snap_pct": 83,
+          "target_share": 0.067,
+          "projected": {
+            "receptions": {
+              "projection": 1.6,
+              "model_version": "v2"
+            },
+            "rec_yds": {
+              "projection": 24.2,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -42271,6 +46127,13 @@
           "is_home": true,
           "stats": {},
           "snap_pct": 38
+        },
+        {
+          "week": 12,
+          "opponent": "BUF",
+          "is_home": false,
+          "stats": {},
+          "snap_pct": 13
         }
       ]
     },
@@ -42506,6 +46369,20 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "CLE",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 42,
+            "carries": 15,
+            "rec_yds": 66,
+            "receptions": 3,
+            "targets": 3
+          },
+          "snap_pct": 64,
+          "target_share": 0.214
         }
       ]
     },
@@ -42700,6 +46577,27 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "TB",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 77,
+            "receptions": 6,
+            "targets": 6
+          },
+          "target_share": 0.214,
+          "projected": {
+            "receptions": {
+              "projection": 4.4,
+              "model_version": "v2"
+            },
+            "rec_yds": {
+              "projection": 58.9,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -42882,6 +46780,28 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "DET",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 5,
+            "receptions": 1,
+            "targets": 1
+          },
+          "snap_pct": 9,
+          "target_share": 0.023,
+          "projected": {
+            "rec_yds": {
+              "projection": 48.3,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 4.4,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -43038,6 +46958,18 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "NYG",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 63,
+            "receptions": 6,
+            "targets": 9
+          },
+          "snap_pct": 86,
+          "target_share": 0.36
         }
       ]
     },
@@ -43174,6 +47106,28 @@
           },
           "snap_pct": 71,
           "target_share": 0.161
+        },
+        {
+          "week": 12,
+          "opponent": "CAR",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 74,
+            "rec_tds": 1,
+            "receptions": 7,
+            "targets": 9
+          },
+          "target_share": 0.2,
+          "projected": {
+            "rec_yds": {
+              "projection": 35.3,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 3.5,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -43300,6 +47254,16 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "LAC",
+          "is_home": false,
+          "stats": {
+            "targets": 1
+          },
+          "snap_pct": 70,
+          "target_share": 0.05
         }
       ]
     },
@@ -43385,6 +47349,28 @@
           },
           "snap_pct": 55,
           "target_share": 0.125
+        },
+        {
+          "week": 12,
+          "opponent": "PIT",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 42,
+            "receptions": 4,
+            "targets": 7
+          },
+          "snap_pct": 59,
+          "target_share": 0.175,
+          "projected": {
+            "receptions": {
+              "projection": 2.0,
+              "model_version": "v2"
+            },
+            "rec_yds": {
+              "projection": 26.9,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -43598,6 +47584,26 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "LA",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 13,
+            "carries": 8,
+            "rec_yds": 19,
+            "receptions": 1,
+            "targets": 2
+          },
+          "snap_pct": 52,
+          "target_share": 0.069,
+          "projected": {
+            "rush_yds": {
+              "projection": 15.8,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -43677,6 +47683,18 @@
           },
           "snap_pct": 72,
           "target_share": 0.279
+        },
+        {
+          "week": 12,
+          "opponent": "ATL",
+          "is_home": true,
+          "stats": {
+            "rush_yds": 11,
+            "carries": 1,
+            "targets": 1
+          },
+          "snap_pct": 45,
+          "target_share": 0.036
         }
       ]
     },
@@ -43760,6 +47778,20 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "LV",
+          "is_home": true,
+          "stats": {
+            "rush_yds": 11,
+            "carries": 3,
+            "rec_yds": 20,
+            "receptions": 3,
+            "targets": 5
+          },
+          "snap_pct": 58,
+          "target_share": 0.135
         }
       ]
     },
@@ -43961,6 +47993,19 @@
           },
           "snap_pct": 54,
           "target_share": 0.107
+        },
+        {
+          "week": 12,
+          "opponent": "JAX",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 28,
+            "rec_tds": 1,
+            "receptions": 2,
+            "targets": 4
+          },
+          "snap_pct": 44,
+          "target_share": 0.114
         }
       ]
     },
@@ -44118,6 +48163,12 @@
             "carries": 2
           },
           "snap_pct": 9
+        },
+        {
+          "week": 12,
+          "opponent": "SEA",
+          "is_home": true,
+          "stats": {}
         }
       ]
     },
@@ -44149,6 +48200,16 @@
           },
           "snap_pct": 14,
           "target_share": 0.038
+        },
+        {
+          "week": 12,
+          "opponent": "NYG",
+          "is_home": true,
+          "stats": {
+            "rush_yds": 2,
+            "carries": 1
+          },
+          "snap_pct": 9
         }
       ]
     },
@@ -44191,6 +48252,18 @@
           },
           "snap_pct": 56,
           "target_share": 0.133
+        },
+        {
+          "week": 12,
+          "opponent": "NE",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 24,
+            "receptions": 1,
+            "targets": 3
+          },
+          "snap_pct": 15,
+          "target_share": 0.1
         }
       ]
     },
@@ -44321,6 +48394,28 @@
           },
           "snap_pct": 42,
           "target_share": 0.167
+        },
+        {
+          "week": 12,
+          "opponent": "TB",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 19,
+            "rec_tds": 1,
+            "receptions": 3,
+            "targets": 4
+          },
+          "target_share": 0.143,
+          "projected": {
+            "rec_yds": {
+              "projection": 16.9,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 1.5,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -44439,6 +48534,16 @@
           },
           "snap_pct": 21,
           "target_share": 0.062
+        },
+        {
+          "week": 12,
+          "opponent": "NE",
+          "is_home": true,
+          "stats": {
+            "targets": 1
+          },
+          "snap_pct": 33,
+          "target_share": 0.033
         }
       ]
     },
@@ -44643,6 +48748,25 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "NYJ",
+          "is_home": true,
+          "stats": {
+            "rush_yds": 65,
+            "carries": 16,
+            "rec_yds": 48,
+            "receptions": 7,
+            "targets": 7
+          },
+          "target_share": 0.175,
+          "projected": {
+            "rush_yds": {
+              "projection": 49.0,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -44731,6 +48855,12 @@
           "week": 11,
           "opponent": "WAS",
           "is_home": false,
+          "stats": {}
+        },
+        {
+          "week": 12,
+          "opponent": "NO",
+          "is_home": true,
           "stats": {}
         }
       ]
@@ -44852,6 +48982,17 @@
         {
           "week": 8,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "IND",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 8,
+            "receptions": 1,
+            "targets": 2
+          },
+          "target_share": 0.091
         }
       ]
     },
@@ -44953,6 +49094,27 @@
           "projected": {
             "rush_yds": {
               "projection": 55.9,
+              "model_version": "v2"
+            }
+          }
+        },
+        {
+          "week": 12,
+          "opponent": "DET",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 15,
+            "rush_tds": 2,
+            "carries": 8,
+            "rec_yds": 14,
+            "receptions": 1,
+            "targets": 2
+          },
+          "snap_pct": 36,
+          "target_share": 0.045,
+          "projected": {
+            "rush_yds": {
+              "projection": 53.6,
               "model_version": "v2"
             }
           }
@@ -45093,6 +49255,23 @@
           },
           "snap_pct": 29,
           "target_share": 0.097
+        },
+        {
+          "week": 12,
+          "opponent": "CAR",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 23,
+            "receptions": 1,
+            "targets": 3
+          },
+          "target_share": 0.067,
+          "projected": {
+            "rec_yds": {
+              "projection": 21.5,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -45183,6 +49362,19 @@
             "targets": 1
           },
           "target_share": 0.022
+        },
+        {
+          "week": 12,
+          "opponent": "TEN",
+          "is_home": true,
+          "stats": {
+            "rush_yds": 1,
+            "carries": 1,
+            "rec_yds": 10,
+            "receptions": 2,
+            "targets": 2
+          },
+          "target_share": 0.067
         }
       ]
     },
@@ -45275,7 +49467,36 @@
             "receptions": 2,
             "targets": 3
           },
+          "snap_pct": 41,
           "target_share": 0.094
+        },
+        {
+          "week": 12,
+          "opponent": "ARI",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 14,
+            "rush_tds": 2,
+            "carries": 12,
+            "rec_yds": 3,
+            "receptions": 2,
+            "targets": 4
+          },
+          "snap_pct": 43,
+          "target_share": 0.133
+        }
+      ]
+    },
+    "00-0040259": {
+      "player_name": "G.Larvadain",
+      "team": "BAL",
+      "position": "WR",
+      "games": [
+        {
+          "week": 12,
+          "opponent": "HOU",
+          "is_home": false,
+          "stats": {}
         }
       ]
     },
@@ -45365,6 +49586,16 @@
           "is_home": true,
           "stats": {},
           "snap_pct": 8
+        },
+        {
+          "week": 12,
+          "opponent": "DET",
+          "is_home": false,
+          "stats": {
+            "targets": 1
+          },
+          "snap_pct": 11,
+          "target_share": 0.023
         }
       ]
     },
@@ -45437,6 +49668,13 @@
           },
           "snap_pct": 28,
           "target_share": 0.027
+        },
+        {
+          "week": 12,
+          "opponent": "BUF",
+          "is_home": false,
+          "stats": {},
+          "snap_pct": 9
         }
       ]
     },
@@ -45701,6 +49939,12 @@
           "is_home": true,
           "stats": {},
           "snap_pct": 3
+        },
+        {
+          "week": 12,
+          "opponent": "TB",
+          "is_home": false,
+          "stats": {}
         }
       ]
     },
@@ -45770,6 +50014,18 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "MIN",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 6,
+            "receptions": 1,
+            "targets": 1
+          },
+          "snap_pct": 15,
+          "target_share": 0.048
         }
       ]
     },
@@ -45792,6 +50048,18 @@
             "completions": 2
           },
           "snap_pct": 21
+        },
+        {
+          "week": 12,
+          "opponent": "NE",
+          "is_home": true,
+          "stats": {
+            "pass_yds": 180,
+            "completions": 15,
+            "rush_yds": 25,
+            "carries": 5
+          },
+          "snap_pct": 100
         }
       ]
     },
@@ -45873,6 +50141,12 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "LV",
+          "is_home": true,
+          "stats": {}
         }
       ]
     },
@@ -46021,6 +50295,16 @@
           },
           "snap_pct": 16,
           "target_share": 0.047
+        },
+        {
+          "week": 12,
+          "opponent": "ATL",
+          "is_home": true,
+          "stats": {
+            "targets": 2
+          },
+          "snap_pct": 22,
+          "target_share": 0.071
         }
       ]
     },
@@ -46075,6 +50359,18 @@
           },
           "snap_pct": 58,
           "target_share": 0.033
+        },
+        {
+          "week": 12,
+          "opponent": "ATL",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 12,
+            "receptions": 1,
+            "targets": 1
+          },
+          "snap_pct": 56,
+          "target_share": 0.036
         }
       ]
     },
@@ -46116,6 +50412,18 @@
           },
           "snap_pct": 25,
           "target_share": 0.036
+        },
+        {
+          "week": 12,
+          "opponent": "JAX",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 7,
+            "receptions": 1,
+            "targets": 2
+          },
+          "snap_pct": 6,
+          "target_share": 0.057
         }
       ]
     },
@@ -46162,6 +50470,12 @@
             "rush_yds": 3,
             "carries": 1
           }
+        },
+        {
+          "week": 12,
+          "opponent": "BUF",
+          "is_home": false,
+          "stats": {}
         }
       ]
     },
@@ -46284,6 +50598,16 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "LAC",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 28,
+            "carries": 7
+          },
+          "snap_pct": 25
         }
       ]
     },
@@ -46469,6 +50793,16 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "LAC",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 4,
+            "carries": 2
+          },
+          "snap_pct": 4
         }
       ]
     },
@@ -46652,6 +50986,20 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "BAL",
+          "is_home": true,
+          "stats": {
+            "rush_yds": 13,
+            "carries": 7,
+            "rec_yds": 35,
+            "receptions": 4,
+            "targets": 7
+          },
+          "snap_pct": 44,
+          "target_share": 0.184
         }
       ]
     },
@@ -46789,6 +51137,18 @@
           },
           "snap_pct": 71,
           "target_share": 0.107
+        },
+        {
+          "week": 12,
+          "opponent": "JAX",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 25,
+            "receptions": 3,
+            "targets": 4
+          },
+          "snap_pct": 86,
+          "target_share": 0.114
         }
       ]
     },
@@ -46946,6 +51306,24 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "GB",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 69,
+            "receptions": 4,
+            "targets": 5
+          },
+          "snap_pct": 90,
+          "target_share": 0.238,
+          "projected": {
+            "rec_yds": {
+              "projection": 19.2,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -47033,6 +51411,12 @@
           },
           "snap_pct": 31,
           "target_share": 0.163
+        },
+        {
+          "week": 12,
+          "opponent": "DEN",
+          "is_home": true,
+          "stats": {}
         }
       ]
     },
@@ -47133,6 +51517,15 @@
           },
           "snap_pct": 15,
           "target_share": 0.033
+        },
+        {
+          "week": 12,
+          "opponent": "TB",
+          "is_home": false,
+          "stats": {
+            "rush_yds": -3,
+            "carries": 2
+          }
         }
       ]
     },
@@ -47248,6 +51641,18 @@
           },
           "snap_pct": 33,
           "target_share": 0.027
+        },
+        {
+          "week": 12,
+          "opponent": "BUF",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 5,
+            "receptions": 1,
+            "targets": 1
+          },
+          "snap_pct": 9,
+          "target_share": 0.036
         }
       ]
     },
@@ -47506,6 +51911,19 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "LV",
+          "is_home": true,
+          "stats": {
+            "rush_yds": -3,
+            "carries": 1,
+            "rec_yds": 52,
+            "receptions": 6,
+            "targets": 7
+          },
+          "target_share": 0.189
         }
       ]
     },
@@ -47672,6 +52090,21 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "NE",
+          "is_home": true,
+          "stats": {
+            "rush_yds": 100,
+            "rush_tds": 1,
+            "carries": 22,
+            "rec_yds": 19,
+            "receptions": 2,
+            "targets": 2
+          },
+          "snap_pct": 68,
+          "target_share": 0.067
         }
       ]
     },
@@ -47860,6 +52293,28 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "LA",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 39,
+            "receptions": 1,
+            "targets": 5
+          },
+          "snap_pct": 83,
+          "target_share": 0.172,
+          "projected": {
+            "receptions": {
+              "projection": 3.5,
+              "model_version": "v2"
+            },
+            "rec_yds": {
+              "projection": 52.6,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -47903,6 +52358,13 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "LV",
+          "is_home": true,
+          "stats": {},
+          "snap_pct": 1
         }
       ]
     },
@@ -48046,6 +52508,22 @@
           "projected": {
             "rec_yds": {
               "projection": 22.2,
+              "model_version": "v2"
+            }
+          }
+        },
+        {
+          "week": 12,
+          "opponent": "CHI",
+          "is_home": true,
+          "stats": {
+            "targets": 1
+          },
+          "snap_pct": 59,
+          "target_share": 0.028,
+          "projected": {
+            "rec_yds": {
+              "projection": 26.9,
               "model_version": "v2"
             }
           }
@@ -48239,6 +52717,20 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "JAX",
+          "is_home": false,
+          "stats": {
+            "pass_yds": 253,
+            "pass_tds": 1,
+            "completions": 27,
+            "rush_yds": 43,
+            "rush_tds": 1,
+            "carries": 7
+          },
+          "snap_pct": 100
         }
       ]
     },
@@ -48394,6 +52886,20 @@
           },
           "snap_pct": 78,
           "target_share": 0.25
+        },
+        {
+          "week": 12,
+          "opponent": "JAX",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 2,
+            "carries": 1,
+            "rec_yds": 27,
+            "receptions": 6,
+            "targets": 8
+          },
+          "snap_pct": 94,
+          "target_share": 0.229
         }
       ]
     },
@@ -48546,6 +53052,20 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "IND",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 53,
+            "carries": 13,
+            "rec_yds": 10,
+            "receptions": 1,
+            "targets": 1
+          },
+          "snap_pct": 54,
+          "target_share": 0.045
         }
       ]
     },
@@ -48843,6 +53363,18 @@
           },
           "snap_pct": 68,
           "target_share": 0.095
+        },
+        {
+          "week": 12,
+          "opponent": "NE",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 57,
+            "receptions": 6,
+            "targets": 8
+          },
+          "snap_pct": 66,
+          "target_share": 0.267
         }
       ]
     },
@@ -48912,6 +53444,18 @@
           },
           "snap_pct": 79,
           "target_share": 0.243
+        },
+        {
+          "week": 12,
+          "opponent": "CLE",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 3,
+            "receptions": 1,
+            "targets": 1
+          },
+          "snap_pct": 55,
+          "target_share": 0.071
         }
       ]
     },
@@ -49300,6 +53844,29 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "DET",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 1,
+            "carries": 1,
+            "rec_yds": 44,
+            "receptions": 3,
+            "targets": 7
+          },
+          "target_share": 0.159,
+          "projected": {
+            "rec_yds": {
+              "projection": 70.4,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 5.3,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -49404,6 +53971,28 @@
           },
           "snap_pct": 83,
           "target_share": 0.1
+        },
+        {
+          "week": 12,
+          "opponent": "MIA",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 50,
+            "receptions": 3,
+            "targets": 3
+          },
+          "snap_pct": 78,
+          "target_share": 0.15,
+          "projected": {
+            "receptions": {
+              "projection": 2.7,
+              "model_version": "v2"
+            },
+            "rec_yds": {
+              "projection": 22.6,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -49687,6 +54276,29 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "CIN",
+          "is_home": false,
+          "stats": {
+            "pass_yds": 238,
+            "pass_tds": 1,
+            "completions": 20,
+            "rush_yds": 17,
+            "carries": 4
+          },
+          "snap_pct": 90,
+          "projected": {
+            "pass_tds": {
+              "projection": 1.6,
+              "model_version": "v2"
+            },
+            "pass_yds": {
+              "projection": 231.8,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -49754,6 +54366,13 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "LV",
+          "is_home": true,
+          "stats": {},
+          "snap_pct": 15
         }
       ]
     },
@@ -49920,6 +54539,20 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "LV",
+          "is_home": true,
+          "stats": {
+            "rush_yds": 42,
+            "carries": 12,
+            "rec_yds": 24,
+            "receptions": 2,
+            "targets": 2
+          },
+          "snap_pct": 42,
+          "target_share": 0.054
         }
       ]
     },
@@ -50070,7 +54703,20 @@
             "receptions": 1,
             "targets": 2
           },
+          "snap_pct": 36,
           "target_share": 0.05
+        },
+        {
+          "week": 12,
+          "opponent": "NO",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 13,
+            "receptions": 1,
+            "targets": 1
+          },
+          "snap_pct": 29,
+          "target_share": 0.056
         }
       ]
     },
@@ -50205,6 +54851,29 @@
           },
           "snap_pct": 83,
           "target_share": 0.143
+        },
+        {
+          "week": 12,
+          "opponent": "DAL",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 51,
+            "rec_tds": 1,
+            "receptions": 5,
+            "targets": 6
+          },
+          "snap_pct": 87,
+          "target_share": 0.2,
+          "projected": {
+            "receptions": {
+              "projection": 4.2,
+              "model_version": "v2"
+            },
+            "rec_yds": {
+              "projection": 37.0,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -50496,6 +55165,18 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "CLE",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 19,
+            "carries": 9,
+            "targets": 1
+          },
+          "snap_pct": 33,
+          "target_share": 0.071
         }
       ]
     },
@@ -50581,6 +55262,18 @@
           },
           "snap_pct": 54,
           "target_share": 0.056
+        },
+        {
+          "week": 12,
+          "opponent": "HOU",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 37,
+            "receptions": 2,
+            "targets": 3
+          },
+          "snap_pct": 74,
+          "target_share": 0.143
         }
       ]
     },
@@ -50612,6 +55305,16 @@
         {
           "week": 9,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "JAX",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 3,
+            "carries": 1
+          },
+          "snap_pct": 4
         }
       ]
     },
@@ -50830,6 +55533,24 @@
           },
           "snap_pct": 22,
           "target_share": 0.108
+        },
+        {
+          "week": 12,
+          "opponent": "BUF",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 19,
+            "receptions": 1,
+            "targets": 1
+          },
+          "snap_pct": 43,
+          "target_share": 0.036,
+          "projected": {
+            "rec_yds": {
+              "projection": 17.4,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -50907,6 +55628,13 @@
           },
           "snap_pct": 4,
           "target_share": 0.023
+        },
+        {
+          "week": 12,
+          "opponent": "CLE",
+          "is_home": false,
+          "stats": {},
+          "snap_pct": 4
         }
       ]
     },
@@ -50928,6 +55656,18 @@
           "is_home": true,
           "stats": {},
           "snap_pct": 7
+        },
+        {
+          "week": 12,
+          "opponent": "PHI",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 19,
+            "receptions": 1,
+            "targets": 1
+          },
+          "snap_pct": 5,
+          "target_share": 0.036
         }
       ]
     },
@@ -51038,6 +55778,16 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "LA",
+          "is_home": false,
+          "stats": {
+            "targets": 1
+          },
+          "snap_pct": 17,
+          "target_share": 0.034
         }
       ]
     },
@@ -51075,6 +55825,13 @@
             "carries": 5
           },
           "snap_pct": 17
+        },
+        {
+          "week": 12,
+          "opponent": "BUF",
+          "is_home": false,
+          "stats": {},
+          "snap_pct": 4
         }
       ]
     },
@@ -51276,6 +56033,21 @@
           },
           "snap_pct": 82,
           "target_share": 0.108
+        },
+        {
+          "week": 12,
+          "opponent": "BUF",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 72,
+            "rush_tds": 1,
+            "carries": 17,
+            "rec_yds": 24,
+            "receptions": 4,
+            "targets": 4
+          },
+          "snap_pct": 96,
+          "target_share": 0.143
         }
       ]
     },
@@ -51432,6 +56204,18 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "CIN",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 38,
+            "receptions": 3,
+            "targets": 7
+          },
+          "snap_pct": 82,
+          "target_share": 0.184
         }
       ]
     },
@@ -51573,6 +56357,28 @@
           },
           "snap_pct": 58,
           "target_share": 0.15
+        },
+        {
+          "week": 12,
+          "opponent": "MIA",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 9,
+            "receptions": 2,
+            "targets": 2
+          },
+          "snap_pct": 52,
+          "target_share": 0.1,
+          "projected": {
+            "receptions": {
+              "projection": 2.3,
+              "model_version": "v2"
+            },
+            "rec_yds": {
+              "projection": 24.4,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -51908,6 +56714,7 @@
             "receptions": 9,
             "targets": 11
           },
+          "snap_pct": 84,
           "target_share": 0.344,
           "projected": {
             "receptions": {
@@ -51919,6 +56726,18 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "ARI",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 32,
+            "receptions": 4,
+            "targets": 4
+          },
+          "snap_pct": 70,
+          "target_share": 0.133
         }
       ]
     },
@@ -51998,6 +56817,16 @@
             "targets": 1
           },
           "snap_pct": 29,
+          "target_share": 0.026
+        },
+        {
+          "week": 12,
+          "opponent": "CIN",
+          "is_home": false,
+          "stats": {
+            "targets": 1
+          },
+          "snap_pct": 30,
           "target_share": 0.026
         }
       ]
@@ -52171,6 +57000,19 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "IND",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 140,
+            "rec_tds": 1,
+            "receptions": 4,
+            "targets": 8
+          },
+          "snap_pct": 88,
+          "target_share": 0.364
         }
       ]
     },
@@ -52376,6 +57218,27 @@
             "targets": 7
           },
           "target_share": 0.226
+        },
+        {
+          "week": 12,
+          "opponent": "CAR",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 46,
+            "receptions": 3,
+            "targets": 6
+          },
+          "target_share": 0.133,
+          "projected": {
+            "receptions": {
+              "projection": 1.7,
+              "model_version": "v2"
+            },
+            "rec_yds": {
+              "projection": 23.4,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -52484,6 +57347,19 @@
           },
           "snap_pct": 25,
           "target_share": 0.143
+        },
+        {
+          "week": 12,
+          "opponent": "DET",
+          "is_home": false,
+          "stats": {},
+          "snap_pct": 8,
+          "projected": {
+            "rec_yds": {
+              "projection": 16.2,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -52640,6 +57516,22 @@
           "projected": {
             "rush_yds": {
               "projection": 40.9,
+              "model_version": "v2"
+            }
+          }
+        },
+        {
+          "week": 12,
+          "opponent": "SEA",
+          "is_home": true,
+          "stats": {
+            "rush_yds": 6,
+            "carries": 3
+          },
+          "snap_pct": 16,
+          "projected": {
+            "rush_yds": {
+              "projection": 29.5,
               "model_version": "v2"
             }
           }
@@ -52827,7 +57719,21 @@
             "receptions": 1,
             "targets": 2
           },
+          "snap_pct": 38,
           "target_share": 0.05
+        },
+        {
+          "week": 12,
+          "opponent": "NO",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 1,
+            "rec_tds": 1,
+            "receptions": 1,
+            "targets": 1
+          },
+          "snap_pct": 63,
+          "target_share": 0.056
         }
       ]
     },
@@ -52907,6 +57813,13 @@
           },
           "snap_pct": 28,
           "target_share": 0.033
+        },
+        {
+          "week": 12,
+          "opponent": "ATL",
+          "is_home": true,
+          "stats": {},
+          "snap_pct": 25
         }
       ]
     },
@@ -52954,6 +57867,13 @@
           },
           "snap_pct": 10,
           "target_share": 0.029
+        },
+        {
+          "week": 12,
+          "opponent": "TEN",
+          "is_home": true,
+          "stats": {},
+          "snap_pct": 7
         }
       ]
     },
@@ -53029,6 +57949,17 @@
           },
           "snap_pct": 17,
           "target_share": 0.032
+        },
+        {
+          "week": 12,
+          "opponent": "CAR",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 36,
+            "receptions": 3,
+            "targets": 4
+          },
+          "target_share": 0.089
         }
       ]
     },
@@ -53108,6 +58039,12 @@
           "week": 11,
           "opponent": "BUF",
           "is_home": false,
+          "stats": {}
+        },
+        {
+          "week": 12,
+          "opponent": "NYJ",
+          "is_home": true,
           "stats": {}
         }
       ]
@@ -53205,6 +58142,16 @@
             "carries": 2
           },
           "snap_pct": 10
+        },
+        {
+          "week": 12,
+          "opponent": "CIN",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 2,
+            "carries": 1
+          },
+          "snap_pct": 4
         }
       ]
     },
@@ -53349,6 +58296,18 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "TEN",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 58,
+            "receptions": 5,
+            "targets": 6
+          },
+          "snap_pct": 68,
+          "target_share": 0.2
         }
       ]
     },
@@ -53407,6 +58366,28 @@
         }
       ]
     },
+    "00-0041106": {
+      "player_name": "C.Williams",
+      "team": "JAX",
+      "position": "WR",
+      "games": [
+        {
+          "week": 7,
+          "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "TEN",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 11,
+            "receptions": 1,
+            "targets": 1
+          },
+          "target_share": 0.033
+        }
+      ]
+    },
     "00-0041116": {
       "player_name": "J.Endries",
       "team": "CIN",
@@ -53462,7 +58443,20 @@
             "receptions": 4,
             "targets": 5
           },
+          "snap_pct": 26,
           "target_share": 0.125
+        },
+        {
+          "week": 12,
+          "opponent": "NO",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 45,
+            "receptions": 3,
+            "targets": 3
+          },
+          "snap_pct": 41,
+          "target_share": 0.167
         }
       ]
     },
@@ -53487,6 +58481,27 @@
         {
           "week": 7,
           "is_bye": true
+        }
+      ]
+    },
+    "00-0041123": {
+      "player_name": "B.Morton",
+      "team": "NE",
+      "position": "QB",
+      "games": [
+        {
+          "week": 11,
+          "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "LAC",
+          "is_home": false,
+          "stats": {
+            "rush_yds": -3,
+            "carries": 3
+          },
+          "snap_pct": 5
         }
       ]
     },
@@ -53635,6 +58650,27 @@
         }
       ]
     },
+    "00-0041129": {
+      "player_name": "J.Miller",
+      "team": "ATL",
+      "position": "RB",
+      "games": [
+        {
+          "week": 11,
+          "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "MIN",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 18,
+            "carries": 4
+          },
+          "snap_pct": 10
+        }
+      ]
+    },
     "00-0041131": {
       "player_name": "C.Ryan",
       "team": "CLE",
@@ -53763,6 +58799,18 @@
           },
           "snap_pct": 64,
           "target_share": 0.115
+        },
+        {
+          "week": 12,
+          "opponent": "NYG",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 17,
+            "receptions": 1,
+            "targets": 1
+          },
+          "snap_pct": 64,
+          "target_share": 0.04
         }
       ]
     },
@@ -53961,6 +59009,32 @@
           "is_home": true,
           "stats": {},
           "snap_pct": 1
+        },
+        {
+          "week": 12,
+          "opponent": "MIA",
+          "is_home": false,
+          "stats": {},
+          "snap_pct": 6
+        }
+      ]
+    },
+    "00-0041277": {
+      "player_name": "D.Booth",
+      "team": "IND",
+      "position": "RB",
+      "games": [
+        {
+          "week": 12,
+          "opponent": "NYG",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 7,
+            "receptions": 1,
+            "targets": 1
+          },
+          "snap_pct": 2,
+          "target_share": 0.04
         }
       ]
     },
@@ -54131,6 +59205,17 @@
             "targets": 7
           },
           "target_share": 0.226
+        },
+        {
+          "week": 12,
+          "opponent": "WAS",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 29,
+            "receptions": 3,
+            "targets": 5
+          },
+          "target_share": 0.185
         }
       ]
     },
@@ -54157,6 +59242,12 @@
           "week": 10,
           "opponent": "WAS",
           "is_home": true,
+          "stats": {}
+        },
+        {
+          "week": 12,
+          "opponent": "IND",
+          "is_home": false,
           "stats": {}
         }
       ]
@@ -54289,6 +59380,18 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "LAC",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 69,
+            "receptions": 3,
+            "targets": 3
+          },
+          "snap_pct": 61,
+          "target_share": 0.15
         }
       ]
     },
@@ -54460,6 +59563,18 @@
           },
           "snap_pct": 42,
           "target_share": 0.03
+        },
+        {
+          "week": 12,
+          "opponent": "NYJ",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 18,
+            "receptions": 2,
+            "targets": 2
+          },
+          "snap_pct": 37,
+          "target_share": 0.05
         }
       ]
     },
@@ -54599,6 +59714,18 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "JAX",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 141,
+            "receptions": 8,
+            "targets": 9
+          },
+          "snap_pct": 60,
+          "target_share": 0.257
         }
       ]
     },
@@ -54687,6 +59814,18 @@
           },
           "snap_pct": 24,
           "target_share": 0.154
+        },
+        {
+          "week": 12,
+          "opponent": "BAL",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 29,
+            "receptions": 1,
+            "targets": 1
+          },
+          "snap_pct": 17,
+          "target_share": 0.026
         }
       ]
     },
@@ -54892,6 +60031,28 @@
           },
           "snap_pct": 94,
           "target_share": 0.233
+        },
+        {
+          "week": 12,
+          "opponent": "DEN",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 58,
+            "receptions": 1,
+            "targets": 2
+          },
+          "snap_pct": 77,
+          "target_share": 0.154,
+          "projected": {
+            "rec_yds": {
+              "projection": 28.1,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 3.5,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -55028,6 +60189,34 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "PIT",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 26,
+            "carries": 15,
+            "rec_yds": 46,
+            "receptions": 8,
+            "targets": 10
+          },
+          "snap_pct": 66,
+          "target_share": 0.25,
+          "projected": {
+            "rush_yds": {
+              "projection": 34.9,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 2.6,
+              "model_version": "v2"
+            },
+            "rec_yds": {
+              "projection": 21.7,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -55135,6 +60324,18 @@
           },
           "snap_pct": 49,
           "target_share": 0.059
+        },
+        {
+          "week": 12,
+          "opponent": "TEN",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 3,
+            "receptions": 1,
+            "targets": 1
+          },
+          "snap_pct": 68,
+          "target_share": 0.033
         }
       ]
     },
@@ -55300,6 +60501,34 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "SF",
+          "is_home": false,
+          "stats": {
+            "rush_yds": 27,
+            "carries": 8,
+            "rec_yds": 7,
+            "receptions": 1,
+            "targets": 1
+          },
+          "snap_pct": 33,
+          "target_share": 0.042,
+          "projected": {
+            "rec_yds": {
+              "projection": 16.8,
+              "model_version": "v2"
+            },
+            "receptions": {
+              "projection": 2.3,
+              "model_version": "v2"
+            },
+            "rush_yds": {
+              "projection": 30.7,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -55426,6 +60655,28 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "NYJ",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 49,
+            "receptions": 3,
+            "targets": 9
+          },
+          "snap_pct": 86,
+          "target_share": 0.225,
+          "projected": {
+            "receptions": {
+              "projection": 2.8,
+              "model_version": "v2"
+            },
+            "rec_yds": {
+              "projection": 46.0,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -55524,6 +60775,18 @@
           },
           "snap_pct": 29,
           "target_share": 0.031
+        },
+        {
+          "week": 12,
+          "opponent": "NYJ",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 17,
+            "receptions": 1,
+            "targets": 1
+          },
+          "snap_pct": 30,
+          "target_share": 0.025
         }
       ]
     },
@@ -55655,6 +60918,18 @@
           },
           "snap_pct": 63,
           "target_share": 0.121
+        },
+        {
+          "week": 12,
+          "opponent": "NYJ",
+          "is_home": true,
+          "stats": {
+            "rec_yds": 24,
+            "receptions": 3,
+            "targets": 5
+          },
+          "snap_pct": 71,
+          "target_share": 0.125
         }
       ]
     },
@@ -55759,6 +61034,18 @@
             "targets": 1
           },
           "target_share": 0.03
+        },
+        {
+          "week": 12,
+          "opponent": "NYJ",
+          "is_home": true,
+          "stats": {
+            "rush_yds": 1,
+            "carries": 2,
+            "receptions": 1,
+            "targets": 4
+          },
+          "target_share": 0.1
         }
       ]
     },
@@ -55944,6 +61231,20 @@
         {
           "week": 11,
           "is_bye": true
+        },
+        {
+          "week": 12,
+          "opponent": "LV",
+          "is_home": true,
+          "stats": {
+            "rush_yds": 1,
+            "carries": 1,
+            "rec_yds": 62,
+            "receptions": 5,
+            "targets": 8
+          },
+          "snap_pct": 84,
+          "target_share": 0.216
         }
       ]
     },
@@ -56052,6 +61353,18 @@
           },
           "snap_pct": 46,
           "target_share": 0.048
+        },
+        {
+          "week": 12,
+          "opponent": "DET",
+          "is_home": false,
+          "stats": {
+            "rec_yds": 31,
+            "receptions": 5,
+            "targets": 5
+          },
+          "snap_pct": 91,
+          "target_share": 0.114
         }
       ]
     },
@@ -56122,6 +61435,25 @@
               "model_version": "v2"
             }
           }
+        },
+        {
+          "week": 12,
+          "opponent": "CLE",
+          "is_home": false,
+          "stats": {
+            "pass_yds": 174,
+            "pass_tds": 1,
+            "completions": 11,
+            "rush_yds": 10,
+            "carries": 8
+          },
+          "snap_pct": 100,
+          "projected": {
+            "pass_yds": {
+              "projection": 226.4,
+              "model_version": "v2"
+            }
+          }
         }
       ]
     },
@@ -56171,6 +61503,13 @@
           "is_home": false,
           "stats": {},
           "snap_pct": 9
+        },
+        {
+          "week": 12,
+          "opponent": "NYJ",
+          "is_home": true,
+          "stats": {},
+          "snap_pct": 3
         }
       ]
     }
