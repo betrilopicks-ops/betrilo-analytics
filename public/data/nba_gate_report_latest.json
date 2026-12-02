@@ -1,22 +1,22 @@
 {
   "result": "PASS",
   "file": "E:\\Betrilo\\NBA\\outputs\\site\\nba_player_projections_latest.json",
-  "run_at": "2026-12-01T22:46:29.169715+00:00",
-  "slate_date": "2026-12-01",
-  "today_et": "2026-12-01",
-  "player_count": 157,
-  "game_count": 8,
+  "run_at": "2026-12-02T12:05:47.256414+00:00",
+  "slate_date": "2026-12-02",
+  "today_et": "2026-12-02",
+  "player_count": 219,
+  "game_count": 11,
   "checks": {
     "1_slate_date_and_sample": {
       "passed": true,
-      "slate_date": "2026-12-01",
-      "expected_date": "2026-12-01",
+      "slate_date": "2026-12-02",
+      "expected_date": "2026-12-02",
       "is_sample": false
     },
     "2_game_count": {
       "passed": true,
-      "json_games": 8,
-      "scoreboard_games": 8
+      "json_games": 11,
+      "scoreboard_games": 11
     },
     "3_game_coverage": {
       "passed": true,
@@ -36,18 +36,18 @@
       "passed": true,
       "dropped": [],
       "exempted": [],
-      "players_checked": 115,
+      "players_checked": 177,
       "players_dropped": 0
     },
     "7_integrity": {
       "passed": true,
       "issues": [],
       "players_dropped": 0,
-      "skipped_clamp_teams": 10
+      "skipped_clamp_teams": 0
     },
     "6_7_systemic_guard": {
       "passed": true,
-      "total_players": 157,
+      "total_players": 219,
       "players_dropped": 0,
       "drop_pct": 0.0,
       "threshold": 0.05
@@ -55,41 +55,35 @@
     "8_plausible_projections": {
       "passed": true,
       "issues": [],
-      "rotation_count": 137,
+      "rotation_count": 219,
       "median_rotation_pts": 8.0,
       "team_scores": {
-        "IND": 114.0,
-        "CLE": 110.0,
-        "MEM": 101.0,
-        "PHI": 104.0,
-        "ATL": 107.0,
-        "MIA": 115.0,
-        "NYK": 101.0,
-        "TOR": 96.0,
-        "HOU": 101.0,
-        "LAC": 104.0,
-        "PHX": 108.0,
-        "UTA": 91.0,
-        "GSW": 99.0,
-        "MIN": 102.0,
-        "POR": 98.0
+        "MEM": 96.0,
+        "DET": 101.0,
+        "DEN": 110.0,
+        "PHI": 103.0,
+        "CHA": 92.0,
+        "BOS": 99.0,
+        "ORL": 107.0,
+        "DAL": 99.0,
+        "NYK": 108.0,
+        "MIL": 101.0,
+        "LAL": 110.0,
+        "NOP": 108.0,
+        "BKN": 101.0,
+        "OKC": 101.0,
+        "IND": 107.0,
+        "ATL": 104.0,
+        "TOR": 100.0,
+        "SAS": 101.0,
+        "SAC": 99.0,
+        "PHX": 106.0,
+        "MIN": 96.0,
+        "LAC": 94.0
       },
       "zero_pts_pct": 0.0,
-      "dropped_games": [
-        {
-          "game": "NYK@CHI",
-          "game_id": "21718229",
-          "reasons": [
-            "CHI: score=0<85"
-          ],
-          "label": "insufficient roster data"
-        }
-      ],
-      "thin_teams": {
-        "CHI": [
-          "score=0<85"
-        ]
-      }
+      "dropped_games": [],
+      "thin_teams": {}
     },
     "9_core_player_missing": {
       "passed": true,
@@ -98,28 +92,14 @@
     },
     "10_vegas_cal_clamp": {
       "passed": true,
-      "clamped_teams": [
-        {
-          "team": "CHI",
-          "raw_total": 85.0,
-          "calibrated_total": 105.0,
-          "scale": 1.1
-        }
-      ]
+      "clamped_teams": []
     }
   },
   "failures": [],
   "matchups_checks": {
     "slate_date_match": true,
-    "game_count_before": 8,
-    "game_count_after": 7,
-    "dropped_games": [
-      {
-        "game": "NYK@CHI",
-        "reasons": [
-          "thin roster: CHI"
-        ]
-      }
-    ]
+    "game_count_before": 11,
+    "game_count_after": 11,
+    "dropped_games": []
   }
 }
