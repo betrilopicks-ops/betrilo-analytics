@@ -1,10 +1,10 @@
 {
   "result": "PASS",
   "file": "E:\\Betrilo\\NBA\\outputs\\site\\nba_player_projections_latest.json",
-  "run_at": "2026-12-02T15:16:31.654637+00:00",
+  "run_at": "2026-12-02T22:46:30.361627+00:00",
   "slate_date": "2026-12-02",
   "today_et": "2026-12-02",
-  "player_count": 219,
+  "player_count": 215,
   "game_count": 11,
   "checks": {
     "1_slate_date_and_sample": {
@@ -34,10 +34,18 @@
     },
     "6_prior_season_cap": {
       "passed": true,
-      "dropped": [],
+      "dropped": [
+        {
+          "player": "Rayan Rupert",
+          "player_id": "56677829",
+          "proj_pts": 13.0,
+          "avg_pts": 5.2,
+          "ratio": 2.51
+        }
+      ],
       "exempted": [],
-      "players_checked": 177,
-      "players_dropped": 0
+      "players_checked": 171,
+      "players_dropped": 1
     },
     "7_integrity": {
       "passed": true,
@@ -47,39 +55,39 @@
     },
     "6_7_systemic_guard": {
       "passed": true,
-      "total_players": 219,
-      "players_dropped": 0,
-      "drop_pct": 0.0,
+      "total_players": 215,
+      "players_dropped": 1,
+      "drop_pct": 0.005,
       "threshold": 0.05
     },
     "8_plausible_projections": {
       "passed": true,
       "issues": [],
-      "rotation_count": 219,
-      "median_rotation_pts": 8.0,
+      "rotation_count": 215,
+      "median_rotation_pts": 9.0,
       "team_scores": {
         "MEM": 100.0,
-        "DET": 101.0,
+        "DET": 96.0,
         "DEN": 110.0,
         "PHI": 105.0,
-        "CHA": 92.0,
+        "CHA": 91.0,
         "BOS": 99.0,
         "ORL": 107.0,
         "DAL": 99.0,
         "NYK": 107.0,
         "MIL": 101.0,
         "LAL": 110.0,
-        "NOP": 108.0,
-        "BKN": 101.0,
+        "NOP": 106.0,
+        "BKN": 102.0,
         "OKC": 101.0,
         "IND": 107.0,
         "ATL": 102.0,
-        "TOR": 100.0,
+        "TOR": 96.0,
         "SAS": 101.0,
         "SAC": 99.0,
         "PHX": 106.0,
         "MIN": 96.0,
-        "LAC": 94.0
+        "LAC": 103.0
       },
       "zero_pts_pct": 0.0,
       "dropped_games": [],
