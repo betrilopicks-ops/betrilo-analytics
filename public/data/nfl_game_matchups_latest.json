@@ -1,6 +1,6 @@
 {
-  "exported_date": "2026-12-02",
-  "generated_at": "2026-12-02T11:44:04.316337-05:00",
+  "exported_date": "2026-12-03",
+  "generated_at": "2026-12-03T08:45:51.709810-05:00",
   "season": 2026,
   "week": 13,
   "dvp_method": {
@@ -24,8 +24,8 @@
       "gametime": "20:15",
       "roof": "dome",
       "stadium": "SoFi Stadium",
-      "spread_line": -2.5,
-      "total_line": 43.5,
+      "spread_line": -1.5,
+      "total_line": 42.5,
       "home_players": [
         {
           "player_name": "Matthew Stafford",
@@ -123,6 +123,46 @@
             "rec_yds": 45,
             "rec_tds": 0,
             "rec_yds_per_game": 45.0
+          },
+          "injury": null
+        },
+        {
+          "player_name": "Jack Stoll",
+          "player_id": "00-0036741",
+          "gsis_id": "00-0036741",
+          "team": "LA",
+          "position": "TE",
+          "opponent": "KC",
+          "season_stats": {
+            "stat_season": 2025,
+            "games": 9,
+            "fpts_ppr_per_game": 1.8,
+            "receptions": 6,
+            "targets": 11,
+            "rec_yds": 46,
+            "rec_tds": 1,
+            "rec_yds_per_game": 5.1
+          },
+          "dvp": {
+            "rank": 9,
+            "label": "Favorable",
+            "games_in_sample": 45,
+            "rec_yds_per_game": 57.0,
+            "rec_per_game": 5.8,
+            "targets_per_game": 7.7,
+            "rec_tds_per_game": 0.3
+          },
+          "vs_opponent": {
+            "games": 1,
+            "first_season": 2023,
+            "last_season": 2023,
+            "fpts_per_game": 1.3,
+            "small_sample": true,
+            "receptions": 1,
+            "targets": 2,
+            "rec_yds": 3,
+            "rec_tds": 0,
+            "rec_yds_per_game": 3.0
           },
           "injury": null
         },
@@ -263,35 +303,6 @@
             "rec_per_game": 10.5,
             "targets_per_game": 17.7,
             "rec_tds_per_game": 0.6
-          },
-          "vs_opponent": null,
-          "injury": null
-        },
-        {
-          "player_name": "Davis Allen",
-          "player_id": "00-0039074",
-          "gsis_id": "00-0039074",
-          "team": "LA",
-          "position": "TE",
-          "opponent": "KC",
-          "season_stats": {
-            "stat_season": 2026,
-            "games": 10,
-            "fpts_ppr_per_game": 4.5,
-            "receptions": 15,
-            "targets": 19,
-            "rec_yds": 124,
-            "rec_tds": 3,
-            "rec_yds_per_game": 12.4
-          },
-          "dvp": {
-            "rank": 9,
-            "label": "Favorable",
-            "games_in_sample": 45,
-            "rec_yds_per_game": 57.0,
-            "rec_per_game": 5.8,
-            "targets_per_game": 7.7,
-            "rec_tds_per_game": 0.3
           },
           "vs_opponent": null,
           "injury": null
@@ -459,6 +470,25 @@
             "rec_per_game": 5.8,
             "targets_per_game": 7.7,
             "rec_tds_per_game": 0.3
+          },
+          "vs_opponent": null,
+          "injury": null
+        },
+        {
+          "player_name": "Ty Simpson",
+          "player_id": null,
+          "gsis_id": "00-0041568",
+          "team": "LA",
+          "position": "QB",
+          "opponent": "KC",
+          "season_stats": null,
+          "dvp": {
+            "rank": 28,
+            "label": "Avoid",
+            "games_in_sample": 45,
+            "pass_yds_per_game": 211.8,
+            "pass_tds_per_game": 1.0,
+            "completions_per_game": 20.4
           },
           "vs_opponent": null,
           "injury": null
@@ -681,6 +711,52 @@
           }
         },
         {
+          "player_name": "Kenneth Walker III",
+          "player_id": "00-0038134",
+          "gsis_id": "00-0038134",
+          "team": "KC",
+          "position": "RB",
+          "opponent": "LA",
+          "season_stats": {
+            "stat_season": 2026,
+            "games": 8,
+            "fpts_ppr_per_game": 24.5,
+            "carries": 159,
+            "rush_yds": 872,
+            "rush_tds": 7,
+            "receptions": 26,
+            "rec_yds": 172,
+            "rush_yds_per_game": 109.0
+          },
+          "dvp": {
+            "rank": 25,
+            "label": "Tough",
+            "games_in_sample": 45,
+            "rush_yds_per_game": 82.6,
+            "carries_per_game": 20.7,
+            "rec_per_game": 4.7,
+            "rec_yds_per_game": 38.7
+          },
+          "vs_opponent": {
+            "games": 7,
+            "first_season": 2022,
+            "last_season": 2025,
+            "fpts_per_game": 12.8,
+            "small_sample": false,
+            "carries": 100,
+            "rush_yds": 482,
+            "rush_tds": 2,
+            "receptions": 15,
+            "rec_yds": 143,
+            "rush_yds_per_game": 68.9
+          },
+          "injury": {
+            "injury_status": null,
+            "injury_body_part": null,
+            "practice_participation": null
+          }
+        },
+        {
           "player_name": "Josh Downs",
           "player_id": "00-0038997",
           "gsis_id": "00-0038997",
@@ -857,73 +933,6 @@
           }
         },
         {
-          "player_name": "Nate Carter",
-          "player_id": "00-0040547",
-          "gsis_id": "00-0040547",
-          "team": "KC",
-          "position": "RB",
-          "opponent": "LA",
-          "season_stats": {
-            "stat_season": 2026,
-            "games": 3,
-            "fpts_ppr_per_game": 0.3,
-            "carries": 3,
-            "rush_yds": 9,
-            "rush_tds": 0,
-            "receptions": 0,
-            "rec_yds": 0,
-            "rush_yds_per_game": 3.0
-          },
-          "dvp": {
-            "rank": 25,
-            "label": "Tough",
-            "games_in_sample": 45,
-            "rush_yds_per_game": 82.6,
-            "carries_per_game": 20.7,
-            "rec_per_game": 4.7,
-            "rec_yds_per_game": 38.7
-          },
-          "vs_opponent": null,
-          "injury": {
-            "injury_status": null,
-            "injury_body_part": null,
-            "practice_participation": null
-          }
-        },
-        {
-          "player_name": "Jalen Royals",
-          "player_id": "00-0040646",
-          "gsis_id": "00-0040646",
-          "team": "KC",
-          "position": "WR",
-          "opponent": "LA",
-          "season_stats": {
-            "stat_season": 2026,
-            "games": 11,
-            "fpts_ppr_per_game": 2.0,
-            "receptions": 9,
-            "targets": 16,
-            "rec_yds": 68,
-            "rec_tds": 1,
-            "rec_yds_per_game": 6.2
-          },
-          "dvp": {
-            "rank": 25,
-            "label": "Tough",
-            "games_in_sample": 45,
-            "rec_yds_per_game": 130.9,
-            "rec_per_game": 10.1,
-            "targets_per_game": 16.8,
-            "rec_tds_per_game": 1.0
-          },
-          "vs_opponent": null,
-          "injury": {
-            "injury_status": "Questionable",
-            "injury_body_part": "Ankle",
-            "practice_participation": null
-          }
-        },
-        {
           "player_name": "Cyrus Allen",
           "player_id": "00-0040890",
           "gsis_id": "00-0040890",
@@ -948,6 +957,29 @@
             "rec_per_game": 10.1,
             "targets_per_game": 16.8,
             "rec_tds_per_game": 1.0
+          },
+          "vs_opponent": null,
+          "injury": {
+            "injury_status": null,
+            "injury_body_part": null,
+            "practice_participation": null
+          }
+        },
+        {
+          "player_name": "Garrett Nussmeier",
+          "player_id": null,
+          "gsis_id": "00-0040906",
+          "team": "KC",
+          "position": "QB",
+          "opponent": "LA",
+          "season_stats": null,
+          "dvp": {
+            "rank": 22,
+            "label": "Tough",
+            "games_in_sample": 45,
+            "pass_yds_per_game": 219.8,
+            "pass_tds_per_game": 1.4,
+            "completions_per_game": 20.4
           },
           "vs_opponent": null,
           "injury": {
@@ -1034,8 +1066,8 @@
       "gametime": "13:00",
       "roof": null,
       "stadium": "Mercedes-Benz Stadium",
-      "spread_line": -5.5,
-      "total_line": 52.5,
+      "spread_line": -4.5,
+      "total_line": 54.5,
       "home_players": [
         {
           "player_name": "Andy Dalton",
@@ -1413,6 +1445,50 @@
           }
         },
         {
+          "player_name": "Jahan Dotson",
+          "player_id": "00-0037741",
+          "gsis_id": "00-0037741",
+          "team": "ATL",
+          "position": "WR",
+          "opponent": "DET",
+          "season_stats": {
+            "stat_season": 2026,
+            "games": 10,
+            "fpts_ppr_per_game": 7.3,
+            "receptions": 19,
+            "targets": 38,
+            "rec_yds": 416,
+            "rec_tds": 2,
+            "rec_yds_per_game": 41.6
+          },
+          "dvp": {
+            "rank": 4,
+            "label": "Smash",
+            "games_in_sample": 45,
+            "rec_yds_per_game": 159.2,
+            "rec_per_game": 12.5,
+            "targets_per_game": 20.5,
+            "rec_tds_per_game": 1.0
+          },
+          "vs_opponent": {
+            "games": 2,
+            "first_season": 2022,
+            "last_season": 2025,
+            "fpts_per_game": 12.1,
+            "small_sample": true,
+            "receptions": 6,
+            "targets": 7,
+            "rec_yds": 102,
+            "rec_tds": 1,
+            "rec_yds_per_game": 51.0
+          },
+          "injury": {
+            "injury_status": "Questionable",
+            "injury_body_part": "Hamstring",
+            "practice_participation": null
+          }
+        },
+        {
           "player_name": "Bijan Robinson",
           "player_id": "00-0038542",
           "gsis_id": "00-0038542",
@@ -1526,31 +1602,64 @@
           }
         },
         {
-          "player_name": "Jam Miller",
-          "player_id": "00-0041129",
-          "gsis_id": "00-0041129",
+          "player_name": "Zachariah Branch",
+          "player_id": "00-0041044",
+          "gsis_id": "00-0041044",
           "team": "ATL",
-          "position": "RB",
+          "position": "WR",
+          "opponent": "DET",
+          "season_stats": {
+            "stat_season": 2026,
+            "games": 8,
+            "fpts_ppr_per_game": 2.4,
+            "receptions": 10,
+            "targets": 12,
+            "rec_yds": 64,
+            "rec_tds": 0,
+            "rec_yds_per_game": 8.0
+          },
+          "dvp": {
+            "rank": 4,
+            "label": "Smash",
+            "games_in_sample": 45,
+            "rec_yds_per_game": 159.2,
+            "rec_per_game": 12.5,
+            "targets_per_game": 20.5,
+            "rec_tds_per_game": 1.0
+          },
+          "vs_opponent": null,
+          "injury": {
+            "injury_status": null,
+            "injury_body_part": null,
+            "practice_participation": null
+          }
+        },
+        {
+          "player_name": "Jack Strand",
+          "player_id": "00-0041194",
+          "gsis_id": "00-0041194",
+          "team": "ATL",
+          "position": "QB",
           "opponent": "DET",
           "season_stats": {
             "stat_season": 2026,
             "games": 1,
-            "fpts_ppr_per_game": 1.8,
-            "carries": 4,
-            "rush_yds": 18,
-            "rush_tds": 0,
-            "receptions": 0,
-            "rec_yds": 0,
-            "rush_yds_per_game": 18.0
+            "fpts_ppr_per_game": -0.0,
+            "completions": 8,
+            "attempts": 15,
+            "pass_yds": 59,
+            "pass_tds": 0,
+            "interceptions": 1,
+            "rush_yds": 16,
+            "pass_yds_per_game": 59.0
           },
           "dvp": {
-            "rank": 28,
-            "label": "Avoid",
+            "rank": 4,
+            "label": "Smash",
             "games_in_sample": 45,
-            "rush_yds_per_game": 79.2,
-            "carries_per_game": 19.0,
-            "rec_per_game": 4.0,
-            "rec_yds_per_game": 33.7
+            "pass_yds_per_game": 250.6,
+            "pass_tds_per_game": 1.8,
+            "completions_per_game": 22.1
           },
           "vs_opponent": null,
           "injury": {
@@ -2109,9 +2218,43 @@
       "gametime": "13:00",
       "roof": "outdoors",
       "stadium": "Soldier Field",
-      "spread_line": 3.5,
-      "total_line": 47.5,
+      "spread_line": 3.0,
+      "total_line": 45.5,
       "home_players": [
+        {
+          "player_name": "Case Keenum",
+          "player_id": "00-0028986",
+          "gsis_id": "00-0028986",
+          "team": "CHI",
+          "position": "QB",
+          "opponent": "JAX",
+          "season_stats": {
+            "stat_season": 2026,
+            "games": 2,
+            "fpts_ppr_per_game": 12.6,
+            "completions": 35,
+            "attempts": 53,
+            "pass_yds": 355,
+            "pass_tds": 2,
+            "interceptions": 1,
+            "rush_yds": 10,
+            "pass_yds_per_game": 177.5
+          },
+          "dvp": {
+            "rank": 10,
+            "label": "Favorable",
+            "games_in_sample": 45,
+            "pass_yds_per_game": 239.0,
+            "pass_tds_per_game": 1.4,
+            "completions_per_game": 22.7
+          },
+          "vs_opponent": null,
+          "injury": {
+            "injury_status": null,
+            "injury_body_part": null,
+            "practice_participation": null
+          }
+        },
         {
           "player_name": "Kalif Raymond",
           "player_id": "00-0032464",
@@ -2340,6 +2483,52 @@
           }
         },
         {
+          "player_name": "Roschon Johnson",
+          "player_id": "00-0039021",
+          "gsis_id": "00-0039021",
+          "team": "CHI",
+          "position": "RB",
+          "opponent": "JAX",
+          "season_stats": {
+            "stat_season": 2026,
+            "games": 7,
+            "fpts_ppr_per_game": 4.6,
+            "carries": 29,
+            "rush_yds": 103,
+            "rush_tds": 1,
+            "receptions": 9,
+            "rec_yds": 86,
+            "rush_yds_per_game": 14.7
+          },
+          "dvp": {
+            "rank": 32,
+            "label": "Avoid",
+            "games_in_sample": 45,
+            "rush_yds_per_game": 74.2,
+            "carries_per_game": 19.0,
+            "rec_per_game": 5.1,
+            "rec_yds_per_game": 35.2
+          },
+          "vs_opponent": {
+            "games": 1,
+            "first_season": 2024,
+            "last_season": 2024,
+            "fpts_per_game": 5.3,
+            "small_sample": true,
+            "carries": 5,
+            "rush_yds": 8,
+            "rush_tds": 0,
+            "receptions": 2,
+            "rec_yds": 25,
+            "rush_yds_per_game": 8.0
+          },
+          "injury": {
+            "injury_status": null,
+            "injury_body_part": null,
+            "practice_participation": null
+          }
+        },
+        {
           "player_name": "Caleb Williams",
           "player_id": "00-0039918",
           "gsis_id": "00-0039918",
@@ -2381,8 +2570,8 @@
             "pass_yds_per_game": 226.0
           },
           "injury": {
-            "injury_status": "Questionable",
-            "injury_body_part": "Undisclosed",
+            "injury_status": null,
+            "injury_body_part": null,
             "practice_participation": null
           }
         },
@@ -2716,8 +2905,8 @@
             "rec_yds_per_game": 38.0
           },
           "injury": {
-            "injury_status": null,
-            "injury_body_part": null,
+            "injury_status": "Questionable",
+            "injury_body_part": "Ankle",
             "practice_participation": null
           }
         },
@@ -2739,7 +2928,7 @@
             "rec_yds_per_game": 0.9
           },
           "dvp": {
-            "rank": 19,
+            "rank": 18,
             "label": "Neutral",
             "games_in_sample": 45,
             "rec_yds_per_game": 51.4,
@@ -2760,41 +2949,8 @@
             "rec_yds_per_game": 0.0
           },
           "injury": {
-            "injury_status": null,
-            "injury_body_part": null,
-            "practice_participation": null
-          }
-        },
-        {
-          "player_name": "Austin Trammell",
-          "player_id": "00-0036841",
-          "gsis_id": "00-0036841",
-          "team": "JAX",
-          "position": "WR",
-          "opponent": "CHI",
-          "season_stats": {
-            "stat_season": 2026,
-            "games": 1,
-            "fpts_ppr_per_game": 0.0,
-            "receptions": 0,
-            "targets": 0,
-            "rec_yds": 0,
-            "rec_tds": 0,
-            "rec_yds_per_game": 0.0
-          },
-          "dvp": {
-            "rank": 8,
-            "label": "Favorable",
-            "games_in_sample": 45,
-            "rec_yds_per_game": 155.1,
-            "rec_per_game": 10.5,
-            "targets_per_game": 16.9,
-            "rec_tds_per_game": 0.9
-          },
-          "vs_opponent": null,
-          "injury": {
-            "injury_status": null,
-            "injury_body_part": null,
+            "injury_status": "Questionable",
+            "injury_body_part": "Ankle",
             "practice_participation": null
           }
         },
@@ -2842,6 +2998,50 @@
           "injury": {
             "injury_status": null,
             "injury_body_part": null,
+            "practice_participation": null
+          }
+        },
+        {
+          "player_name": "Parker Washington",
+          "player_id": "00-0038606",
+          "gsis_id": "00-0038606",
+          "team": "JAX",
+          "position": "WR",
+          "opponent": "CHI",
+          "season_stats": {
+            "stat_season": 2026,
+            "games": 10,
+            "fpts_ppr_per_game": 15.6,
+            "receptions": 44,
+            "targets": 81,
+            "rec_yds": 748,
+            "rec_tds": 6,
+            "rec_yds_per_game": 74.8
+          },
+          "dvp": {
+            "rank": 8,
+            "label": "Favorable",
+            "games_in_sample": 45,
+            "rec_yds_per_game": 155.1,
+            "rec_per_game": 10.5,
+            "targets_per_game": 16.9,
+            "rec_tds_per_game": 0.9
+          },
+          "vs_opponent": {
+            "games": 1,
+            "first_season": 2024,
+            "last_season": 2024,
+            "fpts_per_game": 0.0,
+            "small_sample": true,
+            "receptions": 0,
+            "targets": 0,
+            "rec_yds": 0,
+            "rec_tds": 0,
+            "rec_yds_per_game": 0.0
+          },
+          "injury": {
+            "injury_status": "Questionable",
+            "injury_body_part": "Shoulder",
             "practice_participation": null
           }
         },
@@ -2897,7 +3097,7 @@
             "rec_yds_per_game": 39.9
           },
           "dvp": {
-            "rank": 19,
+            "rank": 18,
             "label": "Neutral",
             "games_in_sample": 45,
             "rec_yds_per_game": 51.4,
@@ -3056,6 +3256,40 @@
           "injury": null
         },
         {
+          "player_name": "Bhayshul Tuten",
+          "player_id": "00-0040719",
+          "gsis_id": "00-0040719",
+          "team": "JAX",
+          "position": "RB",
+          "opponent": "CHI",
+          "season_stats": {
+            "stat_season": 2026,
+            "games": 10,
+            "fpts_ppr_per_game": 15.6,
+            "carries": 158,
+            "rush_yds": 642,
+            "rush_tds": 5,
+            "receptions": 21,
+            "rec_yds": 226,
+            "rush_yds_per_game": 64.2
+          },
+          "dvp": {
+            "rank": 8,
+            "label": "Favorable",
+            "games_in_sample": 45,
+            "rush_yds_per_game": 101.5,
+            "carries_per_game": 20.8,
+            "rec_per_game": 4.3,
+            "rec_yds_per_game": 32.4
+          },
+          "vs_opponent": null,
+          "injury": {
+            "injury_status": "Questionable",
+            "injury_body_part": "Ankle",
+            "practice_participation": null
+          }
+        },
+        {
           "player_name": "Tanner Koziol",
           "player_id": "00-0041084",
           "gsis_id": "00-0041084",
@@ -3073,7 +3307,7 @@
             "rec_yds_per_game": 7.8
           },
           "dvp": {
-            "rank": 19,
+            "rank": 18,
             "label": "Neutral",
             "games_in_sample": 45,
             "rec_yds_per_game": 51.4,
@@ -3168,7 +3402,7 @@
             "rec_yds_per_game": 17.7
           },
           "dvp": {
-            "rank": 19,
+            "rank": 18,
             "label": "Neutral",
             "games_in_sample": 45,
             "rec_yds_per_game": 51.4,
@@ -3193,56 +3427,9 @@
       "gametime": "13:00",
       "roof": "outdoors",
       "stadium": "Huntington Bank Field",
-      "spread_line": -7.0,
-      "total_line": 43.5,
+      "spread_line": -6.5,
+      "total_line": 42.5,
       "home_players": [
-        {
-          "player_name": "Deshaun Watson",
-          "player_id": "00-0033537",
-          "gsis_id": "00-0033537",
-          "team": "CLE",
-          "position": "QB",
-          "opponent": "CIN",
-          "season_stats": {
-            "stat_season": 2026,
-            "games": 10,
-            "fpts_ppr_per_game": 15.7,
-            "completions": 212,
-            "attempts": 326,
-            "pass_yds": 2388,
-            "pass_tds": 8,
-            "interceptions": 4,
-            "rush_yds": 292,
-            "pass_yds_per_game": 238.8
-          },
-          "dvp": {
-            "rank": 9,
-            "label": "Favorable",
-            "games_in_sample": 45,
-            "pass_yds_per_game": 242.0,
-            "pass_tds_per_game": 1.5,
-            "completions_per_game": 21.0
-          },
-          "vs_opponent": {
-            "games": 4,
-            "first_season": 2020,
-            "last_season": 2024,
-            "fpts_per_game": 17.2,
-            "small_sample": false,
-            "completions": 81,
-            "pass_attempts": 121,
-            "pass_yds": 882,
-            "pass_tds": 5,
-            "interceptions": 2,
-            "rush_yds": 116,
-            "pass_yds_per_game": 220.5
-          },
-          "injury": {
-            "injury_status": "IR",
-            "injury_body_part": "Knee - ACL",
-            "practice_participation": null
-          }
-        },
         {
           "player_name": "Jerry Jeudy",
           "player_id": "00-0036407",
@@ -3282,8 +3469,8 @@
             "rec_yds_per_game": 24.2
           },
           "injury": {
-            "injury_status": null,
-            "injury_body_part": null,
+            "injury_status": "Questionable",
+            "injury_body_part": "Hip",
             "practice_participation": null
           }
         },
@@ -3325,39 +3512,6 @@
             "rec_tds": 1,
             "rec_yds_per_game": 26.3
           },
-          "injury": {
-            "injury_status": null,
-            "injury_body_part": null,
-            "practice_participation": null
-          }
-        },
-        {
-          "player_name": "Zaire Mitchell-Paden",
-          "player_id": "00-0037340",
-          "gsis_id": "00-0037340",
-          "team": "CLE",
-          "position": "TE",
-          "opponent": "CIN",
-          "season_stats": {
-            "stat_season": 2026,
-            "games": 2,
-            "fpts_ppr_per_game": 0.0,
-            "receptions": 0,
-            "targets": 0,
-            "rec_yds": 0,
-            "rec_tds": 0,
-            "rec_yds_per_game": 0.0
-          },
-          "dvp": {
-            "rank": 1,
-            "label": "Smash",
-            "games_in_sample": 45,
-            "rec_yds_per_game": 74.5,
-            "rec_per_game": 6.2,
-            "targets_per_game": 8.8,
-            "rec_tds_per_game": 0.6
-          },
-          "vs_opponent": null,
           "injury": {
             "injury_status": null,
             "injury_body_part": null,
@@ -3583,8 +3737,8 @@
             "rec_yds_per_game": 63.0
           },
           "injury": {
-            "injury_status": null,
-            "injury_body_part": null,
+            "injury_status": "Questionable",
+            "injury_body_part": "Concussion",
             "practice_participation": null
           }
         },
@@ -3629,6 +3783,40 @@
             "rush_yds": 26,
             "pass_yds_per_game": 111.0
           },
+          "injury": {
+            "injury_status": null,
+            "injury_body_part": null,
+            "practice_participation": null
+          }
+        },
+        {
+          "player_name": "Dillon Gabriel",
+          "player_id": "00-0040704",
+          "gsis_id": "00-0040704",
+          "team": "CLE",
+          "position": "QB",
+          "opponent": "CIN",
+          "season_stats": {
+            "stat_season": 2025,
+            "games": 10,
+            "fpts_ppr_per_game": 7.0,
+            "completions": 110,
+            "attempts": 185,
+            "pass_yds": 937,
+            "pass_tds": 7,
+            "interceptions": 2,
+            "rush_yds": 86,
+            "pass_yds_per_game": 93.7
+          },
+          "dvp": {
+            "rank": 9,
+            "label": "Favorable",
+            "games_in_sample": 45,
+            "pass_yds_per_game": 242.0,
+            "pass_tds_per_game": 1.5,
+            "completions_per_game": 21.0
+          },
+          "vs_opponent": null,
           "injury": {
             "injury_status": null,
             "injury_body_part": null,
@@ -3714,30 +3902,77 @@
           }
         },
         {
-          "player_name": "Carsen Ryan",
-          "player_id": "00-0041131",
-          "gsis_id": "00-0041131",
+          "player_name": "Denzel Boston",
+          "player_id": "00-0041037",
+          "gsis_id": "00-0041037",
           "team": "CLE",
-          "position": "TE",
+          "position": "WR",
           "opponent": "CIN",
           "season_stats": {
             "stat_season": 2026,
-            "games": 2,
-            "fpts_ppr_per_game": 0.0,
-            "receptions": 0,
-            "targets": 0,
-            "rec_yds": 0,
-            "rec_tds": 0,
-            "rec_yds_per_game": 0.0
+            "games": 10,
+            "fpts_ppr_per_game": 10.5,
+            "receptions": 33,
+            "targets": 62,
+            "rec_yds": 523,
+            "rec_tds": 3,
+            "rec_yds_per_game": 52.3
           },
           "dvp": {
-            "rank": 1,
-            "label": "Smash",
+            "rank": 28,
+            "label": "Avoid",
             "games_in_sample": 45,
-            "rec_yds_per_game": 74.5,
-            "rec_per_game": 6.2,
-            "targets_per_game": 8.8,
-            "rec_tds_per_game": 0.6
+            "rec_yds_per_game": 130.5,
+            "rec_per_game": 10.0,
+            "targets_per_game": 16.6,
+            "rec_tds_per_game": 0.8
+          },
+          "vs_opponent": null,
+          "injury": {
+            "injury_status": "Questionable",
+            "injury_body_part": "Quadriceps",
+            "practice_participation": null
+          }
+        },
+        {
+          "player_name": "Taylen Green",
+          "player_id": null,
+          "gsis_id": "00-0041092",
+          "team": "CLE",
+          "position": "QB",
+          "opponent": "CIN",
+          "season_stats": null,
+          "dvp": {
+            "rank": 9,
+            "label": "Favorable",
+            "games_in_sample": 45,
+            "pass_yds_per_game": 242.0,
+            "pass_tds_per_game": 1.5,
+            "completions_per_game": 21.0
+          },
+          "vs_opponent": null,
+          "injury": {
+            "injury_status": null,
+            "injury_body_part": null,
+            "practice_participation": null
+          }
+        },
+        {
+          "player_name": "Dillon Bell",
+          "player_id": null,
+          "gsis_id": "00-0041342",
+          "team": "CLE",
+          "position": "WR",
+          "opponent": "CIN",
+          "season_stats": null,
+          "dvp": {
+            "rank": 28,
+            "label": "Avoid",
+            "games_in_sample": 45,
+            "rec_yds_per_game": 130.5,
+            "rec_per_game": 10.0,
+            "targets_per_game": 16.6,
+            "rec_tds_per_game": 0.8
           },
           "vs_opponent": null,
           "injury": {
@@ -3955,6 +4190,50 @@
           "injury": {
             "injury_status": null,
             "injury_body_part": null,
+            "practice_participation": null
+          }
+        },
+        {
+          "player_name": "Tee Higgins",
+          "player_id": "00-0036410",
+          "gsis_id": "00-0036410",
+          "team": "CIN",
+          "position": "WR",
+          "opponent": "CLE",
+          "season_stats": {
+            "stat_season": 2026,
+            "games": 10,
+            "fpts_ppr_per_game": 18.4,
+            "receptions": 55,
+            "targets": 76,
+            "rec_yds": 867,
+            "rec_tds": 7,
+            "rec_yds_per_game": 86.7
+          },
+          "dvp": {
+            "rank": 29,
+            "label": "Avoid",
+            "games_in_sample": 45,
+            "rec_yds_per_game": 129.1,
+            "rec_per_game": 9.9,
+            "targets_per_game": 16.7,
+            "rec_tds_per_game": 1.0
+          },
+          "vs_opponent": {
+            "games": 9,
+            "first_season": 2020,
+            "last_season": 2025,
+            "fpts_per_game": 12.9,
+            "small_sample": false,
+            "receptions": 38,
+            "targets": 65,
+            "rec_yds": 473,
+            "rec_tds": 5,
+            "rec_yds_per_game": 52.6
+          },
+          "injury": {
+            "injury_status": "Questionable",
+            "injury_body_part": "Hamstring",
             "practice_participation": null
           }
         },
@@ -4356,8 +4635,8 @@
       "gametime": "13:00",
       "roof": "dome",
       "stadium": "Caesars Superdome",
-      "spread_line": -7.0,
-      "total_line": 44.5,
+      "spread_line": -5.5,
+      "total_line": 43.5,
       "home_players": [
         {
           "player_name": "Alvin Kamara",
@@ -4444,8 +4723,52 @@
             "rec_yds_per_game": 21.0
           },
           "injury": {
-            "injury_status": null,
-            "injury_body_part": null,
+            "injury_status": "Questionable",
+            "injury_body_part": "Calf",
+            "practice_participation": null
+          }
+        },
+        {
+          "player_name": "Juwan Johnson",
+          "player_id": "00-0036040",
+          "gsis_id": "00-0036040",
+          "team": "NO",
+          "position": "TE",
+          "opponent": "GB",
+          "season_stats": {
+            "stat_season": 2026,
+            "games": 10,
+            "fpts_ppr_per_game": 8.4,
+            "receptions": 30,
+            "targets": 43,
+            "rec_yds": 317,
+            "rec_tds": 4,
+            "rec_yds_per_game": 31.7
+          },
+          "dvp": {
+            "rank": 30,
+            "label": "Avoid",
+            "games_in_sample": 45,
+            "rec_yds_per_game": 45.1,
+            "rec_per_game": 5.0,
+            "targets_per_game": 7.0,
+            "rec_tds_per_game": 0.3
+          },
+          "vs_opponent": {
+            "games": 3,
+            "first_season": 2021,
+            "last_season": 2024,
+            "fpts_per_game": 8.3,
+            "small_sample": false,
+            "receptions": 7,
+            "targets": 9,
+            "rec_yds": 60,
+            "rec_tds": 2,
+            "rec_yds_per_game": 20.0
+          },
+          "injury": {
+            "injury_status": "Questionable",
+            "injury_body_part": "Hamstring",
             "practice_participation": null
           }
         },
@@ -4478,6 +4801,53 @@
           },
           "vs_opponent": null,
           "injury": null
+        },
+        {
+          "player_name": "Zach Wilson",
+          "player_id": "00-0037013",
+          "gsis_id": "00-0037013",
+          "team": "NO",
+          "position": "QB",
+          "opponent": "GB",
+          "season_stats": {
+            "stat_season": 2025,
+            "games": 4,
+            "fpts_ppr_per_game": 0.3,
+            "completions": 6,
+            "attempts": 11,
+            "pass_yds": 32,
+            "pass_tds": 0,
+            "interceptions": 0,
+            "rush_yds": 1,
+            "pass_yds_per_game": 8.0
+          },
+          "dvp": {
+            "rank": 25,
+            "label": "Tough",
+            "games_in_sample": 45,
+            "pass_yds_per_game": 217.9,
+            "pass_tds_per_game": 1.4,
+            "completions_per_game": 21.7
+          },
+          "vs_opponent": {
+            "games": 1,
+            "first_season": 2022,
+            "last_season": 2022,
+            "fpts_per_game": 4.5,
+            "small_sample": true,
+            "completions": 10,
+            "pass_attempts": 18,
+            "pass_yds": 110,
+            "pass_tds": 0,
+            "interceptions": 0,
+            "rush_yds": 1,
+            "pass_yds_per_game": 110.0
+          },
+          "injury": {
+            "injury_status": null,
+            "injury_body_part": null,
+            "practice_participation": null
+          }
         },
         {
           "player_name": "Chris Olave",
@@ -4629,39 +4999,6 @@
             "rec_per_game": 12.0,
             "targets_per_game": 18.3,
             "rec_tds_per_game": 1.0
-          },
-          "vs_opponent": null,
-          "injury": {
-            "injury_status": null,
-            "injury_body_part": null,
-            "practice_participation": null
-          }
-        },
-        {
-          "player_name": "Treyton Welch",
-          "player_id": "00-0039518",
-          "gsis_id": "00-0039518",
-          "team": "NO",
-          "position": "TE",
-          "opponent": "GB",
-          "season_stats": {
-            "stat_season": 2026,
-            "games": 2,
-            "fpts_ppr_per_game": 0.0,
-            "receptions": 0,
-            "targets": 1,
-            "rec_yds": 0,
-            "rec_tds": 0,
-            "rec_yds_per_game": 0.0
-          },
-          "dvp": {
-            "rank": 30,
-            "label": "Avoid",
-            "games_in_sample": 45,
-            "rec_yds_per_game": 45.1,
-            "rec_per_game": 5.0,
-            "targets_per_game": 7.0,
-            "rec_tds_per_game": 0.3
           },
           "vs_opponent": null,
           "injury": {
@@ -4835,6 +5172,40 @@
             "injury_body_part": null,
             "practice_participation": null
           }
+        },
+        {
+          "player_name": "CJ Donaldson",
+          "player_id": "00-0041326",
+          "gsis_id": "00-0041326",
+          "team": "NO",
+          "position": "RB",
+          "opponent": "GB",
+          "season_stats": {
+            "stat_season": 2026,
+            "games": 7,
+            "fpts_ppr_per_game": 2.1,
+            "carries": 18,
+            "rush_yds": 86,
+            "rush_tds": 0,
+            "receptions": 8,
+            "rec_yds": 22,
+            "rush_yds_per_game": 12.3
+          },
+          "dvp": {
+            "rank": 14,
+            "label": "Neutral",
+            "games_in_sample": 45,
+            "rush_yds_per_game": 99.6,
+            "carries_per_game": 23.8,
+            "rec_per_game": 4.6,
+            "rec_yds_per_game": 32.1
+          },
+          "vs_opponent": null,
+          "injury": {
+            "injury_status": null,
+            "injury_body_part": null,
+            "practice_participation": null
+          }
         }
       ],
       "away_players": [
@@ -4926,6 +5297,52 @@
           "injury": {
             "injury_status": null,
             "injury_body_part": null,
+            "practice_participation": null
+          }
+        },
+        {
+          "player_name": "Josh Jacobs",
+          "player_id": "00-0035700",
+          "gsis_id": "00-0035700",
+          "team": "GB",
+          "position": "RB",
+          "opponent": "NO",
+          "season_stats": {
+            "stat_season": 2026,
+            "games": 3,
+            "fpts_ppr_per_game": 14.6,
+            "carries": 36,
+            "rush_yds": 80,
+            "rush_tds": 1,
+            "receptions": 11,
+            "rec_yds": 68,
+            "rush_yds_per_game": 26.7
+          },
+          "dvp": {
+            "rank": 5,
+            "label": "Smash",
+            "games_in_sample": 45,
+            "rush_yds_per_game": 106.5,
+            "carries_per_game": 24.9,
+            "rec_per_game": 3.9,
+            "rec_yds_per_game": 29.8
+          },
+          "vs_opponent": {
+            "games": 3,
+            "first_season": 2020,
+            "last_season": 2024,
+            "fpts_per_game": 13.9,
+            "small_sample": false,
+            "carries": 50,
+            "rush_yds": 200,
+            "rush_tds": 1,
+            "receptions": 9,
+            "rec_yds": 66,
+            "rush_yds_per_game": 66.7
+          },
+          "injury": {
+            "injury_status": "Questionable",
+            "injury_body_part": "Finger",
             "practice_participation": null
           }
         },
@@ -5360,8 +5777,8 @@
           },
           "vs_opponent": null,
           "injury": {
-            "injury_status": null,
-            "injury_body_part": null,
+            "injury_status": "Questionable",
+            "injury_body_part": "Ankle",
             "practice_participation": null
           }
         },
@@ -5408,8 +5825,8 @@
       "gametime": "13:00",
       "roof": "outdoors",
       "stadium": "MetLife Stadium",
-      "spread_line": -6.0,
-      "total_line": 45.5,
+      "spread_line": -6.5,
+      "total_line": 46.5,
       "home_players": [
         {
           "player_name": "Chris Manhertz",
@@ -5760,6 +6177,29 @@
           }
         },
         {
+          "player_name": "Jake Haener",
+          "player_id": "00-0038998",
+          "gsis_id": "00-0038998",
+          "team": "NYG",
+          "position": "QB",
+          "opponent": "SF",
+          "season_stats": null,
+          "dvp": {
+            "rank": 15,
+            "label": "Neutral",
+            "games_in_sample": 45,
+            "pass_yds_per_game": 232.3,
+            "pass_tds_per_game": 1.6,
+            "completions_per_game": 23.0
+          },
+          "vs_opponent": null,
+          "injury": {
+            "injury_status": null,
+            "injury_body_part": null,
+            "practice_participation": null
+          }
+        },
+        {
           "player_name": "Malik Nabers",
           "player_id": "00-0039337",
           "gsis_id": "00-0039337",
@@ -5786,6 +6226,50 @@
             "rec_tds_per_game": 1.0
           },
           "vs_opponent": null,
+          "injury": {
+            "injury_status": "Questionable",
+            "injury_body_part": "Heel",
+            "practice_participation": null
+          }
+        },
+        {
+          "player_name": "Theo Johnson",
+          "player_id": "00-0039847",
+          "gsis_id": "00-0039847",
+          "team": "NYG",
+          "position": "TE",
+          "opponent": "SF",
+          "season_stats": {
+            "stat_season": 2026,
+            "games": 6,
+            "fpts_ppr_per_game": 3.3,
+            "receptions": 6,
+            "targets": 13,
+            "rec_yds": 78,
+            "rec_tds": 1,
+            "rec_yds_per_game": 13.0
+          },
+          "dvp": {
+            "rank": 17,
+            "label": "Neutral",
+            "games_in_sample": 45,
+            "rec_yds_per_game": 51.5,
+            "rec_per_game": 5.6,
+            "targets_per_game": 7.8,
+            "rec_tds_per_game": 0.4
+          },
+          "vs_opponent": {
+            "games": 1,
+            "first_season": 2025,
+            "last_season": 2025,
+            "fpts_per_game": 11.7,
+            "small_sample": true,
+            "receptions": 3,
+            "targets": 6,
+            "rec_yds": 27,
+            "rec_tds": 1,
+            "rec_yds_per_game": 27.0
+          },
           "injury": {
             "injury_status": null,
             "injury_body_part": null,
@@ -6087,8 +6571,8 @@
             "rec_yds_per_game": 65.3
           },
           "injury": {
-            "injury_status": null,
-            "injury_body_part": null,
+            "injury_status": "Questionable",
+            "injury_body_part": "Achilles",
             "practice_participation": null
           }
         },
@@ -6356,8 +6840,55 @@
             "pass_yds_per_game": 162.0
           },
           "injury": {
-            "injury_status": null,
-            "injury_body_part": null,
+            "injury_status": "Questionable",
+            "injury_body_part": "Ankle",
+            "practice_participation": null
+          }
+        },
+        {
+          "player_name": "Brock Purdy",
+          "player_id": "00-0037834",
+          "gsis_id": "00-0037834",
+          "team": "SF",
+          "position": "QB",
+          "opponent": "NYG",
+          "season_stats": {
+            "stat_season": 2026,
+            "games": 10,
+            "fpts_ppr_per_game": 22.5,
+            "completions": 206,
+            "attempts": 290,
+            "pass_yds": 2624,
+            "pass_tds": 23,
+            "interceptions": 5,
+            "rush_yds": 222,
+            "pass_yds_per_game": 262.4
+          },
+          "dvp": {
+            "rank": 23,
+            "label": "Tough",
+            "games_in_sample": 45,
+            "pass_yds_per_game": 218.9,
+            "pass_tds_per_game": 1.5,
+            "completions_per_game": 20.4
+          },
+          "vs_opponent": {
+            "games": 1,
+            "first_season": 2023,
+            "last_season": 2023,
+            "fpts_per_game": 20.3,
+            "small_sample": true,
+            "completions": 25,
+            "pass_attempts": 37,
+            "pass_yds": 310,
+            "pass_tds": 2,
+            "interceptions": 0,
+            "rush_yds": -1,
+            "pass_yds_per_game": 310.0
+          },
+          "injury": {
+            "injury_status": "Questionable",
+            "injury_body_part": "Ankle",
             "practice_participation": null
           }
         },
@@ -6424,6 +6955,50 @@
           "injury": {
             "injury_status": null,
             "injury_body_part": null,
+            "practice_participation": null
+          }
+        },
+        {
+          "player_name": "Jordan Watkins",
+          "player_id": "00-0040172",
+          "gsis_id": "00-0040172",
+          "team": "SF",
+          "position": "WR",
+          "opponent": "NYG",
+          "season_stats": {
+            "stat_season": 2026,
+            "games": 6,
+            "fpts_ppr_per_game": 8.0,
+            "receptions": 13,
+            "targets": 17,
+            "rec_yds": 292,
+            "rec_tds": 1,
+            "rec_yds_per_game": 48.7
+          },
+          "dvp": {
+            "rank": 17,
+            "label": "Neutral",
+            "games_in_sample": 45,
+            "rec_yds_per_game": 144.1,
+            "rec_per_game": 11.1,
+            "targets_per_game": 18.6,
+            "rec_tds_per_game": 1.0
+          },
+          "vs_opponent": {
+            "games": 1,
+            "first_season": 2025,
+            "last_season": 2025,
+            "fpts_per_game": 2.9,
+            "small_sample": true,
+            "receptions": 1,
+            "targets": 1,
+            "rec_yds": 19,
+            "rec_tds": 0,
+            "rec_yds_per_game": 19.0
+          },
+          "injury": {
+            "injury_status": "Questionable",
+            "injury_body_part": "Groin",
             "practice_participation": null
           }
         },
@@ -6528,7 +7103,7 @@
       "gametime": "13:00",
       "roof": "outdoors",
       "stadium": "Raymond James Stadium",
-      "spread_line": 7.0,
+      "spread_line": 6.5,
       "total_line": 40.5,
       "home_players": [
         {
@@ -6612,48 +7187,25 @@
           }
         },
         {
-          "player_name": "Kenny Gainwell",
-          "player_id": "00-0036919",
-          "gsis_id": "00-0036919",
+          "player_name": "Easton Stick",
+          "player_id": "00-0035282",
+          "gsis_id": "00-0035282",
           "team": "TB",
-          "position": "RB",
+          "position": "QB",
           "opponent": "LAC",
-          "season_stats": {
-            "stat_season": 2026,
-            "games": 11,
-            "fpts_ppr_per_game": 7.3,
-            "carries": 67,
-            "rush_yds": 321,
-            "rush_tds": 0,
-            "receptions": 23,
-            "rec_yds": 187,
-            "rush_yds_per_game": 29.2
-          },
+          "season_stats": null,
           "dvp": {
-            "rank": 19,
-            "label": "Neutral",
+            "rank": 26,
+            "label": "Tough",
             "games_in_sample": 45,
-            "rush_yds_per_game": 95.0,
-            "carries_per_game": 22.1,
-            "rec_per_game": 4.0,
-            "rec_yds_per_game": 25.6
+            "pass_yds_per_game": 215.2,
+            "pass_tds_per_game": 1.3,
+            "completions_per_game": 19.5
           },
-          "vs_opponent": {
-            "games": 2,
-            "first_season": 2021,
-            "last_season": 2025,
-            "fpts_per_game": 4.3,
-            "small_sample": true,
-            "carries": 2,
-            "rush_yds": 3,
-            "rush_tds": 1,
-            "receptions": 2,
-            "rec_yds": 4,
-            "rush_yds_per_game": 1.5
-          },
+          "vs_opponent": null,
           "injury": {
-            "injury_status": "Questionable",
-            "injury_body_part": "Shoulder",
+            "injury_status": null,
+            "injury_body_part": null,
             "practice_participation": null
           }
         },
@@ -6675,7 +7227,7 @@
             "rec_yds_per_game": 0.0
           },
           "dvp": {
-            "rank": 18,
+            "rank": 19,
             "label": "Neutral",
             "games_in_sample": 45,
             "rec_yds_per_game": 51.4,
@@ -6708,7 +7260,7 @@
             "rec_yds_per_game": 27.9
           },
           "dvp": {
-            "rank": 18,
+            "rank": 19,
             "label": "Neutral",
             "games_in_sample": 45,
             "rec_yds_per_game": 51.4,
@@ -6798,7 +7350,7 @@
             "rec_yds_per_game": 1.2
           },
           "dvp": {
-            "rank": 18,
+            "rank": 19,
             "label": "Neutral",
             "games_in_sample": 45,
             "rec_yds_per_game": 51.4,
@@ -7009,7 +7561,7 @@
             "rec_yds_per_game": 6.3
           },
           "dvp": {
-            "rank": 18,
+            "rank": 19,
             "label": "Neutral",
             "games_in_sample": 45,
             "rec_yds_per_game": 51.4,
@@ -7099,8 +7651,8 @@
             "rec_yds_per_game": 29.0
           },
           "injury": {
-            "injury_status": null,
-            "injury_body_part": null,
+            "injury_status": "Questionable",
+            "injury_body_part": "Shoulder",
             "practice_participation": null
           }
         },
@@ -7135,6 +7687,53 @@
           "injury": {
             "injury_status": null,
             "injury_body_part": null,
+            "practice_participation": null
+          }
+        },
+        {
+          "player_name": "Justin Herbert",
+          "player_id": "00-0036355",
+          "gsis_id": "00-0036355",
+          "team": "LAC",
+          "position": "QB",
+          "opponent": "TB",
+          "season_stats": {
+            "stat_season": 2026,
+            "games": 10,
+            "fpts_ppr_per_game": 11.9,
+            "completions": 171,
+            "attempts": 274,
+            "pass_yds": 1851,
+            "pass_tds": 8,
+            "interceptions": 11,
+            "rush_yds": 273,
+            "pass_yds_per_game": 185.1
+          },
+          "dvp": {
+            "rank": 6,
+            "label": "Smash",
+            "games_in_sample": 45,
+            "pass_yds_per_game": 249.3,
+            "pass_tds_per_game": 1.6,
+            "completions_per_game": 22.2
+          },
+          "vs_opponent": {
+            "games": 2,
+            "first_season": 2020,
+            "last_season": 2024,
+            "fpts_per_game": 18.4,
+            "small_sample": true,
+            "completions": 41,
+            "pass_attempts": 58,
+            "pass_yds": 485,
+            "pass_tds": 5,
+            "interceptions": 2,
+            "rush_yds": 14,
+            "pass_yds_per_game": 242.5
+          },
+          "injury": {
+            "injury_status": "Questionable",
+            "injury_body_part": "Concussion",
             "practice_participation": null
           }
         },
@@ -7179,6 +7778,40 @@
           "injury": {
             "injury_status": null,
             "injury_body_part": null,
+            "practice_participation": null
+          }
+        },
+        {
+          "player_name": "Keaton Mitchell",
+          "player_id": "00-0038454",
+          "gsis_id": "00-0038454",
+          "team": "LAC",
+          "position": "RB",
+          "opponent": "TB",
+          "season_stats": {
+            "stat_season": 2026,
+            "games": 10,
+            "fpts_ppr_per_game": 5.2,
+            "carries": 49,
+            "rush_yds": 182,
+            "rush_tds": 0,
+            "receptions": 19,
+            "rec_yds": 109,
+            "rush_yds_per_game": 18.2
+          },
+          "dvp": {
+            "rank": 29,
+            "label": "Avoid",
+            "games_in_sample": 45,
+            "rush_yds_per_game": 78.5,
+            "carries_per_game": 18.7,
+            "rec_per_game": 4.6,
+            "rec_yds_per_game": 39.0
+          },
+          "vs_opponent": null,
+          "injury": {
+            "injury_status": "Questionable",
+            "injury_body_part": "Knee",
             "practice_participation": null
           }
         },
@@ -7299,6 +7932,52 @@
           },
           "vs_opponent": null,
           "injury": null
+        },
+        {
+          "player_name": "Jaleel McLaughlin",
+          "player_id": "00-0038794",
+          "gsis_id": "00-0038794",
+          "team": "LAC",
+          "position": "RB",
+          "opponent": "TB",
+          "season_stats": {
+            "stat_season": 2026,
+            "games": 5,
+            "fpts_ppr_per_game": 3.7,
+            "carries": 11,
+            "rush_yds": 72,
+            "rush_tds": 1,
+            "receptions": 4,
+            "rec_yds": 14,
+            "rush_yds_per_game": 14.4
+          },
+          "dvp": {
+            "rank": 29,
+            "label": "Avoid",
+            "games_in_sample": 45,
+            "rush_yds_per_game": 78.5,
+            "carries_per_game": 18.7,
+            "rec_per_game": 4.6,
+            "rec_yds_per_game": 39.0
+          },
+          "vs_opponent": {
+            "games": 2,
+            "first_season": 2024,
+            "last_season": 2026,
+            "fpts_per_game": 4.4,
+            "small_sample": true,
+            "carries": 6,
+            "rush_yds": 10,
+            "rush_tds": 1,
+            "receptions": 1,
+            "rec_yds": 7,
+            "rush_yds_per_game": 5.0
+          },
+          "injury": {
+            "injury_status": null,
+            "injury_body_part": null,
+            "practice_participation": null
+          }
         },
         {
           "player_name": "Kimani Vidal",
@@ -7548,6 +8227,39 @@
           },
           "vs_opponent": null,
           "injury": null
+        },
+        {
+          "player_name": "Brenen Thompson",
+          "player_id": "00-0041550",
+          "gsis_id": "00-0041550",
+          "team": "LAC",
+          "position": "WR",
+          "opponent": "TB",
+          "season_stats": {
+            "stat_season": 2026,
+            "games": 1,
+            "fpts_ppr_per_game": 2.3,
+            "receptions": 1,
+            "targets": 3,
+            "rec_yds": 13,
+            "rec_tds": 0,
+            "rec_yds_per_game": 13.0
+          },
+          "dvp": {
+            "rank": 13,
+            "label": "Favorable",
+            "games_in_sample": 45,
+            "rec_yds_per_game": 149.4,
+            "rec_per_game": 11.9,
+            "targets_per_game": 18.8,
+            "rec_tds_per_game": 0.9
+          },
+          "vs_opponent": null,
+          "injury": {
+            "injury_status": "Questionable",
+            "injury_body_part": "Hamstring",
+            "practice_participation": null
+          }
         }
       ]
     },
@@ -7559,8 +8271,8 @@
       "gametime": "13:00",
       "roof": "outdoors",
       "stadium": "Nissan Stadium",
-      "spread_line": -5.5,
-      "total_line": 48.5,
+      "spread_line": -3.5,
+      "total_line": 44.5,
       "home_players": [
         {
           "player_name": "Mitchell Trubisky",
@@ -8027,8 +8739,8 @@
           },
           "vs_opponent": null,
           "injury": {
-            "injury_status": null,
-            "injury_body_part": null,
+            "injury_status": "Questionable",
+            "injury_body_part": "Shoulder",
             "practice_participation": null
           }
         },
@@ -8094,8 +8806,8 @@
           },
           "vs_opponent": null,
           "injury": {
-            "injury_status": null,
-            "injury_body_part": null,
+            "injury_status": "Questionable",
+            "injury_body_part": "Shoulder",
             "practice_participation": null
           }
         }
@@ -8220,8 +8932,8 @@
             "rush_yds_per_game": 58.0
           },
           "injury": {
-            "injury_status": null,
-            "injury_body_part": null,
+            "injury_status": "Questionable",
+            "injury_body_part": "Knee",
             "practice_participation": null
           }
         },
@@ -8655,8 +9367,76 @@
           },
           "vs_opponent": null,
           "injury": {
-            "injury_status": "Doubtful",
+            "injury_status": "Out",
             "injury_body_part": "Knee - Meniscus",
+            "practice_participation": null
+          }
+        },
+        {
+          "player_name": "Athan Kaliakmanis",
+          "player_id": "00-0041117",
+          "gsis_id": "00-0041117",
+          "team": "WAS",
+          "position": "QB",
+          "opponent": "TEN",
+          "season_stats": {
+            "stat_season": 2026,
+            "games": 1,
+            "fpts_ppr_per_game": 11.0,
+            "completions": 15,
+            "attempts": 33,
+            "pass_yds": 186,
+            "pass_tds": 1,
+            "interceptions": 1,
+            "rush_yds": 16,
+            "pass_yds_per_game": 186.0
+          },
+          "dvp": {
+            "rank": 3,
+            "label": "Smash",
+            "games_in_sample": 45,
+            "pass_yds_per_game": 251.5,
+            "pass_tds_per_game": 1.7,
+            "completions_per_game": 22.0
+          },
+          "vs_opponent": null,
+          "injury": {
+            "injury_status": null,
+            "injury_body_part": null,
+            "practice_participation": null
+          }
+        },
+        {
+          "player_name": "Robert Henry Jr.",
+          "player_id": "00-0041178",
+          "gsis_id": "00-0041178",
+          "team": "WAS",
+          "position": "RB",
+          "opponent": "TEN",
+          "season_stats": {
+            "stat_season": 2026,
+            "games": 1,
+            "fpts_ppr_per_game": 0.4,
+            "carries": 2,
+            "rush_yds": 4,
+            "rush_tds": 0,
+            "receptions": 0,
+            "rec_yds": 0,
+            "rush_yds_per_game": 4.0
+          },
+          "dvp": {
+            "rank": 18,
+            "label": "Neutral",
+            "games_in_sample": 45,
+            "rush_yds_per_game": 96.4,
+            "carries_per_game": 23.0,
+            "rec_per_game": 3.6,
+            "rec_yds_per_game": 29.1
+          },
+          "vs_opponent": null,
+          "injury": {
+            "injury_status": null,
+            "injury_body_part": null,
             "practice_participation": null
           }
         }
@@ -8713,94 +9493,6 @@
             "interceptions": 2,
             "rush_yds": 45,
             "pass_yds_per_game": 87.0
-          },
-          "injury": {
-            "injury_status": null,
-            "injury_body_part": null,
-            "practice_participation": null
-          }
-        },
-        {
-          "player_name": "Zay Jones",
-          "player_id": "00-0033891",
-          "gsis_id": "00-0033891",
-          "team": "ARI",
-          "position": "WR",
-          "opponent": "PHI",
-          "season_stats": {
-            "stat_season": 2026,
-            "games": 3,
-            "fpts_ppr_per_game": 1.5,
-            "receptions": 2,
-            "targets": 5,
-            "rec_yds": 23,
-            "rec_tds": 0,
-            "rec_yds_per_game": 7.7
-          },
-          "dvp": {
-            "rank": 9,
-            "label": "Favorable",
-            "games_in_sample": 45,
-            "rec_yds_per_game": 154.1,
-            "rec_per_game": 11.8,
-            "targets_per_game": 20.2,
-            "rec_tds_per_game": 0.8
-          },
-          "vs_opponent": {
-            "games": 1,
-            "first_season": 2021,
-            "last_season": 2021,
-            "fpts_per_game": 5.3,
-            "small_sample": true,
-            "receptions": 1,
-            "targets": 1,
-            "rec_yds": 43,
-            "rec_tds": 0,
-            "rec_yds_per_game": 43.0
-          },
-          "injury": {
-            "injury_status": null,
-            "injury_body_part": null,
-            "practice_participation": null
-          }
-        },
-        {
-          "player_name": "Devin Duvernay",
-          "player_id": "00-0036331",
-          "gsis_id": "00-0036331",
-          "team": "ARI",
-          "position": "WR",
-          "opponent": "PHI",
-          "season_stats": {
-            "stat_season": 2026,
-            "games": 12,
-            "fpts_ppr_per_game": 1.0,
-            "receptions": 6,
-            "targets": 7,
-            "rec_yds": 57,
-            "rec_tds": 0,
-            "rec_yds_per_game": 4.8
-          },
-          "dvp": {
-            "rank": 9,
-            "label": "Favorable",
-            "games_in_sample": 45,
-            "rec_yds_per_game": 154.1,
-            "rec_per_game": 11.8,
-            "targets_per_game": 20.2,
-            "rec_tds_per_game": 0.8
-          },
-          "vs_opponent": {
-            "games": 2,
-            "first_season": 2020,
-            "last_season": 2025,
-            "fpts_per_game": 3.0,
-            "small_sample": true,
-            "receptions": 3,
-            "targets": 3,
-            "rec_yds": 31,
-            "rec_tds": 0,
-            "rec_yds_per_game": 15.5
           },
           "injury": {
             "injury_status": null,
@@ -9151,6 +9843,39 @@
           }
         },
         {
+          "player_name": "Ke'Shawn Williams",
+          "player_id": "00-0040534",
+          "gsis_id": "00-0040534",
+          "team": "ARI",
+          "position": "WR",
+          "opponent": "PHI",
+          "season_stats": {
+            "stat_season": 2026,
+            "games": 1,
+            "fpts_ppr_per_game": 0.0,
+            "receptions": 0,
+            "targets": 0,
+            "rec_yds": 0,
+            "rec_tds": 0,
+            "rec_yds_per_game": 0.0
+          },
+          "dvp": {
+            "rank": 9,
+            "label": "Favorable",
+            "games_in_sample": 45,
+            "rec_yds_per_game": 154.1,
+            "rec_per_game": 11.8,
+            "targets_per_game": 20.2,
+            "rec_tds_per_game": 0.8
+          },
+          "vs_opponent": null,
+          "injury": {
+            "injury_status": null,
+            "injury_body_part": null,
+            "practice_participation": null
+          }
+        },
+        {
           "player_name": "Reggie Virgil",
           "player_id": "00-0041070",
           "gsis_id": "00-0041070",
@@ -9175,6 +9900,29 @@
             "rec_per_game": 11.8,
             "targets_per_game": 20.2,
             "rec_tds_per_game": 0.8
+          },
+          "vs_opponent": null,
+          "injury": {
+            "injury_status": null,
+            "injury_body_part": null,
+            "practice_participation": null
+          }
+        },
+        {
+          "player_name": "Joey Aguilar",
+          "player_id": null,
+          "gsis_id": "00-0041203",
+          "team": "ARI",
+          "position": "QB",
+          "opponent": "PHI",
+          "season_stats": null,
+          "dvp": {
+            "rank": 24,
+            "label": "Tough",
+            "games_in_sample": 45,
+            "pass_yds_per_game": 218.0,
+            "pass_tds_per_game": 1.2,
+            "completions_per_game": 19.6
           },
           "vs_opponent": null,
           "injury": {
@@ -9213,6 +9961,40 @@
           "injury": {
             "injury_status": "Questionable",
             "injury_body_part": "Quadriceps",
+            "practice_participation": null
+          }
+        },
+        {
+          "player_name": "Carson Beck",
+          "player_id": "00-0041561",
+          "gsis_id": "00-0041561",
+          "team": "ARI",
+          "position": "QB",
+          "opponent": "PHI",
+          "season_stats": {
+            "stat_season": 2026,
+            "games": 1,
+            "fpts_ppr_per_game": 0.4,
+            "completions": 11,
+            "attempts": 18,
+            "pass_yds": 108,
+            "pass_tds": 0,
+            "interceptions": 2,
+            "rush_yds": 1,
+            "pass_yds_per_game": 108.0
+          },
+          "dvp": {
+            "rank": 24,
+            "label": "Tough",
+            "games_in_sample": 45,
+            "pass_yds_per_game": 218.0,
+            "pass_tds_per_game": 1.2,
+            "completions_per_game": 19.6
+          },
+          "vs_opponent": null,
+          "injury": {
+            "injury_status": "Doubtful",
+            "injury_body_part": "Back",
             "practice_participation": null
           }
         }
@@ -9345,7 +10127,7 @@
             "rec_yds_per_game": 60.3
           },
           "injury": {
-            "injury_status": "Questionable",
+            "injury_status": "Doubtful",
             "injury_body_part": "Shoulder",
             "practice_participation": null
           }
@@ -9514,6 +10296,39 @@
           }
         },
         {
+          "player_name": "Grant Calcaterra",
+          "player_id": "00-0037086",
+          "gsis_id": "00-0037086",
+          "team": "PHI",
+          "position": "TE",
+          "opponent": "ARI",
+          "season_stats": {
+            "stat_season": 2026,
+            "games": 1,
+            "fpts_ppr_per_game": 0.0,
+            "receptions": 0,
+            "targets": 1,
+            "rec_yds": 0,
+            "rec_tds": 0,
+            "rec_yds_per_game": 0.0
+          },
+          "dvp": {
+            "rank": 11,
+            "label": "Favorable",
+            "games_in_sample": 46,
+            "rec_yds_per_game": 56.5,
+            "rec_per_game": 5.6,
+            "targets_per_game": 7.5,
+            "rec_tds_per_game": 0.6
+          },
+          "vs_opponent": null,
+          "injury": {
+            "injury_status": null,
+            "injury_body_part": null,
+            "practice_participation": null
+          }
+        },
+        {
           "player_name": "Britain Covey",
           "player_id": "00-0037132",
           "gsis_id": "00-0037132",
@@ -9650,8 +10465,8 @@
           },
           "vs_opponent": null,
           "injury": {
-            "injury_status": null,
-            "injury_body_part": null,
+            "injury_status": "Questionable",
+            "injury_body_part": "Foot",
             "practice_participation": null
           }
         },
@@ -9689,40 +10504,6 @@
           }
         },
         {
-          "player_name": "Jaydon Blue",
-          "player_id": "00-0040586",
-          "gsis_id": "00-0040586",
-          "team": "PHI",
-          "position": "RB",
-          "opponent": "ARI",
-          "season_stats": {
-            "stat_season": 2026,
-            "games": 3,
-            "fpts_ppr_per_game": 0.6,
-            "carries": 0,
-            "rush_yds": 0,
-            "rush_tds": 0,
-            "receptions": 1,
-            "rec_yds": 9,
-            "rush_yds_per_game": 0.0
-          },
-          "dvp": {
-            "rank": 4,
-            "label": "Smash",
-            "games_in_sample": 46,
-            "rush_yds_per_game": 108.8,
-            "carries_per_game": 24.8,
-            "rec_per_game": 4.2,
-            "rec_yds_per_game": 34.6
-          },
-          "vs_opponent": null,
-          "injury": {
-            "injury_status": null,
-            "injury_body_part": null,
-            "practice_participation": null
-          }
-        },
-        {
           "player_name": "Makai Lemon",
           "player_id": "00-0040867",
           "gsis_id": "00-0040867",
@@ -9747,6 +10528,29 @@
             "rec_per_game": 11.0,
             "targets_per_game": 16.9,
             "rec_tds_per_game": 0.9
+          },
+          "vs_opponent": null,
+          "injury": {
+            "injury_status": null,
+            "injury_body_part": null,
+            "practice_participation": null
+          }
+        },
+        {
+          "player_name": "Cole Payton",
+          "player_id": null,
+          "gsis_id": "00-0040891",
+          "team": "PHI",
+          "position": "QB",
+          "opponent": "ARI",
+          "season_stats": null,
+          "dvp": {
+            "rank": 12,
+            "label": "Favorable",
+            "games_in_sample": 46,
+            "pass_yds_per_game": 236.8,
+            "pass_tds_per_game": 1.8,
+            "completions_per_game": 20.8
           },
           "vs_opponent": null,
           "injury": {
@@ -9798,8 +10602,8 @@
       "gametime": "16:05",
       "roof": "outdoors",
       "stadium": "Empower Field at Mile High",
-      "spread_line": 14.5,
-      "total_line": 35.5,
+      "spread_line": 16.5,
+      "total_line": 36.5,
       "home_players": [
         {
           "player_name": "Evan Engram",
@@ -9917,6 +10721,50 @@
             "completions_per_game": 21.0
           },
           "vs_opponent": null,
+          "injury": {
+            "injury_status": null,
+            "injury_body_part": null,
+            "practice_participation": null
+          }
+        },
+        {
+          "player_name": "Lil'Jordan Humphrey",
+          "player_id": "00-0035406",
+          "gsis_id": "00-0035406",
+          "team": "DEN",
+          "position": "WR",
+          "opponent": "MIA",
+          "season_stats": {
+            "stat_season": 2026,
+            "games": 4,
+            "fpts_ppr_per_game": 1.3,
+            "receptions": 3,
+            "targets": 5,
+            "rec_yds": 23,
+            "rec_tds": 0,
+            "rec_yds_per_game": 5.8
+          },
+          "dvp": {
+            "rank": 26,
+            "label": "Tough",
+            "games_in_sample": 45,
+            "rec_yds_per_game": 130.7,
+            "rec_per_game": 10.4,
+            "targets_per_game": 15.2,
+            "rec_tds_per_game": 0.8
+          },
+          "vs_opponent": {
+            "games": 1,
+            "first_season": 2021,
+            "last_season": 2021,
+            "fpts_per_game": 10.0,
+            "small_sample": true,
+            "receptions": 3,
+            "targets": 5,
+            "rec_yds": 70,
+            "rec_tds": 0,
+            "rec_yds_per_game": 70.0
+          },
           "injury": {
             "injury_status": null,
             "injury_body_part": null,
@@ -10047,6 +10895,29 @@
           }
         },
         {
+          "player_name": "Sam Ehlinger",
+          "player_id": "00-0036879",
+          "gsis_id": "00-0036879",
+          "team": "DEN",
+          "position": "QB",
+          "opponent": "MIA",
+          "season_stats": null,
+          "dvp": {
+            "rank": 20,
+            "label": "Tough",
+            "games_in_sample": 45,
+            "pass_yds_per_game": 225.9,
+            "pass_tds_per_game": 1.6,
+            "completions_per_game": 21.0
+          },
+          "vs_opponent": null,
+          "injury": {
+            "injury_status": null,
+            "injury_body_part": null,
+            "practice_participation": null
+          }
+        },
+        {
           "player_name": "Tyler Badie",
           "player_id": "00-0037085",
           "gsis_id": "00-0037085",
@@ -10169,40 +11040,6 @@
           }
         },
         {
-          "player_name": "Cody Schrader",
-          "player_id": "00-0039703",
-          "gsis_id": "00-0039703",
-          "team": "DEN",
-          "position": "RB",
-          "opponent": "MIA",
-          "season_stats": {
-            "stat_season": 2026,
-            "games": 4,
-            "fpts_ppr_per_game": 0.8,
-            "carries": 8,
-            "rush_yds": 30,
-            "rush_tds": 0,
-            "receptions": 0,
-            "rec_yds": 0,
-            "rush_yds_per_game": 7.5
-          },
-          "dvp": {
-            "rank": 7,
-            "label": "Favorable",
-            "games_in_sample": 45,
-            "rush_yds_per_game": 102.6,
-            "carries_per_game": 23.0,
-            "rec_per_game": 4.7,
-            "rec_yds_per_game": 35.7
-          },
-          "vs_opponent": null,
-          "injury": {
-            "injury_status": null,
-            "injury_body_part": null,
-            "practice_participation": null
-          }
-        },
-        {
           "player_name": "Bo Nix",
           "player_id": "00-0039732",
           "gsis_id": "00-0039732",
@@ -10303,6 +11140,30 @@
           }
         },
         {
+          "player_name": "Dallen Bentley",
+          "player_id": null,
+          "gsis_id": "00-0041133",
+          "team": "DEN",
+          "position": "TE",
+          "opponent": "MIA",
+          "season_stats": null,
+          "dvp": {
+            "rank": 4,
+            "label": "Smash",
+            "games_in_sample": 45,
+            "rec_yds_per_game": 61.1,
+            "rec_per_game": 6.0,
+            "targets_per_game": 7.8,
+            "rec_tds_per_game": 0.5
+          },
+          "vs_opponent": null,
+          "injury": {
+            "injury_status": null,
+            "injury_body_part": null,
+            "practice_participation": null
+          }
+        },
+        {
           "player_name": "Jonah Coleman",
           "player_id": "00-0041496",
           "gsis_id": "00-0041496",
@@ -10366,8 +11227,8 @@
           },
           "vs_opponent": null,
           "injury": {
-            "injury_status": null,
-            "injury_body_part": null,
+            "injury_status": "Questionable",
+            "injury_body_part": "Knee",
             "practice_participation": null
           }
         },
@@ -10416,6 +11277,39 @@
           }
         },
         {
+          "player_name": "Jared Wayne",
+          "player_id": "00-0038728",
+          "gsis_id": "00-0038728",
+          "team": "MIA",
+          "position": "WR",
+          "opponent": "DEN",
+          "season_stats": {
+            "stat_season": 2026,
+            "games": 5,
+            "fpts_ppr_per_game": 2.1,
+            "receptions": 4,
+            "targets": 12,
+            "rec_yds": 65,
+            "rec_tds": 0,
+            "rec_yds_per_game": 13.0
+          },
+          "dvp": {
+            "rank": 22,
+            "label": "Tough",
+            "games_in_sample": 45,
+            "rec_yds_per_game": 136.2,
+            "rec_per_game": 11.2,
+            "targets_per_game": 19.2,
+            "rec_tds_per_game": 0.5
+          },
+          "vs_opponent": null,
+          "injury": {
+            "injury_status": "Questionable",
+            "injury_body_part": "Quadriceps",
+            "practice_participation": null
+          }
+        },
+        {
           "player_name": "Jaylen Wright",
           "player_id": "00-0039874",
           "gsis_id": "00-0039874",
@@ -10446,39 +11340,6 @@
           "injury": {
             "injury_status": null,
             "injury_body_part": null,
-            "practice_participation": null
-          }
-        },
-        {
-          "player_name": "Malik Washington",
-          "player_id": "00-0039880",
-          "gsis_id": "00-0039880",
-          "team": "MIA",
-          "position": "WR",
-          "opponent": "DEN",
-          "season_stats": {
-            "stat_season": 2026,
-            "games": 11,
-            "fpts_ppr_per_game": 9.1,
-            "receptions": 41,
-            "targets": 59,
-            "rec_yds": 443,
-            "rec_tds": 1,
-            "rec_yds_per_game": 40.3
-          },
-          "dvp": {
-            "rank": 22,
-            "label": "Tough",
-            "games_in_sample": 45,
-            "rec_yds_per_game": 136.2,
-            "rec_per_game": 11.2,
-            "targets_per_game": 19.2,
-            "rec_tds_per_game": 0.5
-          },
-          "vs_opponent": null,
-          "injury": {
-            "injury_status": "IR",
-            "injury_body_part": "Knee - ACL",
             "practice_participation": null
           }
         },
@@ -10545,8 +11406,8 @@
           },
           "vs_opponent": null,
           "injury": {
-            "injury_status": null,
-            "injury_body_part": null,
+            "injury_status": "Questionable",
+            "injury_body_part": "Ankle",
             "practice_participation": null
           }
         },
@@ -10576,6 +11437,30 @@
             "pass_yds_per_game": 229.8,
             "pass_tds_per_game": 1.3,
             "completions_per_game": 21.2
+          },
+          "vs_opponent": null,
+          "injury": {
+            "injury_status": null,
+            "injury_body_part": null,
+            "practice_participation": null
+          }
+        },
+        {
+          "player_name": "Justin Joly",
+          "player_id": null,
+          "gsis_id": "00-0041077",
+          "team": "MIA",
+          "position": "TE",
+          "opponent": "DEN",
+          "season_stats": null,
+          "dvp": {
+            "rank": 6,
+            "label": "Smash",
+            "games_in_sample": 45,
+            "rec_yds_per_game": 59.0,
+            "rec_per_game": 5.8,
+            "targets_per_game": 8.4,
+            "rec_tds_per_game": 0.5
           },
           "vs_opponent": null,
           "injury": {
@@ -10827,8 +11712,8 @@
       "gametime": "16:25",
       "roof": "dome",
       "stadium": "U.S. Bank Stadium",
-      "spread_line": 6.5,
-      "total_line": 43.5,
+      "spread_line": 7.0,
+      "total_line": 44.5,
       "home_players": [
         {
           "player_name": "Kirk Cousins",
@@ -10871,6 +11756,40 @@
             "rush_yds": 32,
             "pass_yds_per_game": 186.8
           },
+          "injury": {
+            "injury_status": null,
+            "injury_body_part": null,
+            "practice_participation": null
+          }
+        },
+        {
+          "player_name": "Carson Wentz",
+          "player_id": "00-0032950",
+          "gsis_id": "00-0032950",
+          "team": "MIN",
+          "position": "QB",
+          "opponent": "CAR",
+          "season_stats": {
+            "stat_season": 2026,
+            "games": 4,
+            "fpts_ppr_per_game": 6.0,
+            "completions": 34,
+            "attempts": 69,
+            "pass_yds": 386,
+            "pass_tds": 3,
+            "interceptions": 2,
+            "rush_yds": 5,
+            "pass_yds_per_game": 96.5
+          },
+          "dvp": {
+            "rank": 19,
+            "label": "Neutral",
+            "games_in_sample": 45,
+            "pass_yds_per_game": 226.5,
+            "pass_tds_per_game": 1.4,
+            "completions_per_game": 21.5
+          },
+          "vs_opponent": null,
           "injury": {
             "injury_status": null,
             "injury_body_part": null,
@@ -11011,21 +11930,21 @@
           }
         },
         {
-          "player_name": "Jauan Jennings",
-          "player_id": "00-0036259",
-          "gsis_id": "00-0036259",
+          "player_name": "Cody White",
+          "player_id": "00-0035891",
+          "gsis_id": "00-0035891",
           "team": "MIN",
           "position": "WR",
           "opponent": "CAR",
           "season_stats": {
             "stat_season": 2026,
-            "games": 8,
-            "fpts_ppr_per_game": 2.3,
-            "receptions": 10,
-            "targets": 17,
-            "rec_yds": 84,
-            "rec_tds": 0,
-            "rec_yds_per_game": 10.5
+            "games": 9,
+            "fpts_ppr_per_game": 4.7,
+            "receptions": 9,
+            "targets": 20,
+            "rec_yds": 134,
+            "rec_tds": 3,
+            "rec_yds_per_game": 14.9
           },
           "dvp": {
             "rank": 20,
@@ -11036,19 +11955,12 @@
             "targets_per_game": 18.1,
             "rec_tds_per_game": 0.8
           },
-          "vs_opponent": {
-            "games": 2,
-            "first_season": 2022,
-            "last_season": 2025,
-            "fpts_per_game": 10.8,
-            "small_sample": true,
-            "receptions": 7,
-            "targets": 9,
-            "rec_yds": 86,
-            "rec_tds": 1,
-            "rec_yds_per_game": 43.0
-          },
-          "injury": null
+          "vs_opponent": null,
+          "injury": {
+            "injury_status": null,
+            "injury_body_part": null,
+            "practice_participation": null
+          }
         },
         {
           "player_name": "Justin Jefferson",
@@ -11187,6 +12099,50 @@
           }
         },
         {
+          "player_name": "Jordan Addison",
+          "player_id": "00-0038994",
+          "gsis_id": "00-0038994",
+          "team": "MIN",
+          "position": "WR",
+          "opponent": "CAR",
+          "season_stats": {
+            "stat_season": 2026,
+            "games": 7,
+            "fpts_ppr_per_game": 7.7,
+            "receptions": 18,
+            "targets": 36,
+            "rec_yds": 277,
+            "rec_tds": 1,
+            "rec_yds_per_game": 39.6
+          },
+          "dvp": {
+            "rank": 20,
+            "label": "Tough",
+            "games_in_sample": 45,
+            "rec_yds_per_game": 140.5,
+            "rec_per_game": 11.5,
+            "targets_per_game": 18.1,
+            "rec_tds_per_game": 0.8
+          },
+          "vs_opponent": {
+            "games": 1,
+            "first_season": 2023,
+            "last_season": 2023,
+            "fpts_per_game": 0.0,
+            "small_sample": true,
+            "receptions": 0,
+            "targets": 1,
+            "rec_yds": 0,
+            "rec_tds": 0,
+            "rec_yds_per_game": 0.0
+          },
+          "injury": {
+            "injury_status": "Questionable",
+            "injury_body_part": "Thumb",
+            "practice_participation": null
+          }
+        },
+        {
           "player_name": "Jeshaun Jones",
           "player_id": "00-0039710",
           "gsis_id": "00-0039710",
@@ -11286,6 +12242,40 @@
           }
         },
         {
+          "player_name": "Max Brosmer",
+          "player_id": "00-0040494",
+          "gsis_id": "00-0040494",
+          "team": "MIN",
+          "position": "QB",
+          "opponent": "CAR",
+          "season_stats": {
+            "stat_season": 2026,
+            "games": 1,
+            "fpts_ppr_per_game": 2.3,
+            "completions": 6,
+            "attempts": 7,
+            "pass_yds": 58,
+            "pass_tds": 0,
+            "interceptions": 0,
+            "rush_yds": 0,
+            "pass_yds_per_game": 58.0
+          },
+          "dvp": {
+            "rank": 19,
+            "label": "Neutral",
+            "games_in_sample": 45,
+            "pass_yds_per_game": 226.5,
+            "pass_tds_per_game": 1.4,
+            "completions_per_game": 21.5
+          },
+          "vs_opponent": null,
+          "injury": {
+            "injury_status": null,
+            "injury_body_part": null,
+            "practice_participation": null
+          }
+        },
+        {
           "player_name": "Myles Price",
           "player_id": "00-0040506",
           "gsis_id": "00-0040506",
@@ -11313,8 +12303,8 @@
           },
           "vs_opponent": null,
           "injury": {
-            "injury_status": null,
-            "injury_body_part": null,
+            "injury_status": "Questionable",
+            "injury_body_part": "Groin",
             "practice_participation": null
           }
         },
@@ -11415,8 +12405,8 @@
           },
           "vs_opponent": null,
           "injury": {
-            "injury_status": null,
-            "injury_body_part": null,
+            "injury_status": "Questionable",
+            "injury_body_part": "Knee",
             "practice_participation": null
           }
         },
@@ -11691,30 +12681,31 @@
           }
         },
         {
-          "player_name": "Xavier Legette",
-          "player_id": "00-0039342",
-          "gsis_id": "00-0039342",
+          "player_name": "Jonathon Brooks",
+          "player_id": "00-0039344",
+          "gsis_id": "00-0039344",
           "team": "CAR",
-          "position": "WR",
+          "position": "RB",
           "opponent": "MIN",
           "season_stats": {
             "stat_season": 2026,
-            "games": 3,
-            "fpts_ppr_per_game": 2.8,
+            "games": 2,
+            "fpts_ppr_per_game": 4.7,
+            "carries": 9,
+            "rush_yds": 30,
+            "rush_tds": 0,
             "receptions": 2,
-            "targets": 6,
-            "rec_yds": 64,
-            "rec_tds": 0,
-            "rec_yds_per_game": 21.3
+            "rec_yds": 43,
+            "rush_yds_per_game": 15.0
           },
           "dvp": {
-            "rank": 24,
-            "label": "Tough",
+            "rank": 16,
+            "label": "Neutral",
             "games_in_sample": 45,
-            "rec_yds_per_game": 134.9,
-            "rec_per_game": 10.6,
-            "targets_per_game": 17.0,
-            "rec_tds_per_game": 0.6
+            "rush_yds_per_game": 98.8,
+            "carries_per_game": 24.0,
+            "rec_per_game": 3.4,
+            "rec_yds_per_game": 22.7
           },
           "vs_opponent": null,
           "injury": {
@@ -11922,6 +12913,29 @@
             "injury_body_part": null,
             "practice_participation": null
           }
+        },
+        {
+          "player_name": "Haynes King",
+          "player_id": null,
+          "gsis_id": "00-0041149",
+          "team": "CAR",
+          "position": "QB",
+          "opponent": "MIN",
+          "season_stats": null,
+          "dvp": {
+            "rank": 31,
+            "label": "Avoid",
+            "games_in_sample": 45,
+            "pass_yds_per_game": 201.5,
+            "pass_tds_per_game": 1.0,
+            "completions_per_game": 18.3
+          },
+          "vs_opponent": null,
+          "injury": {
+            "injury_status": null,
+            "injury_body_part": null,
+            "practice_participation": null
+          }
         }
       ]
     },
@@ -12053,8 +13067,8 @@
           },
           "vs_opponent": null,
           "injury": {
-            "injury_status": null,
-            "injury_body_part": null,
+            "injury_status": "Questionable",
+            "injury_body_part": "Knee",
             "practice_participation": null
           }
         },
@@ -12223,6 +13237,53 @@
           "injury": {
             "injury_status": null,
             "injury_body_part": null,
+            "practice_participation": null
+          }
+        },
+        {
+          "player_name": "Drake Maye",
+          "player_id": "00-0039851",
+          "gsis_id": "00-0039851",
+          "team": "NE",
+          "position": "QB",
+          "opponent": "BUF",
+          "season_stats": {
+            "stat_season": 2026,
+            "games": 10,
+            "fpts_ppr_per_game": 18.2,
+            "completions": 181,
+            "attempts": 276,
+            "pass_yds": 2330,
+            "pass_tds": 18,
+            "interceptions": 11,
+            "rush_yds": 230,
+            "pass_yds_per_game": 233.0
+          },
+          "dvp": {
+            "rank": 29,
+            "label": "Avoid",
+            "games_in_sample": 45,
+            "pass_yds_per_game": 211.0,
+            "pass_tds_per_game": 1.3,
+            "completions_per_game": 19.8
+          },
+          "vs_opponent": {
+            "games": 5,
+            "first_season": 2024,
+            "last_season": 2026,
+            "fpts_per_game": 15.2,
+            "small_sample": false,
+            "completions": 80,
+            "pass_attempts": 127,
+            "pass_yds": 958,
+            "pass_tds": 5,
+            "interceptions": 3,
+            "rush_yds": 139,
+            "pass_yds_per_game": 191.6
+          },
+          "injury": {
+            "injury_status": "Out",
+            "injury_body_part": "Ankle",
             "practice_participation": null
           }
         },
@@ -13097,6 +14158,39 @@
             "injury_body_part": null,
             "practice_participation": null
           }
+        },
+        {
+          "player_name": "Skyler Bell",
+          "player_id": "00-0041443",
+          "gsis_id": "00-0041443",
+          "team": "BUF",
+          "position": "WR",
+          "opponent": "NE",
+          "season_stats": {
+            "stat_season": 2026,
+            "games": 2,
+            "fpts_ppr_per_game": 0.0,
+            "receptions": 0,
+            "targets": 3,
+            "rec_yds": 0,
+            "rec_tds": 0,
+            "rec_yds_per_game": 0.0
+          },
+          "dvp": {
+            "rank": 15,
+            "label": "Neutral",
+            "games_in_sample": 45,
+            "rec_yds_per_game": 146.1,
+            "rec_per_game": 11.3,
+            "targets_per_game": 17.3,
+            "rec_tds_per_game": 1.1
+          },
+          "vs_opponent": null,
+          "injury": {
+            "injury_status": null,
+            "injury_body_part": null,
+            "practice_participation": null
+          }
         }
       ]
     },
@@ -13109,7 +14203,7 @@
       "roof": "outdoors",
       "stadium": "Acrisure Stadium",
       "spread_line": -2.5,
-      "total_line": 40.5,
+      "total_line": 38.5,
       "home_players": [
         {
           "player_name": "Robert Tonyan",
@@ -13632,6 +14726,39 @@
           }
         },
         {
+          "player_name": "Kaden Wetjen",
+          "player_id": "00-0041397",
+          "gsis_id": "00-0041397",
+          "team": "PIT",
+          "position": "WR",
+          "opponent": "HOU",
+          "season_stats": {
+            "stat_season": 2026,
+            "games": 9,
+            "fpts_ppr_per_game": 0.0,
+            "receptions": 0,
+            "targets": 0,
+            "rec_yds": 0,
+            "rec_tds": 0,
+            "rec_yds_per_game": 0.0
+          },
+          "dvp": {
+            "rank": 12,
+            "label": "Favorable",
+            "games_in_sample": 45,
+            "rec_yds_per_game": 149.7,
+            "rec_per_game": 10.4,
+            "targets_per_game": 18.4,
+            "rec_tds_per_game": 0.8
+          },
+          "vs_opponent": null,
+          "injury": {
+            "injury_status": null,
+            "injury_body_part": null,
+            "practice_participation": null
+          }
+        },
+        {
           "player_name": "Riley Nowakowski",
           "player_id": "00-0041398",
           "gsis_id": "00-0041398",
@@ -13690,6 +14817,63 @@
             "rec_per_game": 10.4,
             "targets_per_game": 18.4,
             "rec_tds_per_game": 0.8
+          },
+          "vs_opponent": null,
+          "injury": {
+            "injury_status": null,
+            "injury_body_part": null,
+            "practice_participation": null
+          }
+        },
+        {
+          "player_name": "Eli Heidenreich",
+          "player_id": "00-0041490",
+          "gsis_id": "00-0041490",
+          "team": "PIT",
+          "position": "RB",
+          "opponent": "HOU",
+          "season_stats": {
+            "stat_season": 2026,
+            "games": 2,
+            "fpts_ppr_per_game": 0.0,
+            "carries": 0,
+            "rush_yds": 0,
+            "rush_tds": 0,
+            "receptions": 0,
+            "rec_yds": 0,
+            "rush_yds_per_game": 0.0
+          },
+          "dvp": {
+            "rank": 26,
+            "label": "Tough",
+            "games_in_sample": 45,
+            "rush_yds_per_game": 81.7,
+            "carries_per_game": 21.0,
+            "rec_per_game": 4.4,
+            "rec_yds_per_game": 29.0
+          },
+          "vs_opponent": null,
+          "injury": {
+            "injury_status": null,
+            "injury_body_part": null,
+            "practice_participation": null
+          }
+        },
+        {
+          "player_name": "Drew Allar",
+          "player_id": null,
+          "gsis_id": "00-0041565",
+          "team": "PIT",
+          "position": "QB",
+          "opponent": "HOU",
+          "season_stats": null,
+          "dvp": {
+            "rank": 18,
+            "label": "Neutral",
+            "games_in_sample": 45,
+            "pass_yds_per_game": 227.0,
+            "pass_tds_per_game": 1.3,
+            "completions_per_game": 19.6
           },
           "vs_opponent": null,
           "injury": {
@@ -13829,8 +15013,8 @@
             "rush_yds_per_game": 38.5
           },
           "injury": {
-            "injury_status": null,
-            "injury_body_part": null,
+            "injury_status": "Questionable",
+            "injury_body_part": "Foot",
             "practice_participation": null
           }
         },
@@ -13875,6 +15059,50 @@
           "injury": {
             "injury_status": null,
             "injury_body_part": null,
+            "practice_participation": null
+          }
+        },
+        {
+          "player_name": "Brevin Jordan",
+          "player_id": "00-0036556",
+          "gsis_id": "00-0036556",
+          "team": "HOU",
+          "position": "TE",
+          "opponent": "PIT",
+          "season_stats": {
+            "stat_season": 2026,
+            "games": 5,
+            "fpts_ppr_per_game": 0.6,
+            "receptions": 2,
+            "targets": 2,
+            "rec_yds": 12,
+            "rec_tds": 0,
+            "rec_yds_per_game": 2.4
+          },
+          "dvp": {
+            "rank": 8,
+            "label": "Favorable",
+            "games_in_sample": 45,
+            "rec_yds_per_game": 57.2,
+            "rec_per_game": 5.5,
+            "targets_per_game": 7.5,
+            "rec_tds_per_game": 0.4
+          },
+          "vs_opponent": {
+            "games": 1,
+            "first_season": 2023,
+            "last_season": 2023,
+            "fpts_per_game": 0.0,
+            "small_sample": true,
+            "receptions": 0,
+            "targets": 0,
+            "rec_yds": 0,
+            "rec_tds": 0,
+            "rec_yds_per_game": 0.0
+          },
+          "injury": {
+            "injury_status": "Questionable",
+            "injury_body_part": "Finger",
             "practice_participation": null
           }
         },
@@ -13951,8 +15179,52 @@
             "rec_yds_per_game": 0.0
           },
           "injury": {
-            "injury_status": null,
-            "injury_body_part": null,
+            "injury_status": "Questionable",
+            "injury_body_part": "Concussion",
+            "practice_participation": null
+          }
+        },
+        {
+          "player_name": "Kayshon Boutte",
+          "player_id": "00-0038608",
+          "gsis_id": "00-0038608",
+          "team": "HOU",
+          "position": "WR",
+          "opponent": "PIT",
+          "season_stats": {
+            "stat_season": 2026,
+            "games": 10,
+            "fpts_ppr_per_game": 7.5,
+            "receptions": 21,
+            "targets": 31,
+            "rec_yds": 359,
+            "rec_tds": 3,
+            "rec_yds_per_game": 35.9
+          },
+          "dvp": {
+            "rank": 7,
+            "label": "Favorable",
+            "games_in_sample": 45,
+            "rec_yds_per_game": 155.4,
+            "rec_per_game": 12.3,
+            "targets_per_game": 20.0,
+            "rec_tds_per_game": 0.7
+          },
+          "vs_opponent": {
+            "games": 1,
+            "first_season": 2025,
+            "last_season": 2025,
+            "fpts_per_game": 4.8,
+            "small_sample": true,
+            "receptions": 2,
+            "targets": 3,
+            "rec_yds": 28,
+            "rec_tds": 0,
+            "rec_yds_per_game": 28.0
+          },
+          "injury": {
+            "injury_status": "Questionable",
+            "injury_body_part": "Hip",
             "practice_participation": null
           }
         },
@@ -14186,8 +15458,8 @@
           },
           "vs_opponent": null,
           "injury": {
-            "injury_status": null,
-            "injury_body_part": null,
+            "injury_status": "Questionable",
+            "injury_body_part": "Hamstring",
             "practice_participation": null
           }
         },
@@ -14407,53 +15679,6 @@
           }
         },
         {
-          "player_name": "Drew Lock",
-          "player_id": "00-0035704",
-          "gsis_id": "00-0035704",
-          "team": "SEA",
-          "position": "QB",
-          "opponent": "DAL",
-          "season_stats": {
-            "stat_season": 2026,
-            "games": 4,
-            "fpts_ppr_per_game": 15.6,
-            "completions": 68,
-            "attempts": 93,
-            "pass_yds": 837,
-            "pass_tds": 7,
-            "interceptions": 0,
-            "rush_yds": 49,
-            "pass_yds_per_game": 209.2
-          },
-          "dvp": {
-            "rank": 1,
-            "label": "Smash",
-            "games_in_sample": 46,
-            "pass_yds_per_game": 257.4,
-            "pass_tds_per_game": 2.0,
-            "completions_per_game": 21.6
-          },
-          "vs_opponent": {
-            "games": 1,
-            "first_season": 2024,
-            "last_season": 2024,
-            "fpts_per_game": 14.8,
-            "small_sample": true,
-            "completions": 21,
-            "pass_attempts": 32,
-            "pass_yds": 178,
-            "pass_tds": 0,
-            "interceptions": 1,
-            "rush_yds": 57,
-            "pass_yds_per_game": 178.0
-          },
-          "injury": {
-            "injury_status": "IR",
-            "injury_body_part": "Elbow",
-            "practice_participation": null
-          }
-        },
-        {
           "player_name": "Irvin Charles",
           "player_id": "00-0037156",
           "gsis_id": "00-0037156",
@@ -14667,6 +15892,52 @@
           }
         },
         {
+          "player_name": "Emanuel Wilson",
+          "player_id": "00-0038797",
+          "gsis_id": "00-0038797",
+          "team": "SEA",
+          "position": "RB",
+          "opponent": "DAL",
+          "season_stats": {
+            "stat_season": 2026,
+            "games": 7,
+            "fpts_ppr_per_game": 10.7,
+            "carries": 111,
+            "rush_yds": 403,
+            "rush_tds": 3,
+            "receptions": 6,
+            "rec_yds": 65,
+            "rush_yds_per_game": 57.6
+          },
+          "dvp": {
+            "rank": 10,
+            "label": "Favorable",
+            "games_in_sample": 46,
+            "rush_yds_per_game": 101.0,
+            "carries_per_game": 21.7,
+            "rec_per_game": 4.4,
+            "rec_yds_per_game": 39.0
+          },
+          "vs_opponent": {
+            "games": 1,
+            "first_season": 2025,
+            "last_season": 2025,
+            "fpts_per_game": 11.1,
+            "small_sample": true,
+            "carries": 8,
+            "rush_yds": 44,
+            "rush_tds": 0,
+            "receptions": 3,
+            "rec_yds": 37,
+            "rush_yds_per_game": 44.0
+          },
+          "injury": {
+            "injury_status": null,
+            "injury_body_part": null,
+            "practice_participation": null
+          }
+        },
+        {
           "player_name": "Zach Charbonnet",
           "player_id": "00-0039165",
           "gsis_id": "00-0039165",
@@ -14803,6 +16074,40 @@
             "rec_per_game": 12.5,
             "targets_per_game": 18.6,
             "rec_tds_per_game": 1.3
+          },
+          "vs_opponent": null,
+          "injury": {
+            "injury_status": null,
+            "injury_body_part": null,
+            "practice_participation": null
+          }
+        },
+        {
+          "player_name": "Jalen Milroe",
+          "player_id": "00-0040673",
+          "gsis_id": "00-0040673",
+          "team": "SEA",
+          "position": "QB",
+          "opponent": "DAL",
+          "season_stats": {
+            "stat_season": 2025,
+            "games": 3,
+            "fpts_ppr_per_game": -0.5,
+            "completions": 0,
+            "attempts": 0,
+            "pass_yds": 0,
+            "pass_tds": 0,
+            "interceptions": 0,
+            "rush_yds": 4,
+            "pass_yds_per_game": 0.0
+          },
+          "dvp": {
+            "rank": 1,
+            "label": "Smash",
+            "games_in_sample": 46,
+            "pass_yds_per_game": 257.4,
+            "pass_tds_per_game": 2.0,
+            "completions_per_game": 21.6
           },
           "vs_opponent": null,
           "injury": {
@@ -15098,40 +16403,6 @@
           }
         },
         {
-          "player_name": "Jashaun Corbin",
-          "player_id": "00-0037410",
-          "gsis_id": "00-0037410",
-          "team": "DAL",
-          "position": "RB",
-          "opponent": "SEA",
-          "season_stats": {
-            "stat_season": 2026,
-            "games": 2,
-            "fpts_ppr_per_game": 3.4,
-            "carries": 10,
-            "rush_yds": 53,
-            "rush_tds": 0,
-            "receptions": 1,
-            "rec_yds": 5,
-            "rush_yds_per_game": 26.5
-          },
-          "dvp": {
-            "rank": 31,
-            "label": "Avoid",
-            "games_in_sample": 45,
-            "rush_yds_per_game": 75.7,
-            "carries_per_game": 20.9,
-            "rec_per_game": 5.2,
-            "rec_yds_per_game": 34.3
-          },
-          "vs_opponent": null,
-          "injury": {
-            "injury_status": null,
-            "injury_body_part": null,
-            "practice_participation": null
-          }
-        },
-        {
           "player_name": "KaVontae Turpin",
           "player_id": "00-0037801",
           "gsis_id": "00-0037801",
@@ -15172,6 +16443,50 @@
           "injury": {
             "injury_status": null,
             "injury_body_part": null,
+            "practice_participation": null
+          }
+        },
+        {
+          "player_name": "Jake Ferguson",
+          "player_id": "00-0038041",
+          "gsis_id": "00-0038041",
+          "team": "DAL",
+          "position": "TE",
+          "opponent": "SEA",
+          "season_stats": {
+            "stat_season": 2026,
+            "games": 8,
+            "fpts_ppr_per_game": 6.8,
+            "receptions": 19,
+            "targets": 27,
+            "rec_yds": 136,
+            "rec_tds": 4,
+            "rec_yds_per_game": 17.0
+          },
+          "dvp": {
+            "rank": 14,
+            "label": "Neutral",
+            "games_in_sample": 45,
+            "rec_yds_per_game": 53.0,
+            "rec_per_game": 5.5,
+            "targets_per_game": 7.8,
+            "rec_tds_per_game": 0.3
+          },
+          "vs_opponent": {
+            "games": 1,
+            "first_season": 2023,
+            "last_season": 2023,
+            "fpts_per_game": 19.7,
+            "small_sample": true,
+            "receptions": 6,
+            "targets": 8,
+            "rec_yds": 77,
+            "rec_tds": 1,
+            "rec_yds_per_game": 77.0
+          },
+          "injury": {
+            "injury_status": "Questionable",
+            "injury_body_part": "Knee",
             "practice_participation": null
           }
         },
@@ -15262,6 +16577,50 @@
           "injury": {
             "injury_status": null,
             "injury_body_part": null,
+            "practice_participation": null
+          }
+        },
+        {
+          "player_name": "Jonathan Mingo",
+          "player_id": "00-0039062",
+          "gsis_id": "00-0039062",
+          "team": "DAL",
+          "position": "WR",
+          "opponent": "SEA",
+          "season_stats": {
+            "stat_season": 2026,
+            "games": 7,
+            "fpts_ppr_per_game": 1.3,
+            "receptions": 4,
+            "targets": 11,
+            "rec_yds": 53,
+            "rec_tds": 0,
+            "rec_yds_per_game": 7.6
+          },
+          "dvp": {
+            "rank": 32,
+            "label": "Avoid",
+            "games_in_sample": 45,
+            "rec_yds_per_game": 111.5,
+            "rec_per_game": 10.0,
+            "targets_per_game": 17.3,
+            "rec_tds_per_game": 0.7
+          },
+          "vs_opponent": {
+            "games": 1,
+            "first_season": 2023,
+            "last_season": 2023,
+            "fpts_per_game": 5.1,
+            "small_sample": true,
+            "receptions": 3,
+            "targets": 6,
+            "rec_yds": 21,
+            "rec_tds": 0,
+            "rec_yds_per_game": 21.0
+          },
+          "injury": {
+            "injury_status": "Questionable",
+            "injury_body_part": "Ankle",
             "practice_participation": null
           }
         },
