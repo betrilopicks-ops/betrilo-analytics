@@ -1,22 +1,22 @@
 {
   "result": "PASS",
   "file": "E:\\Betrilo\\NBA\\outputs\\site\\nba_player_projections_latest.json",
-  "run_at": "2026-12-02T22:46:30.361627+00:00",
-  "slate_date": "2026-12-02",
-  "today_et": "2026-12-02",
-  "player_count": 215,
-  "game_count": 11,
+  "run_at": "2026-12-03T12:02:23.049142+00:00",
+  "slate_date": "2026-12-03",
+  "today_et": "2026-12-03",
+  "player_count": 60,
+  "game_count": 3,
   "checks": {
     "1_slate_date_and_sample": {
       "passed": true,
-      "slate_date": "2026-12-02",
-      "expected_date": "2026-12-02",
+      "slate_date": "2026-12-03",
+      "expected_date": "2026-12-03",
       "is_sample": false
     },
     "2_game_count": {
       "passed": true,
-      "json_games": 11,
-      "scoreboard_games": 11
+      "json_games": 3,
+      "scoreboard_games": 3
     },
     "3_game_coverage": {
       "passed": true,
@@ -34,18 +34,10 @@
     },
     "6_prior_season_cap": {
       "passed": true,
-      "dropped": [
-        {
-          "player": "Rayan Rupert",
-          "player_id": "56677829",
-          "proj_pts": 13.0,
-          "avg_pts": 5.2,
-          "ratio": 2.51
-        }
-      ],
+      "dropped": [],
       "exempted": [],
-      "players_checked": 171,
-      "players_dropped": 1
+      "players_checked": 47,
+      "players_dropped": 0
     },
     "7_integrity": {
       "passed": true,
@@ -55,39 +47,23 @@
     },
     "6_7_systemic_guard": {
       "passed": true,
-      "total_players": 215,
-      "players_dropped": 1,
-      "drop_pct": 0.005,
+      "total_players": 60,
+      "players_dropped": 0,
+      "drop_pct": 0.0,
       "threshold": 0.05
     },
     "8_plausible_projections": {
       "passed": true,
       "issues": [],
-      "rotation_count": 215,
-      "median_rotation_pts": 9.0,
+      "rotation_count": 60,
+      "median_rotation_pts": 8.0,
       "team_scores": {
-        "MEM": 100.0,
-        "DET": 96.0,
-        "DEN": 110.0,
-        "PHI": 105.0,
-        "CHA": 91.0,
-        "BOS": 99.0,
-        "ORL": 107.0,
-        "DAL": 99.0,
-        "NYK": 107.0,
-        "MIL": 101.0,
-        "LAL": 110.0,
-        "NOP": 106.0,
-        "BKN": 102.0,
-        "OKC": 101.0,
-        "IND": 107.0,
-        "ATL": 102.0,
-        "TOR": 96.0,
-        "SAS": 101.0,
-        "SAC": 99.0,
-        "PHX": 106.0,
-        "MIN": 96.0,
-        "LAC": 103.0
+        "WAS": 101.0,
+        "MIA": 105.0,
+        "CLE": 109.0,
+        "CHI": 109.0,
+        "UTA": 97.0,
+        "POR": 102.0
       },
       "zero_pts_pct": 0.0,
       "dropped_games": [],
@@ -106,8 +82,8 @@
   "failures": [],
   "matchups_checks": {
     "slate_date_match": true,
-    "game_count_before": 11,
-    "game_count_after": 11,
+    "game_count_before": 3,
+    "game_count_after": 3,
     "dropped_games": []
   }
 }
