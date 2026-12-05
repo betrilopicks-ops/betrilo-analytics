@@ -1,16 +1,16 @@
 {
   "result": "PASS",
   "file": "E:\\Betrilo\\NBA\\outputs\\site\\nba_player_projections_latest.json",
-  "run_at": "2026-12-04T22:46:21.372063+00:00",
-  "slate_date": "2026-12-04",
-  "today_et": "2026-12-04",
+  "run_at": "2026-12-05T12:01:56.832190+00:00",
+  "slate_date": "2026-12-05",
+  "today_et": "2026-12-05",
   "player_count": 40,
   "game_count": 2,
   "checks": {
     "1_slate_date_and_sample": {
       "passed": true,
-      "slate_date": "2026-12-04",
-      "expected_date": "2026-12-04",
+      "slate_date": "2026-12-05",
+      "expected_date": "2026-12-05",
       "is_sample": false
     },
     "2_game_count": {
@@ -36,7 +36,7 @@
       "passed": true,
       "dropped": [],
       "exempted": [],
-      "players_checked": 36,
+      "players_checked": 33,
       "players_dropped": 0
     },
     "7_integrity": {
@@ -58,10 +58,10 @@
       "rotation_count": 40,
       "median_rotation_pts": 8.0,
       "team_scores": {
-        "PHI": 102.0,
-        "ATL": 101.0,
-        "SAS": 109.0,
-        "DAL": 100.0
+        "BOS": 91.0,
+        "DET": 95.0,
+        "MEM": 99.0,
+        "POR": 107.0
       },
       "zero_pts_pct": 0.0,
       "dropped_games": [],
