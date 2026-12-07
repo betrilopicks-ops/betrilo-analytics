@@ -2,31 +2,31 @@
   "sport": "NFL",
   "verdict": "ALL GOOD",
   "headline": "All NFL surfaces current.",
-  "checked_at": "2026-12-03T08:45:57.020951",
+  "checked_at": "2026-12-07T16:29:16.242898",
   "cadence_note": "NFL updates weekly (Wed/Thu/Fri). No games Tue-Wed is normal.",
   "surfaces": [
     {
       "name": "nfl_team_rankings",
       "status": "OK",
-      "last_updated": "2026-12-03T08:45:21.206130",
+      "last_updated": "2026-12-07T16:28:14.297797",
       "age_hours": 0.0
     },
     {
       "name": "nfl_schedule",
       "status": "OK",
-      "last_updated": "2026-12-03T08:45:23.812298",
+      "last_updated": "2026-12-07T16:28:16.965021",
       "age_hours": 0.0
     },
     {
       "name": "nfl_player_projections",
       "status": "OK",
-      "last_updated": "2026-12-03T08:45:30.603215",
+      "last_updated": "2026-12-07T16:28:51.842653",
       "age_hours": 0.0
     },
     {
       "name": "nfl_game_matchups",
       "status": "OK",
-      "last_updated": "2026-12-03T08:45:51.835379",
+      "last_updated": "2026-12-07T16:29:11.316894",
       "age_hours": 0.0
     },
     {
@@ -47,6 +47,22 @@
           "frozen_at": "2026-12-02T14:00:29.893032-05:00",
           "scope": "2026-12-02",
           "file": "nfl_picks_2026_wk13_wednesday_initial_2026-12-02.csv"
+        },
+        "friday_final": {
+          "status": "OK",
+          "pick_count": 273,
+          "coverage_ok": true,
+          "frozen_at": "2026-12-04T14:01:15.210005-05:00",
+          "scope": "2026-12-04",
+          "file": "nfl_picks_2026_wk13_friday_final_2026-12-04.csv"
+        },
+        "sunday_mnf": {
+          "status": "OK",
+          "pick_count": 27,
+          "coverage_ok": true,
+          "frozen_at": "2026-12-06T10:00:22.476469-05:00",
+          "scope": "2026-12-06",
+          "file": "nfl_picks_2026_wk13_sunday_mnf_2026-12-06.csv"
         }
       }
     }
