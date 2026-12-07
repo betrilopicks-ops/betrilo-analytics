@@ -1,22 +1,22 @@
 {
   "result": "PASS",
   "file": "E:\\Betrilo\\NBA\\outputs\\site\\nba_player_projections_latest.json",
-  "run_at": "2026-12-06T22:46:47.198332+00:00",
-  "slate_date": "2026-12-06",
-  "today_et": "2026-12-06",
-  "player_count": 137,
-  "game_count": 7,
+  "run_at": "2026-12-07T12:02:39.576115+00:00",
+  "slate_date": "2026-12-07",
+  "today_et": "2026-12-07",
+  "player_count": 79,
+  "game_count": 4,
   "checks": {
     "1_slate_date_and_sample": {
       "passed": true,
-      "slate_date": "2026-12-06",
-      "expected_date": "2026-12-06",
+      "slate_date": "2026-12-07",
+      "expected_date": "2026-12-07",
       "is_sample": false
     },
     "2_game_count": {
       "passed": true,
-      "json_games": 7,
-      "scoreboard_games": 7
+      "json_games": 4,
+      "scoreboard_games": 4
     },
     "3_game_coverage": {
       "passed": true,
@@ -35,19 +35,8 @@
     "6_prior_season_cap": {
       "passed": true,
       "dropped": [],
-      "exempted": [
-        {
-          "player": "Terrence Shannon Jr.",
-          "player_id": "1028028501",
-          "proj_pts": 19.0,
-          "avg_pts": 6.7,
-          "ratio": 2.85,
-          "exempt": true,
-          "current_season_avg": 13.4,
-          "current_season_games": 20
-        }
-      ],
-      "players_checked": 106,
+      "exempted": [],
+      "players_checked": 64,
       "players_dropped": 0
     },
     "7_integrity": {
@@ -58,7 +47,7 @@
     },
     "6_7_systemic_guard": {
       "passed": true,
-      "total_players": 137,
+      "total_players": 79,
       "players_dropped": 0,
       "drop_pct": 0.0,
       "threshold": 0.05
@@ -66,23 +55,17 @@
     "8_plausible_projections": {
       "passed": true,
       "issues": [],
-      "rotation_count": 137,
-      "median_rotation_pts": 9.0,
+      "rotation_count": 79,
+      "median_rotation_pts": 8.0,
       "team_scores": {
-        "PHX": 108.0,
-        "HOU": 103.0,
-        "MIL": 110.0,
-        "UTA": 107.0,
-        "ORL": 105.0,
-        "CLE": 99.0,
-        "WAS": 92.0,
-        "NYK": 99.0,
-        "LAC": 93.0,
-        "MIN": 99.0,
-        "LAL": 102.0,
-        "OKC": 101.0,
-        "SAC": 104.0,
-        "DEN": 104.0
+        "MIA": 107.0,
+        "IND": 107.0,
+        "CHA": 97.0,
+        "TOR": 95.0,
+        "BKN": 101.0,
+        "CHI": 106.0,
+        "GSW": 106.0,
+        "NOP": 105.0
       },
       "zero_pts_pct": 0.0,
       "dropped_games": [],
@@ -101,8 +84,8 @@
   "failures": [],
   "matchups_checks": {
     "slate_date_match": true,
-    "game_count_before": 7,
-    "game_count_after": 7,
+    "game_count_before": 4,
+    "game_count_after": 4,
     "dropped_games": []
   }
 }
