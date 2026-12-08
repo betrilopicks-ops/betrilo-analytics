@@ -1,25 +1,1705 @@
 {
   "season": 2026,
-  "week": 13,
-  "generated_at": "2026-12-07T18:45:23.006988-05:00",
+  "week": 14,
+  "generated_at": "2026-12-08T06:00:21.142232-05:00",
   "bye_teams": [
-    "BAL",
-    "IND",
-    "LV",
-    "NYJ"
+    "ARI",
+    "DAL"
   ],
-  "games_count": 14,
+  "games_count": 15,
   "games": [
     {
-      "game_id": "2026_13_KC_LA",
-      "away_team": "KC",
-      "home_team": "LA",
-      "gameday": "2026-12-03",
+      "game_id": "2026_14_MIN_NE",
+      "away_team": "MIN",
+      "home_team": "NE",
+      "gameday": "2026-12-10",
       "gametime": "20:15",
-      "spread_line": 1.5,
+      "spread_line": -5.5,
+      "total_line": 39.5,
+      "roof": "outdoors",
+      "stadium": "Gillette Stadium",
+      "away_snap_leaders": [
+        {
+          "player": "Aaron Jones",
+          "position": "RB",
+          "snap_pct": 0.55,
+          "prior_season_games": 12
+        },
+        {
+          "player": "Jordan Mason",
+          "position": "RB",
+          "snap_pct": 0.55,
+          "prior_season_games": 10
+        },
+        {
+          "player": "Justin Jefferson",
+          "position": "WR",
+          "snap_pct": 0.94,
+          "prior_season_games": 17
+        },
+        {
+          "player": "Jordan Addison",
+          "position": "WR",
+          "snap_pct": 0.85,
+          "prior_season_games": 14
+        },
+        {
+          "player": "T.J. Hockenson",
+          "position": "TE",
+          "snap_pct": 0.78,
+          "prior_season_games": 15
+        },
+        {
+          "player": "Ben Yurosek",
+          "position": "TE",
+          "snap_pct": 0.35,
+          "prior_season_games": 2
+        }
+      ],
+      "home_snap_leaders": [
+        {
+          "player": "Rhamondre Stevenson",
+          "position": "RB",
+          "snap_pct": 0.59,
+          "prior_season_games": 14
+        },
+        {
+          "player": "Mack Hollins",
+          "position": "WR",
+          "snap_pct": 0.68,
+          "prior_season_games": 15
+        },
+        {
+          "player": "Kyle Williams",
+          "position": "WR",
+          "snap_pct": 0.56,
+          "prior_season_games": 6
+        },
+        {
+          "player": "Hunter Henry",
+          "position": "TE",
+          "snap_pct": 0.79,
+          "prior_season_games": 17
+        }
+      ],
+      "away_injuries": [
+        {
+          "player": "Max Brosmer",
+          "position": "QB",
+          "status": "Out",
+          "body_part": "Coach's Decision",
+          "practice": null
+        },
+        {
+          "player": "Michael Briscoe",
+          "position": "WR",
+          "status": "Out",
+          "body_part": "Undisclosed",
+          "practice": null
+        },
+        {
+          "player": "Carson Wentz",
+          "position": "QB",
+          "status": "Out",
+          "body_part": "Coach's Decision",
+          "practice": null
+        },
+        {
+          "player": "Myles Price",
+          "position": "WR",
+          "status": "Out",
+          "body_part": "Groin",
+          "practice": null
+        },
+        {
+          "player": "Jordan Addison",
+          "position": "WR",
+          "status": "Questionable",
+          "body_part": "Thumb",
+          "practice": null
+        },
+        {
+          "player": "Demond Claiborne",
+          "position": "RB",
+          "status": "IR",
+          "body_part": "Knee",
+          "practice": null
+        },
+        {
+          "player": "Josh Oliver",
+          "position": "TE",
+          "status": "IR",
+          "body_part": "Biceps",
+          "practice": null
+        }
+      ],
+      "home_injuries": [
+        {
+          "player": "Drake Maye",
+          "position": "QB",
+          "status": "Out",
+          "body_part": "Ankle",
+          "practice": null
+        },
+        {
+          "player": "DeMario Douglas",
+          "position": "WR",
+          "status": "Questionable",
+          "body_part": "Ankle",
+          "practice": null
+        },
+        {
+          "player": "Reggie Gilliam",
+          "position": "RB",
+          "status": "Questionable",
+          "body_part": "Knee",
+          "practice": null
+        },
+        {
+          "player": "TreVeyon Henderson",
+          "position": "RB",
+          "status": "IR",
+          "body_part": "Illness",
+          "practice": null
+        },
+        {
+          "player": "Myles Montgomery",
+          "position": "RB",
+          "status": "IR",
+          "body_part": "Undisclosed",
+          "practice": null
+        },
+        {
+          "player": "A.J. Brown",
+          "position": "WR",
+          "status": "IR",
+          "body_part": "Hamstring",
+          "practice": null
+        },
+        {
+          "player": "Julian Hill",
+          "position": "TE",
+          "status": "IR",
+          "body_part": "Knee",
+          "practice": null
+        }
+      ],
+      "inactives": null
+    },
+    {
+      "game_id": "2026_14_TB_BAL",
+      "away_team": "TB",
+      "home_team": "BAL",
+      "gameday": "2026-12-13",
+      "gametime": "13:00",
+      "spread_line": 2.5,
       "total_line": 43.5,
+      "roof": "outdoors",
+      "stadium": "M&T Bank Stadium",
+      "away_snap_leaders": [
+        {
+          "player": "Baker Mayfield",
+          "position": "QB",
+          "snap_pct": 0.97,
+          "prior_season_games": 17
+        },
+        {
+          "player": "Bucky Irving",
+          "position": "RB",
+          "snap_pct": 0.62,
+          "prior_season_games": 10
+        },
+        {
+          "player": "Sean Tucker",
+          "position": "RB",
+          "snap_pct": 0.37,
+          "prior_season_games": 4
+        },
+        {
+          "player": "Emeka Egbuka",
+          "position": "WR",
+          "snap_pct": 0.78,
+          "prior_season_games": 17
+        },
+        {
+          "player": "Tez Johnson",
+          "position": "WR",
+          "snap_pct": 0.63,
+          "prior_season_games": 10
+        },
+        {
+          "player": "Jalen McMillan",
+          "position": "WR",
+          "snap_pct": 0.52,
+          "prior_season_games": 4
+        },
+        {
+          "player": "Cade Otton",
+          "position": "TE",
+          "snap_pct": 0.94,
+          "prior_season_games": 16
+        },
+        {
+          "player": "Payne Durham",
+          "position": "TE",
+          "snap_pct": 0.44,
+          "prior_season_games": 7
+        }
+      ],
+      "home_snap_leaders": [
+        {
+          "player": "Derrick Henry",
+          "position": "RB",
+          "snap_pct": 0.55,
+          "prior_season_games": 17
+        },
+        {
+          "player": "Justice Hill",
+          "position": "RB",
+          "snap_pct": 0.45,
+          "prior_season_games": 6
+        },
+        {
+          "player": "Rasheen Ali",
+          "position": "RB",
+          "snap_pct": 0.41,
+          "prior_season_games": 2
+        },
+        {
+          "player": "Zay Flowers",
+          "position": "WR",
+          "snap_pct": 0.86,
+          "prior_season_games": 17
+        },
+        {
+          "player": "Rashod Bateman",
+          "position": "WR",
+          "snap_pct": 0.69,
+          "prior_season_games": 13
+        },
+        {
+          "player": "Devontez Walker",
+          "position": "WR",
+          "snap_pct": 0.58,
+          "prior_season_games": 3
+        },
+        {
+          "player": "Mark Andrews",
+          "position": "TE",
+          "snap_pct": 0.62,
+          "prior_season_games": 17
+        }
+      ],
+      "away_injuries": [
+        {
+          "player": "Easton Stick",
+          "position": "QB",
+          "status": "Out",
+          "body_part": "Coach's Decision",
+          "practice": null
+        },
+        {
+          "player": "Chris Godwin Jr.",
+          "position": "WR",
+          "status": "Questionable",
+          "body_part": "Shoulder",
+          "practice": null
+        },
+        {
+          "player": "Kenny Gainwell",
+          "position": "RB",
+          "status": "IR",
+          "body_part": "Shoulder",
+          "practice": null
+        }
+      ],
+      "home_injuries": [
+        {
+          "player": "Adam Randall",
+          "position": "RB",
+          "status": "Out",
+          "body_part": "Coach's Decision",
+          "practice": null
+        },
+        {
+          "player": "Elijah Sarratt",
+          "position": "WR",
+          "status": "Out",
+          "body_part": "Coach's Decision",
+          "practice": null
+        },
+        {
+          "player": "Rashod Bateman",
+          "position": "WR",
+          "status": "Questionable",
+          "body_part": "Undisclosed",
+          "practice": null
+        },
+        {
+          "player": "Lamar Jackson",
+          "position": "QB",
+          "status": "IR",
+          "body_part": "Thumb",
+          "practice": null
+        },
+        {
+          "player": "Tyler Huntley",
+          "position": "QB",
+          "status": "IR",
+          "body_part": "Toe",
+          "practice": null
+        },
+        {
+          "player": "Skylar Thompson",
+          "position": "QB",
+          "status": "IR",
+          "body_part": "Undisclosed",
+          "practice": null
+        },
+        {
+          "player": "Durham Smythe",
+          "position": "TE",
+          "status": "IR",
+          "body_part": "Achilles",
+          "practice": null
+        },
+        {
+          "player": "Tyler Loop",
+          "position": "K",
+          "status": "IR",
+          "body_part": "Groin",
+          "practice": null
+        }
+      ],
+      "inactives": null
+    },
+    {
+      "game_id": "2026_14_NO_CAR",
+      "away_team": "NO",
+      "home_team": "CAR",
+      "gameday": "2026-12-13",
+      "gametime": "13:00",
+      "spread_line": 5.5,
+      "total_line": 45.5,
+      "roof": "outdoors",
+      "stadium": "Bank of America Stadium",
+      "away_snap_leaders": [
+        {
+          "player": "Spencer Rattler",
+          "position": "QB",
+          "snap_pct": 0.92,
+          "prior_season_games": 8
+        },
+        {
+          "player": "Alvin Kamara",
+          "position": "RB",
+          "snap_pct": 0.69,
+          "prior_season_games": 10
+        },
+        {
+          "player": "Audric Estime",
+          "position": "RB",
+          "snap_pct": 0.64,
+          "prior_season_games": 4
+        },
+        {
+          "player": "Chris Olave",
+          "position": "WR",
+          "snap_pct": 0.84,
+          "prior_season_games": 16
+        },
+        {
+          "player": "Devaughn Vele",
+          "position": "WR",
+          "snap_pct": 0.63,
+          "prior_season_games": 9
+        },
+        {
+          "player": "Juwan Johnson",
+          "position": "TE",
+          "snap_pct": 0.75,
+          "prior_season_games": 17
+        }
+      ],
+      "home_snap_leaders": [
+        {
+          "player": "Bryce Young",
+          "position": "QB",
+          "snap_pct": 0.97,
+          "prior_season_games": 16
+        },
+        {
+          "player": "Chuba Hubbard",
+          "position": "RB",
+          "snap_pct": 0.52,
+          "prior_season_games": 12
+        },
+        {
+          "player": "Tetairoa McMillan",
+          "position": "WR",
+          "snap_pct": 0.87,
+          "prior_season_games": 17
+        },
+        {
+          "player": "Jalen Coker",
+          "position": "WR",
+          "snap_pct": 0.69,
+          "prior_season_games": 11
+        },
+        {
+          "player": "Brycen Tremayne",
+          "position": "WR",
+          "snap_pct": 0.5,
+          "prior_season_games": 3
+        },
+        {
+          "player": "Tommy Tremble",
+          "position": "TE",
+          "snap_pct": 0.6,
+          "prior_season_games": 17
+        },
+        {
+          "player": "Mitchell Evans",
+          "position": "TE",
+          "snap_pct": 0.45,
+          "prior_season_games": 12
+        }
+      ],
+      "away_injuries": [
+        {
+          "player": "Tyler Shough",
+          "position": "QB",
+          "status": "Out",
+          "body_part": "Shoulder - AC Joint",
+          "practice": null
+        },
+        {
+          "player": "Stone Smartt",
+          "position": "TE",
+          "status": "Out",
+          "body_part": "Undisclosed",
+          "practice": null
+        },
+        {
+          "player": "CJ Donaldson",
+          "position": "RB",
+          "status": "Questionable",
+          "body_part": "Leg",
+          "practice": null
+        },
+        {
+          "player": "Barion Brown",
+          "position": "WR",
+          "status": "Questionable",
+          "body_part": "Knee",
+          "practice": null
+        },
+        {
+          "player": "Mason Tipton",
+          "position": "WR",
+          "status": "PUP",
+          "body_part": "Groin",
+          "practice": null
+        },
+        {
+          "player": "Moliki Matavao",
+          "position": "TE",
+          "status": "IR",
+          "body_part": "Knee",
+          "practice": null
+        },
+        {
+          "player": "Ty Chandler",
+          "position": "RB",
+          "status": "IR",
+          "body_part": "Knee",
+          "practice": null
+        }
+      ],
+      "home_injuries": [
+        {
+          "player": "Haynes King",
+          "position": "QB",
+          "status": "Out",
+          "body_part": "Coach's Decision",
+          "practice": null
+        },
+        {
+          "player": "Ja'Tavion Sanders",
+          "position": "TE",
+          "status": "Out",
+          "body_part": "Coach's Decision",
+          "practice": null
+        },
+        {
+          "player": "Chris Brazzell II",
+          "position": "WR",
+          "status": "IR",
+          "body_part": "Knee",
+          "practice": null
+        },
+        {
+          "player": "Xavier Legette",
+          "position": "WR",
+          "status": "IR",
+          "body_part": "Knee",
+          "practice": null
+        }
+      ],
+      "inactives": null
+    },
+    {
+      "game_id": "2026_14_ATL_CLE",
+      "away_team": "ATL",
+      "home_team": "CLE",
+      "gameday": "2026-12-13",
+      "gametime": "13:00",
+      "spread_line": 4.5,
+      "total_line": 36.5,
+      "roof": "outdoors",
+      "stadium": "Huntington Bank Field",
+      "away_snap_leaders": [
+        {
+          "player": "Bijan Robinson",
+          "position": "RB",
+          "snap_pct": 0.78,
+          "prior_season_games": 17
+        },
+        {
+          "player": "Drake London",
+          "position": "WR",
+          "snap_pct": 0.91,
+          "prior_season_games": 12
+        },
+        {
+          "player": "Kyle Pitts",
+          "position": "TE",
+          "snap_pct": 0.88,
+          "prior_season_games": 17
+        },
+        {
+          "player": "Charlie Woerner",
+          "position": "TE",
+          "snap_pct": 0.61,
+          "prior_season_games": 13
+        }
+      ],
+      "home_snap_leaders": [
+        {
+          "player": "Shedeur Sanders",
+          "position": "QB",
+          "snap_pct": 0.92,
+          "prior_season_games": 8
+        },
+        {
+          "player": "Dillon Gabriel",
+          "position": "QB",
+          "snap_pct": 0.91,
+          "prior_season_games": 6
+        },
+        {
+          "player": "Quinshon Judkins",
+          "position": "RB",
+          "snap_pct": 0.52,
+          "prior_season_games": 13
+        },
+        {
+          "player": "Dylan Sampson",
+          "position": "RB",
+          "snap_pct": 0.42,
+          "prior_season_games": 6
+        },
+        {
+          "player": "Raheim Sanders",
+          "position": "RB",
+          "snap_pct": 0.42,
+          "prior_season_games": 1
+        },
+        {
+          "player": "Jerry Jeudy",
+          "position": "WR",
+          "snap_pct": 0.85,
+          "prior_season_games": 17
+        },
+        {
+          "player": "Isaiah Bond",
+          "position": "WR",
+          "snap_pct": 0.55,
+          "prior_season_games": 12
+        },
+        {
+          "player": "Blake Whiteheart",
+          "position": "TE",
+          "snap_pct": 0.53,
+          "prior_season_games": 5
+        }
+      ],
+      "away_injuries": [
+        {
+          "player": "Jahan Dotson",
+          "position": "WR",
+          "status": "Out",
+          "body_part": "Hamstring",
+          "practice": null
+        },
+        {
+          "player": "Michael Penix Jr.",
+          "position": "QB",
+          "status": "Out",
+          "body_part": "Shoulder",
+          "practice": null
+        },
+        {
+          "player": "Jack Strand",
+          "position": "QB",
+          "status": "Out",
+          "body_part": "Coach's Decision",
+          "practice": null
+        },
+        {
+          "player": "Drake London",
+          "position": "WR",
+          "status": "Questionable",
+          "body_part": "Arm",
+          "practice": null
+        },
+        {
+          "player": "Austin Hooper",
+          "position": "TE",
+          "status": "Questionable",
+          "body_part": "Concussion",
+          "practice": null
+        },
+        {
+          "player": "Beaux Collins",
+          "position": "WR",
+          "status": "Questionable",
+          "body_part": "Concussion",
+          "practice": null
+        },
+        {
+          "player": "Trey Sermon",
+          "position": "RB",
+          "status": "IR",
+          "body_part": "Undisclosed",
+          "practice": null
+        },
+        {
+          "player": "Brian Robinson Jr.",
+          "position": "RB",
+          "status": "IR",
+          "body_part": "Hamstring",
+          "practice": null
+        }
+      ],
+      "home_injuries": [
+        {
+          "player": "Jimmy Horn Jr.",
+          "position": "WR",
+          "status": "Out",
+          "body_part": "Coach's Decision",
+          "practice": null
+        },
+        {
+          "player": "Malachi Corley",
+          "position": "WR",
+          "status": "Out",
+          "body_part": "Quadriceps",
+          "practice": null
+        },
+        {
+          "player": "Taylen Green",
+          "position": "QB",
+          "status": "Out",
+          "body_part": "Coach's Decision",
+          "practice": null
+        },
+        {
+          "player": "Quinshon Judkins",
+          "position": "RB",
+          "status": "Questionable",
+          "body_part": "Undisclosed",
+          "practice": null
+        },
+        {
+          "player": "Michael Burton",
+          "position": "RB",
+          "status": "IR",
+          "body_part": "Calf",
+          "practice": null
+        },
+        {
+          "player": "Deshaun Watson",
+          "position": "QB",
+          "status": "IR",
+          "body_part": "Knee - ACL",
+          "practice": null
+        },
+        {
+          "player": "Joe Royer",
+          "position": "TE",
+          "status": "PUP",
+          "body_part": "Personal",
+          "practice": null
+        }
+      ],
+      "inactives": null
+    },
+    {
+      "game_id": "2026_14_TEN_DET",
+      "away_team": "TEN",
+      "home_team": "DET",
+      "gameday": "2026-12-13",
+      "gametime": "13:00",
+      "spread_line": 8.5,
+      "total_line": 54.5,
       "roof": "dome",
-      "stadium": "SoFi Stadium",
+      "stadium": "Ford Field",
+      "away_snap_leaders": [
+        {
+          "player": "Cam Ward",
+          "position": "QB",
+          "snap_pct": 1.0,
+          "prior_season_games": 16
+        },
+        {
+          "player": "Tony Pollard",
+          "position": "RB",
+          "snap_pct": 0.62,
+          "prior_season_games": 17
+        },
+        {
+          "player": "Elic Ayomanor",
+          "position": "WR",
+          "snap_pct": 0.81,
+          "prior_season_games": 16
+        },
+        {
+          "player": "Calvin Ridley",
+          "position": "WR",
+          "snap_pct": 0.78,
+          "prior_season_games": 5
+        },
+        {
+          "player": "Gunnar Helm",
+          "position": "TE",
+          "snap_pct": 0.53,
+          "prior_season_games": 16
+        },
+        {
+          "player": "David Martin-Robinson",
+          "position": "TE",
+          "snap_pct": 0.41,
+          "prior_season_games": 1
+        }
+      ],
+      "home_snap_leaders": [
+        {
+          "player": "Jared Goff",
+          "position": "QB",
+          "snap_pct": 0.99,
+          "prior_season_games": 17
+        },
+        {
+          "player": "Jahmyr Gibbs",
+          "position": "RB",
+          "snap_pct": 0.67,
+          "prior_season_games": 17
+        },
+        {
+          "player": "Amon-Ra St. Brown",
+          "position": "WR",
+          "snap_pct": 0.9,
+          "prior_season_games": 16
+        },
+        {
+          "player": "Jameson Williams",
+          "position": "WR",
+          "snap_pct": 0.9,
+          "prior_season_games": 17
+        },
+        {
+          "player": "Isaac TeSlaa",
+          "position": "WR",
+          "snap_pct": 0.55,
+          "prior_season_games": 10
+        },
+        {
+          "player": "Sam LaPorta",
+          "position": "TE",
+          "snap_pct": 0.91,
+          "prior_season_games": 9
+        },
+        {
+          "player": "Brock Wright",
+          "position": "TE",
+          "snap_pct": 0.58,
+          "prior_season_games": 11
+        }
+      ],
+      "away_injuries": [
+        {
+          "player": "Donnie Ernsberger",
+          "position": "TE",
+          "status": "Questionable",
+          "body_part": null,
+          "practice": null
+        },
+        {
+          "player": "Jaren Kanak",
+          "position": "TE",
+          "status": "IR",
+          "body_part": "Pectoral",
+          "practice": null
+        },
+        {
+          "player": "Chimere Dike",
+          "position": "WR",
+          "status": "IR",
+          "body_part": "Shoulder",
+          "practice": null
+        },
+        {
+          "player": "Tyjae Spears",
+          "position": "RB",
+          "status": "IR",
+          "body_part": "Knee",
+          "practice": null
+        },
+        {
+          "player": "Tommy Townsend",
+          "position": "P",
+          "status": "IR",
+          "body_part": "Knee",
+          "practice": null
+        },
+        {
+          "player": "Wan'Dale Robinson",
+          "position": "WR",
+          "status": "IR",
+          "body_part": "Ankle",
+          "practice": null
+        }
+      ],
+      "home_injuries": [
+        {
+          "player": "Jahmyr Gibbs",
+          "position": "RB",
+          "status": "Questionable",
+          "body_part": "Ankle",
+          "practice": null
+        },
+        {
+          "player": "Jameson Williams",
+          "position": "WR",
+          "status": "Questionable",
+          "body_part": "Arm",
+          "practice": null
+        },
+        {
+          "player": "Isiah Pacheco",
+          "position": "RB",
+          "status": "IR",
+          "body_part": "Back",
+          "practice": null
+        },
+        {
+          "player": "Tom Kennedy",
+          "position": "WR",
+          "status": "IR",
+          "body_part": "Knee - MCL",
+          "practice": null
+        },
+        {
+          "player": "Kendrick Law",
+          "position": "WR",
+          "status": "IR",
+          "body_part": "Knee - ACL",
+          "practice": null
+        }
+      ],
+      "inactives": null
+    },
+    {
+      "game_id": "2026_14_CHI_MIA",
+      "away_team": "CHI",
+      "home_team": "MIA",
+      "gameday": "2026-12-13",
+      "gametime": "13:00",
+      "spread_line": -16.5,
+      "total_line": 43.5,
+      "roof": "outdoors",
+      "stadium": "Hard Rock Stadium",
+      "away_snap_leaders": [
+        {
+          "player": "Caleb Williams",
+          "position": "QB",
+          "snap_pct": 0.99,
+          "prior_season_games": 17
+        },
+        {
+          "player": "D'Andre Swift",
+          "position": "RB",
+          "snap_pct": 0.58,
+          "prior_season_games": 16
+        },
+        {
+          "player": "Kyle Monangai",
+          "position": "RB",
+          "snap_pct": 0.45,
+          "prior_season_games": 14
+        },
+        {
+          "player": "Rome Odunze",
+          "position": "WR",
+          "snap_pct": 0.88,
+          "prior_season_games": 12
+        },
+        {
+          "player": "Jahdae Walker",
+          "position": "WR",
+          "snap_pct": 0.49,
+          "prior_season_games": 2
+        }
+      ],
+      "home_snap_leaders": [
+        {
+          "player": "Jaylen Wright",
+          "position": "RB",
+          "snap_pct": 0.43,
+          "prior_season_games": 3
+        },
+        {
+          "player": "Greg Dulcich",
+          "position": "TE",
+          "snap_pct": 0.46,
+          "prior_season_games": 8
+        }
+      ],
+      "away_injuries": [
+        {
+          "player": "Colston Loveland",
+          "position": "TE",
+          "status": "Out",
+          "body_part": "Knee",
+          "practice": null
+        },
+        {
+          "player": "Case Keenum",
+          "position": "QB",
+          "status": "Out",
+          "body_part": "Coach's Decision",
+          "practice": null
+        },
+        {
+          "player": "Caleb Williams",
+          "position": "QB",
+          "status": "Questionable",
+          "body_part": "Finger",
+          "practice": null
+        },
+        {
+          "player": "Nikola Kalinic",
+          "position": "TE",
+          "status": "IR",
+          "body_part": "Knee",
+          "practice": null
+        },
+        {
+          "player": "Zavier Scott",
+          "position": "RB",
+          "status": "IR",
+          "body_part": "Wrist",
+          "practice": null
+        },
+        {
+          "player": "Brittain Brown",
+          "position": "RB",
+          "status": "IR",
+          "body_part": "Undisclosed",
+          "practice": null
+        },
+        {
+          "player": "Cole Kmet",
+          "position": "TE",
+          "status": "IR",
+          "body_part": "Knee",
+          "practice": null
+        },
+        {
+          "player": "Hayden Large",
+          "position": "TE",
+          "status": "IR",
+          "body_part": "Undisclosed",
+          "practice": null
+        }
+      ],
+      "home_injuries": [
+        {
+          "player": "Justin Joly",
+          "position": "TE",
+          "status": "Out",
+          "body_part": "Coach's Decision",
+          "practice": null
+        },
+        {
+          "player": "Bradley Pinion",
+          "position": "P",
+          "status": "Out",
+          "body_part": "Groin",
+          "practice": null
+        },
+        {
+          "player": "Seydou Traore",
+          "position": "TE",
+          "status": "Out",
+          "body_part": "Calf",
+          "practice": null
+        },
+        {
+          "player": "Jared Wayne",
+          "position": "WR",
+          "status": "Out",
+          "body_part": "Quadriceps",
+          "practice": null
+        },
+        {
+          "player": "Ollie Gordon II",
+          "position": "RB",
+          "status": "Questionable",
+          "body_part": "Ankle",
+          "practice": null
+        },
+        {
+          "player": "Malik Washington",
+          "position": "WR",
+          "status": "IR",
+          "body_part": "Knee - ACL",
+          "practice": null
+        },
+        {
+          "player": "De'Von Achane",
+          "position": "RB",
+          "status": "IR",
+          "body_part": "Knee - ACL",
+          "practice": null
+        },
+        {
+          "player": "Malik Willis",
+          "position": "QB",
+          "status": "IR",
+          "body_part": "Groin",
+          "practice": null
+        },
+        {
+          "player": "Cole Turner",
+          "position": "TE",
+          "status": "IR",
+          "body_part": "Undisclosed",
+          "practice": null
+        }
+      ],
+      "inactives": null
+    },
+    {
+      "game_id": "2026_14_DEN_NYJ",
+      "away_team": "DEN",
+      "home_team": "NYJ",
+      "gameday": "2026-12-13",
+      "gametime": "13:00",
+      "spread_line": -3.0,
+      "total_line": 42.5,
+      "roof": "outdoors",
+      "stadium": "MetLife Stadium",
+      "away_snap_leaders": [
+        {
+          "player": "Bo Nix",
+          "position": "QB",
+          "snap_pct": 1.0,
+          "prior_season_games": 17
+        },
+        {
+          "player": "RJ Harvey",
+          "position": "RB",
+          "snap_pct": 0.53,
+          "prior_season_games": 10
+        },
+        {
+          "player": "Courtland Sutton",
+          "position": "WR",
+          "snap_pct": 0.85,
+          "prior_season_games": 17
+        },
+        {
+          "player": "Troy Franklin",
+          "position": "WR",
+          "snap_pct": 0.62,
+          "prior_season_games": 16
+        },
+        {
+          "player": "Pat Bryant",
+          "position": "WR",
+          "snap_pct": 0.55,
+          "prior_season_games": 12
+        },
+        {
+          "player": "Adam Trautman",
+          "position": "TE",
+          "snap_pct": 0.57,
+          "prior_season_games": 17
+        },
+        {
+          "player": "Evan Engram",
+          "position": "TE",
+          "snap_pct": 0.43,
+          "prior_season_games": 15
+        },
+        {
+          "player": "Nate Adkins",
+          "position": "TE",
+          "snap_pct": 0.37,
+          "prior_season_games": 7
+        }
+      ],
+      "home_snap_leaders": [
+        {
+          "player": "Breece Hall",
+          "position": "RB",
+          "snap_pct": 0.64,
+          "prior_season_games": 16
+        },
+        {
+          "player": "Isaiah Davis",
+          "position": "RB",
+          "snap_pct": 0.4,
+          "prior_season_games": 6
+        },
+        {
+          "player": "Kene Nwangwu",
+          "position": "RB",
+          "snap_pct": 0.33,
+          "prior_season_games": 1
+        },
+        {
+          "player": "Garrett Wilson",
+          "position": "WR",
+          "snap_pct": 0.87,
+          "prior_season_games": 7
+        },
+        {
+          "player": "Adonai Mitchell",
+          "position": "WR",
+          "snap_pct": 0.76,
+          "prior_season_games": 8
+        },
+        {
+          "player": "Isaiah Williams",
+          "position": "WR",
+          "snap_pct": 0.57,
+          "prior_season_games": 9
+        },
+        {
+          "player": "Mason Taylor",
+          "position": "TE",
+          "snap_pct": 0.81,
+          "prior_season_games": 13
+        },
+        {
+          "player": "Jeremy Ruckert",
+          "position": "TE",
+          "snap_pct": 0.48,
+          "prior_season_games": 16
+        }
+      ],
+      "away_injuries": [
+        {
+          "player": "Sam Ehlinger",
+          "position": "QB",
+          "status": "Out",
+          "body_part": "Coach's Decision",
+          "practice": null
+        },
+        {
+          "player": "Lil'Jordan Humphrey",
+          "position": "WR",
+          "status": "Out",
+          "body_part": "Coach's Decision",
+          "practice": null
+        },
+        {
+          "player": "Dallen Bentley",
+          "position": "TE",
+          "status": "Out",
+          "body_part": "Coach's Decision",
+          "practice": null
+        },
+        {
+          "player": "Caleb Lohner",
+          "position": "TE",
+          "status": "IR",
+          "body_part": "Lower Body",
+          "practice": null
+        }
+      ],
+      "home_injuries": [
+        {
+          "player": "Omar Cooper Jr.",
+          "position": "WR",
+          "status": "Out",
+          "body_part": "Ankle",
+          "practice": null
+        },
+        {
+          "player": "Jelani Woods",
+          "position": "TE",
+          "status": "Out",
+          "body_part": "Coach's Decision",
+          "practice": null
+        },
+        {
+          "player": "Arian Smith",
+          "position": "WR",
+          "status": "IR",
+          "body_part": "Knee",
+          "practice": null
+        }
+      ],
+      "inactives": null
+    },
+    {
+      "game_id": "2026_14_IND_PHI",
+      "away_team": "IND",
+      "home_team": "PHI",
+      "gameday": "2026-12-13",
+      "gametime": "13:00",
+      "spread_line": 3.0,
+      "total_line": 41.5,
+      "roof": "outdoors",
+      "stadium": "Lincoln Financial Field",
+      "away_snap_leaders": [
+        {
+          "player": "Riley Leonard",
+          "position": "QB",
+          "snap_pct": 0.89,
+          "prior_season_games": 2
+        },
+        {
+          "player": "Jonathan Taylor",
+          "position": "RB",
+          "snap_pct": 0.83,
+          "prior_season_games": 17
+        },
+        {
+          "player": "DJ Giddens",
+          "position": "RB",
+          "snap_pct": 0.31,
+          "prior_season_games": 1
+        },
+        {
+          "player": "Anthony Gould",
+          "position": "WR",
+          "snap_pct": 0.65,
+          "prior_season_games": 1
+        },
+        {
+          "player": "Ashton Dulin",
+          "position": "WR",
+          "snap_pct": 0.54,
+          "prior_season_games": 2
+        },
+        {
+          "player": "Tyler Warren",
+          "position": "TE",
+          "snap_pct": 0.84,
+          "prior_season_games": 17
+        },
+        {
+          "player": "Andrew Ogletree",
+          "position": "TE",
+          "snap_pct": 0.38,
+          "prior_season_games": 3
+        }
+      ],
+      "home_snap_leaders": [
+        {
+          "player": "Tanner McKee",
+          "position": "QB",
+          "snap_pct": 1.0,
+          "prior_season_games": 1
+        },
+        {
+          "player": "Saquon Barkley",
+          "position": "RB",
+          "snap_pct": 0.78,
+          "prior_season_games": 16
+        },
+        {
+          "player": "Will Shipley",
+          "position": "RB",
+          "snap_pct": 0.41,
+          "prior_season_games": 1
+        },
+        {
+          "player": "DeVonta Smith",
+          "position": "WR",
+          "snap_pct": 0.89,
+          "prior_season_games": 16
+        },
+        {
+          "player": "Britain Covey",
+          "position": "WR",
+          "snap_pct": 0.55,
+          "prior_season_games": 1
+        },
+        {
+          "player": "Darius Cooper",
+          "position": "WR",
+          "snap_pct": 0.53,
+          "prior_season_games": 3
+        },
+        {
+          "player": "Grant Calcaterra",
+          "position": "TE",
+          "snap_pct": 0.53,
+          "prior_season_games": 9
+        }
+      ],
+      "away_injuries": [
+        {
+          "player": "Will Mallory",
+          "position": "TE",
+          "status": "Out",
+          "body_part": "Hamstring",
+          "practice": null
+        },
+        {
+          "player": "Seth McGowan",
+          "position": "RB",
+          "status": "Out",
+          "body_part": "Hamstring",
+          "practice": null
+        },
+        {
+          "player": "Shane Buechele",
+          "position": "QB",
+          "status": "Out",
+          "body_part": "Coach's Decision",
+          "practice": null
+        },
+        {
+          "player": "Mo Alie-Cox",
+          "position": "TE",
+          "status": "IR",
+          "body_part": "Groin",
+          "practice": null
+        },
+        {
+          "player": "Alec Pierce",
+          "position": "WR",
+          "status": "IR",
+          "body_part": "Heel",
+          "practice": null
+        },
+        {
+          "player": "Carson Towt",
+          "position": "TE",
+          "status": "IR",
+          "body_part": "Undisclosed",
+          "practice": null
+        },
+        {
+          "player": "D.J. Montgomery",
+          "position": "WR",
+          "status": "IR",
+          "body_part": "Abdomen",
+          "practice": null
+        }
+      ],
+      "home_injuries": [
+        {
+          "player": "Cole Payton",
+          "position": "QB",
+          "status": "Out",
+          "body_part": "Coach's Decision",
+          "practice": null
+        },
+        {
+          "player": "Dallas Goedert",
+          "position": "TE",
+          "status": "Out",
+          "body_part": "Shoulder",
+          "practice": null
+        },
+        {
+          "player": "Johnny Wilson",
+          "position": "WR",
+          "status": "IR",
+          "body_part": "Knee",
+          "practice": null
+        },
+        {
+          "player": "Jalen Hurts",
+          "position": "QB",
+          "status": "IR",
+          "body_part": "Calf",
+          "practice": null
+        },
+        {
+          "player": "Dontayvion Wicks",
+          "position": "WR",
+          "status": "IR",
+          "body_part": "Ankle",
+          "practice": null
+        },
+        {
+          "player": "Tank Bigsby",
+          "position": "RB",
+          "status": "IR",
+          "body_part": "Abdomen",
+          "practice": null
+        }
+      ],
+      "inactives": null
+    },
+    {
+      "game_id": "2026_14_HOU_WAS",
+      "away_team": "HOU",
+      "home_team": "WAS",
+      "gameday": "2026-12-13",
+      "gametime": "13:00",
+      "spread_line": -2.5,
+      "total_line": 44.5,
+      "roof": "outdoors",
+      "stadium": "Northwest Stadium",
+      "away_snap_leaders": [
+        {
+          "player": "C.J. Stroud",
+          "position": "QB",
+          "snap_pct": 0.91,
+          "prior_season_games": 14
+        },
+        {
+          "player": "Davis Mills",
+          "position": "QB",
+          "snap_pct": 0.81,
+          "prior_season_games": 5
+        },
+        {
+          "player": "Woody Marks",
+          "position": "RB",
+          "snap_pct": 0.59,
+          "prior_season_games": 13
+        },
+        {
+          "player": "Nico Collins",
+          "position": "WR",
+          "snap_pct": 0.77,
+          "prior_season_games": 15
+        },
+        {
+          "player": "Xavier Hutchinson",
+          "position": "WR",
+          "snap_pct": 0.59,
+          "prior_season_games": 16
+        },
+        {
+          "player": "Dalton Schultz",
+          "position": "TE",
+          "snap_pct": 0.71,
+          "prior_season_games": 17
+        },
+        {
+          "player": "Cade Stover",
+          "position": "TE",
+          "snap_pct": 0.5,
+          "prior_season_games": 7
+        }
+      ],
+      "home_snap_leaders": [
+        {
+          "player": "Jayden Daniels",
+          "position": "QB",
+          "snap_pct": 0.9,
+          "prior_season_games": 7
+        },
+        {
+          "player": "Marcus Mariota",
+          "position": "QB",
+          "snap_pct": 0.87,
+          "prior_season_games": 9
+        },
+        {
+          "player": "Austin Ekeler",
+          "position": "RB",
+          "snap_pct": 0.5,
+          "prior_season_games": 2
+        },
+        {
+          "player": "Jacory Croskey-Merritt",
+          "position": "RB",
+          "snap_pct": 0.47,
+          "prior_season_games": 12
+        },
+        {
+          "player": "Treylon Burks",
+          "position": "WR",
+          "snap_pct": 0.6,
+          "prior_season_games": 8
+        },
+        {
+          "player": "John Bates",
+          "position": "TE",
+          "snap_pct": 0.54,
+          "prior_season_games": 14
+        },
+        {
+          "player": "Ben Sinnott",
+          "position": "TE",
+          "snap_pct": 0.52,
+          "prior_season_games": 8
+        },
+        {
+          "player": "Colson Yankoff",
+          "position": "TE",
+          "snap_pct": 0.34,
+          "prior_season_games": 1
+        }
+      ],
+      "away_injuries": [
+        {
+          "player": "Kayshon Boutte",
+          "position": "WR",
+          "status": "Out",
+          "body_part": "Hip",
+          "practice": null
+        },
+        {
+          "player": "Nikko Remigio",
+          "position": "WR",
+          "status": "Out",
+          "body_part": "Concussion",
+          "practice": null
+        },
+        {
+          "player": "Jawhar Jordan",
+          "position": "RB",
+          "status": "Out",
+          "body_part": "Undisclosed",
+          "practice": null
+        },
+        {
+          "player": "Noah Whittington",
+          "position": "RB",
+          "status": "Out",
+          "body_part": "Quadriceps",
+          "practice": null
+        },
+        {
+          "player": "Tank Dell",
+          "position": "WR",
+          "status": "Questionable",
+          "body_part": "Shoulder",
+          "practice": null
+        },
+        {
+          "player": "British Brooks",
+          "position": "RB",
+          "status": "IR",
+          "body_part": "Hamstring",
+          "practice": null
+        },
+        {
+          "player": "Jaylin Noel",
+          "position": "WR",
+          "status": "IR",
+          "body_part": "Toe",
+          "practice": null
+        },
+        {
+          "player": "Graham Mertz",
+          "position": "QB",
+          "status": "IR",
+          "body_part": "Knee - ACL",
+          "practice": null
+        },
+        {
+          "player": "Jayden Higgins",
+          "position": "WR",
+          "status": "IR",
+          "body_part": "Knee - ACL",
+          "practice": null
+        }
+      ],
+      "home_injuries": [
+        {
+          "player": "Antonio Williams",
+          "position": "WR",
+          "status": "Out",
+          "body_part": "Knee - Meniscus",
+          "practice": null
+        },
+        {
+          "player": "Robert Henry Jr.",
+          "position": "RB",
+          "status": "Out",
+          "body_part": "Coach's Decision",
+          "practice": null
+        },
+        {
+          "player": "Athan Kaliakmanis",
+          "position": "QB",
+          "status": "Out",
+          "body_part": "Coach's Decision",
+          "practice": null
+        },
+        {
+          "player": "Luke McCaffrey",
+          "position": "WR",
+          "status": "Out",
+          "body_part": "Neck",
+          "practice": null
+        },
+        {
+          "player": "Jayden Daniels",
+          "position": "QB",
+          "status": "Out",
+          "body_part": "Ankle",
+          "practice": null
+        },
+        {
+          "player": "Jeremy McNichols",
+          "position": "RB",
+          "status": "IR",
+          "body_part": "Foot",
+          "practice": null
+        },
+        {
+          "player": "Jaylin Lane",
+          "position": "WR",
+          "status": "IR",
+          "body_part": "Ankle",
+          "practice": null
+        },
+        {
+          "player": "Terry McLaurin",
+          "position": "WR",
+          "status": "IR",
+          "body_part": "Knee",
+          "practice": null
+        }
+      ],
+      "inactives": null
+    },
+    {
+      "game_id": "2026_14_KC_CIN",
+      "away_team": "KC",
+      "home_team": "CIN",
+      "gameday": "2026-12-13",
+      "gametime": "13:00",
+      "spread_line": -3.0,
+      "total_line": 47.5,
+      "roof": "outdoors",
+      "stadium": "Paycor Stadium",
       "away_snap_leaders": [
         {
           "player": "Patrick Mahomes",
@@ -54,52 +1734,46 @@
       ],
       "home_snap_leaders": [
         {
-          "player": "Matthew Stafford",
+          "player": "Joe Flacco",
           "position": "QB",
-          "snap_pct": 0.99,
-          "prior_season_games": 17
+          "snap_pct": 1.0,
+          "prior_season_games": 6
         },
         {
-          "player": "Kyren Williams",
-          "position": "RB",
-          "snap_pct": 0.68,
-          "prior_season_games": 17
+          "player": "Joe Burrow",
+          "position": "QB",
+          "snap_pct": 0.96,
+          "prior_season_games": 7
         },
         {
-          "player": "Blake Corum",
-          "position": "RB",
-          "snap_pct": 0.35,
-          "prior_season_games": 8
-        },
-        {
-          "player": "Tutu Atwell",
+          "player": "Ja'Marr Chase",
           "position": "WR",
-          "snap_pct": 0.47,
+          "snap_pct": 0.94,
+          "prior_season_games": 16
+        },
+        {
+          "player": "Andrei Iosivas",
+          "position": "WR",
+          "snap_pct": 0.76,
+          "prior_season_games": 17
+        },
+        {
+          "player": "Mitchell Tinsley",
+          "position": "WR",
+          "snap_pct": 0.56,
           "prior_season_games": 4
         },
         {
-          "player": "Konata Mumpfield",
-          "position": "WR",
-          "snap_pct": 0.45,
-          "prior_season_games": 10
-        },
-        {
-          "player": "Xavier Smith",
-          "position": "WR",
-          "snap_pct": 0.44,
-          "prior_season_games": 5
-        },
-        {
-          "player": "Colby Parkinson",
+          "player": "Drew Sample",
           "position": "TE",
-          "snap_pct": 0.63,
-          "prior_season_games": 14
+          "snap_pct": 0.54,
+          "prior_season_games": 17
         },
         {
-          "player": "Tyler Higbee",
+          "player": "Mike Gesicki",
           "position": "TE",
-          "snap_pct": 0.55,
-          "prior_season_games": 10
+          "snap_pct": 0.46,
+          "prior_season_games": 9
         }
       ],
       "away_injuries": [
@@ -181,442 +1855,7 @@
           "practice": null
         }
       ],
-      "home_injuries": [],
-      "inactives": null
-    },
-    {
-      "game_id": "2026_13_DET_ATL",
-      "away_team": "DET",
-      "home_team": "ATL",
-      "gameday": "2026-12-06",
-      "gametime": "13:00",
-      "spread_line": -6.5,
-      "total_line": 54.5,
-      "roof": "closed",
-      "stadium": "Mercedes-Benz Stadium",
-      "away_snap_leaders": [
-        {
-          "player": "Jared Goff",
-          "position": "QB",
-          "snap_pct": 0.99,
-          "prior_season_games": 17
-        },
-        {
-          "player": "Jahmyr Gibbs",
-          "position": "RB",
-          "snap_pct": 0.67,
-          "prior_season_games": 17
-        },
-        {
-          "player": "Amon-Ra St. Brown",
-          "position": "WR",
-          "snap_pct": 0.9,
-          "prior_season_games": 16
-        },
-        {
-          "player": "Jameson Williams",
-          "position": "WR",
-          "snap_pct": 0.9,
-          "prior_season_games": 17
-        },
-        {
-          "player": "Isaac TeSlaa",
-          "position": "WR",
-          "snap_pct": 0.55,
-          "prior_season_games": 10
-        },
-        {
-          "player": "Sam LaPorta",
-          "position": "TE",
-          "snap_pct": 0.91,
-          "prior_season_games": 9
-        },
-        {
-          "player": "Brock Wright",
-          "position": "TE",
-          "snap_pct": 0.58,
-          "prior_season_games": 11
-        }
-      ],
-      "home_snap_leaders": [
-        {
-          "player": "Bijan Robinson",
-          "position": "RB",
-          "snap_pct": 0.78,
-          "prior_season_games": 17
-        },
-        {
-          "player": "Drake London",
-          "position": "WR",
-          "snap_pct": 0.91,
-          "prior_season_games": 12
-        },
-        {
-          "player": "Kyle Pitts",
-          "position": "TE",
-          "snap_pct": 0.88,
-          "prior_season_games": 17
-        },
-        {
-          "player": "Charlie Woerner",
-          "position": "TE",
-          "snap_pct": 0.61,
-          "prior_season_games": 13
-        }
-      ],
-      "away_injuries": [
-        {
-          "player": "Jahmyr Gibbs",
-          "position": "RB",
-          "status": "Questionable",
-          "body_part": "Ankle",
-          "practice": null
-        },
-        {
-          "player": "Jameson Williams",
-          "position": "WR",
-          "status": "Questionable",
-          "body_part": "Arm",
-          "practice": null
-        },
-        {
-          "player": "Isiah Pacheco",
-          "position": "RB",
-          "status": "IR",
-          "body_part": "Back",
-          "practice": null
-        },
-        {
-          "player": "Tom Kennedy",
-          "position": "WR",
-          "status": "IR",
-          "body_part": "Knee - MCL",
-          "practice": null
-        },
-        {
-          "player": "Kendrick Law",
-          "position": "WR",
-          "status": "IR",
-          "body_part": "Knee - ACL",
-          "practice": null
-        }
-      ],
       "home_injuries": [
-        {
-          "player": "Jahan Dotson",
-          "position": "WR",
-          "status": "Out",
-          "body_part": "Hamstring",
-          "practice": null
-        },
-        {
-          "player": "Michael Penix Jr.",
-          "position": "QB",
-          "status": "Out",
-          "body_part": "Shoulder",
-          "practice": null
-        },
-        {
-          "player": "Jack Strand",
-          "position": "QB",
-          "status": "Out",
-          "body_part": "Coach's Decision",
-          "practice": null
-        },
-        {
-          "player": "Drake London",
-          "position": "WR",
-          "status": "Questionable",
-          "body_part": "Arm",
-          "practice": null
-        },
-        {
-          "player": "Austin Hooper",
-          "position": "TE",
-          "status": "Questionable",
-          "body_part": "Concussion",
-          "practice": null
-        },
-        {
-          "player": "Beaux Collins",
-          "position": "WR",
-          "status": "Questionable",
-          "body_part": "Concussion",
-          "practice": null
-        },
-        {
-          "player": "Trey Sermon",
-          "position": "RB",
-          "status": "IR",
-          "body_part": "Undisclosed",
-          "practice": null
-        },
-        {
-          "player": "Brian Robinson Jr.",
-          "position": "RB",
-          "status": "IR",
-          "body_part": "Hamstring",
-          "practice": null
-        }
-      ],
-      "inactives": null
-    },
-    {
-      "game_id": "2026_13_JAX_CHI",
-      "away_team": "JAX",
-      "home_team": "CHI",
-      "gameday": "2026-12-06",
-      "gametime": "13:00",
-      "spread_line": 3.0,
-      "total_line": 42.5,
-      "roof": "outdoors",
-      "stadium": "Soldier Field",
-      "away_snap_leaders": [
-        {
-          "player": "Trevor Lawrence",
-          "position": "QB",
-          "snap_pct": 0.97,
-          "prior_season_games": 17
-        },
-        {
-          "player": "Jakobi Meyers",
-          "position": "WR",
-          "snap_pct": 0.79,
-          "prior_season_games": 9
-        },
-        {
-          "player": "Travis Hunter",
-          "position": "WR",
-          "snap_pct": 0.66,
-          "prior_season_games": 7
-        },
-        {
-          "player": "Quintin Morris",
-          "position": "TE",
-          "snap_pct": 0.46,
-          "prior_season_games": 5
-        }
-      ],
-      "home_snap_leaders": [
-        {
-          "player": "Caleb Williams",
-          "position": "QB",
-          "snap_pct": 0.99,
-          "prior_season_games": 17
-        },
-        {
-          "player": "D'Andre Swift",
-          "position": "RB",
-          "snap_pct": 0.58,
-          "prior_season_games": 16
-        },
-        {
-          "player": "Kyle Monangai",
-          "position": "RB",
-          "snap_pct": 0.45,
-          "prior_season_games": 14
-        },
-        {
-          "player": "Rome Odunze",
-          "position": "WR",
-          "snap_pct": 0.88,
-          "prior_season_games": 12
-        },
-        {
-          "player": "Jahdae Walker",
-          "position": "WR",
-          "snap_pct": 0.49,
-          "prior_season_games": 2
-        }
-      ],
-      "away_injuries": [
-        {
-          "player": "Parker Washington",
-          "position": "WR",
-          "status": "Out",
-          "body_part": "Shoulder",
-          "practice": null
-        },
-        {
-          "player": "Brenton Strange",
-          "position": "TE",
-          "status": "Out",
-          "body_part": "Concussion",
-          "practice": null
-        },
-        {
-          "player": "Bhayshul Tuten",
-          "position": "RB",
-          "status": "Out",
-          "body_part": "Ankle",
-          "practice": null
-        }
-      ],
-      "home_injuries": [
-        {
-          "player": "Colston Loveland",
-          "position": "TE",
-          "status": "Out",
-          "body_part": "Knee",
-          "practice": null
-        },
-        {
-          "player": "Case Keenum",
-          "position": "QB",
-          "status": "Out",
-          "body_part": "Coach's Decision",
-          "practice": null
-        },
-        {
-          "player": "Caleb Williams",
-          "position": "QB",
-          "status": "Questionable",
-          "body_part": "Finger",
-          "practice": null
-        },
-        {
-          "player": "Nikola Kalinic",
-          "position": "TE",
-          "status": "IR",
-          "body_part": "Knee",
-          "practice": null
-        },
-        {
-          "player": "Zavier Scott",
-          "position": "RB",
-          "status": "IR",
-          "body_part": "Wrist",
-          "practice": null
-        },
-        {
-          "player": "Brittain Brown",
-          "position": "RB",
-          "status": "IR",
-          "body_part": "Undisclosed",
-          "practice": null
-        },
-        {
-          "player": "Cole Kmet",
-          "position": "TE",
-          "status": "IR",
-          "body_part": "Knee",
-          "practice": null
-        },
-        {
-          "player": "Hayden Large",
-          "position": "TE",
-          "status": "IR",
-          "body_part": "Undisclosed",
-          "practice": null
-        }
-      ],
-      "inactives": null
-    },
-    {
-      "game_id": "2026_13_CIN_CLE",
-      "away_team": "CIN",
-      "home_team": "CLE",
-      "gameday": "2026-12-06",
-      "gametime": "13:00",
-      "spread_line": -7.0,
-      "total_line": 39.5,
-      "roof": "outdoors",
-      "stadium": "Huntington Bank Field",
-      "away_snap_leaders": [
-        {
-          "player": "Joe Flacco",
-          "position": "QB",
-          "snap_pct": 1.0,
-          "prior_season_games": 6
-        },
-        {
-          "player": "Joe Burrow",
-          "position": "QB",
-          "snap_pct": 0.96,
-          "prior_season_games": 7
-        },
-        {
-          "player": "Ja'Marr Chase",
-          "position": "WR",
-          "snap_pct": 0.94,
-          "prior_season_games": 16
-        },
-        {
-          "player": "Andrei Iosivas",
-          "position": "WR",
-          "snap_pct": 0.76,
-          "prior_season_games": 17
-        },
-        {
-          "player": "Mitchell Tinsley",
-          "position": "WR",
-          "snap_pct": 0.56,
-          "prior_season_games": 4
-        },
-        {
-          "player": "Drew Sample",
-          "position": "TE",
-          "snap_pct": 0.54,
-          "prior_season_games": 17
-        },
-        {
-          "player": "Mike Gesicki",
-          "position": "TE",
-          "snap_pct": 0.46,
-          "prior_season_games": 9
-        }
-      ],
-      "home_snap_leaders": [
-        {
-          "player": "Shedeur Sanders",
-          "position": "QB",
-          "snap_pct": 0.92,
-          "prior_season_games": 8
-        },
-        {
-          "player": "Dillon Gabriel",
-          "position": "QB",
-          "snap_pct": 0.91,
-          "prior_season_games": 6
-        },
-        {
-          "player": "Quinshon Judkins",
-          "position": "RB",
-          "snap_pct": 0.52,
-          "prior_season_games": 13
-        },
-        {
-          "player": "Dylan Sampson",
-          "position": "RB",
-          "snap_pct": 0.42,
-          "prior_season_games": 6
-        },
-        {
-          "player": "Raheim Sanders",
-          "position": "RB",
-          "snap_pct": 0.42,
-          "prior_season_games": 1
-        },
-        {
-          "player": "Jerry Jeudy",
-          "position": "WR",
-          "snap_pct": 0.85,
-          "prior_season_games": 17
-        },
-        {
-          "player": "Isaiah Bond",
-          "position": "WR",
-          "snap_pct": 0.55,
-          "prior_season_games": 12
-        },
-        {
-          "player": "Blake Whiteheart",
-          "position": "TE",
-          "snap_pct": 0.53,
-          "prior_season_games": 5
-        }
-      ],
-      "away_injuries": [
         {
           "player": "Tee Higgins",
           "position": "WR",
@@ -639,291 +1878,181 @@
           "practice": null
         }
       ],
-      "home_injuries": [
-        {
-          "player": "Jimmy Horn Jr.",
-          "position": "WR",
-          "status": "Out",
-          "body_part": "Coach's Decision",
-          "practice": null
-        },
-        {
-          "player": "Malachi Corley",
-          "position": "WR",
-          "status": "Out",
-          "body_part": "Quadriceps",
-          "practice": null
-        },
-        {
-          "player": "Taylen Green",
-          "position": "QB",
-          "status": "Out",
-          "body_part": "Coach's Decision",
-          "practice": null
-        },
-        {
-          "player": "Quinshon Judkins",
-          "position": "RB",
-          "status": "Questionable",
-          "body_part": "Undisclosed",
-          "practice": null
-        },
-        {
-          "player": "Michael Burton",
-          "position": "RB",
-          "status": "IR",
-          "body_part": "Calf",
-          "practice": null
-        },
-        {
-          "player": "Deshaun Watson",
-          "position": "QB",
-          "status": "IR",
-          "body_part": "Knee - ACL",
-          "practice": null
-        },
-        {
-          "player": "Joe Royer",
-          "position": "TE",
-          "status": "PUP",
-          "body_part": "Personal",
-          "practice": null
-        }
-      ],
       "inactives": null
     },
     {
-      "game_id": "2026_13_GB_NO",
-      "away_team": "GB",
-      "home_team": "NO",
-      "gameday": "2026-12-06",
-      "gametime": "13:00",
-      "spread_line": -6.5,
-      "total_line": 44.5,
+      "game_id": "2026_14_LAC_LV",
+      "away_team": "LAC",
+      "home_team": "LV",
+      "gameday": "2026-12-13",
+      "gametime": "16:05",
+      "spread_line": 3.5,
+      "total_line": 43.5,
       "roof": "dome",
-      "stadium": "Caesars Superdome",
+      "stadium": "Allegiant Stadium",
       "away_snap_leaders": [
         {
-          "player": "Jordan Love",
+          "player": "Justin Herbert",
           "position": "QB",
-          "snap_pct": 0.94,
-          "prior_season_games": 15
-        },
-        {
-          "player": "Josh Jacobs",
-          "position": "RB",
-          "snap_pct": 0.64,
-          "prior_season_games": 13
-        },
-        {
-          "player": "Chris Brooks",
-          "position": "RB",
-          "snap_pct": 0.45,
-          "prior_season_games": 3
-        },
-        {
-          "player": "Christian Watson",
-          "position": "WR",
-          "snap_pct": 0.68,
-          "prior_season_games": 10
-        },
-        {
-          "player": "Matthew Golden",
-          "position": "WR",
-          "snap_pct": 0.57,
-          "prior_season_games": 13
-        },
-        {
-          "player": "Tucker Kraft",
-          "position": "TE",
-          "snap_pct": 0.86,
-          "prior_season_games": 8
-        }
-      ],
-      "home_snap_leaders": [
-        {
-          "player": "Spencer Rattler",
-          "position": "QB",
-          "snap_pct": 0.92,
-          "prior_season_games": 8
-        },
-        {
-          "player": "Alvin Kamara",
-          "position": "RB",
-          "snap_pct": 0.69,
-          "prior_season_games": 10
-        },
-        {
-          "player": "Audric Estime",
-          "position": "RB",
-          "snap_pct": 0.64,
-          "prior_season_games": 4
-        },
-        {
-          "player": "Chris Olave",
-          "position": "WR",
-          "snap_pct": 0.84,
+          "snap_pct": 0.97,
           "prior_season_games": 16
         },
         {
-          "player": "Devaughn Vele",
-          "position": "WR",
+          "player": "Omarion Hampton",
+          "position": "RB",
           "snap_pct": 0.63,
           "prior_season_games": 9
         },
         {
-          "player": "Juwan Johnson",
+          "player": "Ladd McConkey",
+          "position": "WR",
+          "snap_pct": 0.78,
+          "prior_season_games": 16
+        },
+        {
+          "player": "Quentin Johnston",
+          "position": "WR",
+          "snap_pct": 0.77,
+          "prior_season_games": 14
+        },
+        {
+          "player": "Tre Harris",
+          "position": "WR",
+          "snap_pct": 0.55,
+          "prior_season_games": 14
+        },
+        {
+          "player": "Oronde Gadsden II",
           "position": "TE",
-          "snap_pct": 0.75,
+          "snap_pct": 0.65,
+          "prior_season_games": 14
+        }
+      ],
+      "home_snap_leaders": [
+        {
+          "player": "Aidan O'Connell",
+          "position": "QB",
+          "snap_pct": 0.82,
+          "prior_season_games": 1
+        },
+        {
+          "player": "Ashton Jeanty",
+          "position": "RB",
+          "snap_pct": 0.78,
           "prior_season_games": 17
+        },
+        {
+          "player": "Tre Tucker",
+          "position": "WR",
+          "snap_pct": 0.95,
+          "prior_season_games": 17
+        },
+        {
+          "player": "Jack Bech",
+          "position": "WR",
+          "snap_pct": 0.68,
+          "prior_season_games": 8
+        },
+        {
+          "player": "Michael Mayer",
+          "position": "TE",
+          "snap_pct": 0.76,
+          "prior_season_games": 10
+        },
+        {
+          "player": "Ian Thomas",
+          "position": "TE",
+          "snap_pct": 0.46,
+          "prior_season_games": 9
         }
       ],
       "away_injuries": [
         {
-          "player": "MarShawn Lloyd",
+          "player": "Jaleel McLaughlin",
           "position": "RB",
           "status": "Out",
           "body_part": "Coach's Decision",
           "practice": null
         },
         {
-          "player": "Matthew Golden",
+          "player": "Kimani Vidal",
+          "position": "RB",
+          "status": "Out",
+          "body_part": "Knee - MCL",
+          "practice": null
+        },
+        {
+          "player": "Jake Browning",
+          "position": "QB",
+          "status": "Out",
+          "body_part": "Coach's Decision",
+          "practice": null
+        },
+        {
+          "player": "Derius Davis",
           "position": "WR",
-          "status": "Questionable",
-          "body_part": "Ankle",
-          "practice": null
-        },
-        {
-          "player": "Jayden Reed",
-          "position": "WR",
-          "status": "IR",
-          "body_part": "Neck",
-          "practice": null
-        },
-        {
-          "player": "Thomas Yassmin",
-          "position": "TE",
-          "status": "IR",
-          "body_part": "Undisclosed",
-          "practice": null
-        },
-        {
-          "player": "Luke Musgrave",
-          "position": "TE",
-          "status": "PUP",
-          "body_part": "Undisclosed",
-          "practice": null
-        },
-        {
-          "player": "Josh Whyle",
-          "position": "TE",
-          "status": "IR",
+          "status": "Out",
           "body_part": "Concussion",
+          "practice": null
+        },
+        {
+          "player": "Brenen Thompson",
+          "position": "WR",
+          "status": "IR",
+          "body_part": "Hamstring",
+          "practice": null
+        },
+        {
+          "player": "Trey Lance",
+          "position": "QB",
+          "status": "IR",
+          "body_part": "Groin",
+          "practice": null
+        },
+        {
+          "player": "Alec Ingold",
+          "position": "RB",
+          "status": "IR",
+          "body_part": "Undisclosed",
           "practice": null
         }
       ],
       "home_injuries": [
         {
-          "player": "Tyler Shough",
-          "position": "QB",
+          "player": "Dont'e Thornton Jr.",
+          "position": "WR",
           "status": "Out",
-          "body_part": "Shoulder - AC Joint",
+          "body_part": "Coach's Decision",
           "practice": null
         },
         {
-          "player": "Stone Smartt",
+          "player": "Brock Bowers",
           "position": "TE",
           "status": "Out",
-          "body_part": "Undisclosed",
+          "body_part": "Ankle",
           "practice": null
         },
         {
-          "player": "CJ Donaldson",
-          "position": "RB",
-          "status": "Questionable",
-          "body_part": "Leg",
-          "practice": null
-        },
-        {
-          "player": "Barion Brown",
-          "position": "WR",
-          "status": "Questionable",
-          "body_part": "Knee",
-          "practice": null
-        },
-        {
-          "player": "Mason Tipton",
-          "position": "WR",
-          "status": "PUP",
-          "body_part": "Groin",
-          "practice": null
-        },
-        {
-          "player": "Moliki Matavao",
+          "player": "Ian Thomas",
           "position": "TE",
-          "status": "IR",
-          "body_part": "Knee",
-          "practice": null
-        },
-        {
-          "player": "Ty Chandler",
-          "position": "RB",
-          "status": "IR",
-          "body_part": "Knee",
+          "status": "Questionable",
+          "body_part": "Ankle",
           "practice": null
         }
       ],
       "inactives": null
     },
     {
-      "game_id": "2026_13_SF_NYG",
-      "away_team": "SF",
-      "home_team": "NYG",
-      "gameday": "2026-12-06",
-      "gametime": "13:00",
-      "spread_line": -7.0,
-      "total_line": 47.5,
+      "game_id": "2026_14_NYG_SEA",
+      "away_team": "NYG",
+      "home_team": "SEA",
+      "gameday": "2026-12-13",
+      "gametime": "16:25",
+      "spread_line": 7.5,
+      "total_line": 40.5,
       "roof": "outdoors",
-      "stadium": "MetLife Stadium",
+      "stadium": "Lumen Field",
       "away_snap_leaders": [
-        {
-          "player": "Mac Jones",
-          "position": "QB",
-          "snap_pct": 1.0,
-          "prior_season_games": 8
-        },
-        {
-          "player": "Brock Purdy",
-          "position": "QB",
-          "snap_pct": 0.98,
-          "prior_season_games": 9
-        },
-        {
-          "player": "Christian McCaffrey",
-          "position": "RB",
-          "snap_pct": 0.83,
-          "prior_season_games": 17
-        },
-        {
-          "player": "Demarcus Robinson",
-          "position": "WR",
-          "snap_pct": 0.49,
-          "prior_season_games": 13
-        },
-        {
-          "player": "George Kittle",
-          "position": "TE",
-          "snap_pct": 0.87,
-          "prior_season_games": 10
-        },
-        {
-          "player": "Luke Farrell",
-          "position": "TE",
-          "snap_pct": 0.44,
-          "prior_season_games": 10
-        }
-      ],
-      "home_snap_leaders": [
         {
           "player": "Jameis Winston",
           "position": "QB",
@@ -955,65 +2084,57 @@
           "prior_season_games": 3
         }
       ],
-      "away_injuries": [
+      "home_snap_leaders": [
         {
-          "player": "Deebo Samuel Sr.",
-          "position": "WR",
-          "status": "Out",
-          "body_part": "Shoulder",
-          "practice": null
-        },
-        {
-          "player": "Kurtis Rourke",
+          "player": "Sam Darnold",
           "position": "QB",
-          "status": "Out",
-          "body_part": "Coach's Decision",
-          "practice": null
+          "snap_pct": 0.96,
+          "prior_season_games": 17
         },
         {
-          "player": "Keenan Allen",
-          "position": "WR",
-          "status": "Questionable",
-          "body_part": "Undisclosed",
-          "practice": null
-        },
-        {
-          "player": "Jake Tonges",
-          "position": "TE",
-          "status": "IR",
-          "body_part": "Knee",
-          "practice": null
-        },
-        {
-          "player": "Isaac Guerendo",
+          "player": "Zach Charbonnet",
           "position": "RB",
-          "status": "PUP",
-          "body_part": "Pectoral",
-          "practice": null
+          "snap_pct": 0.48,
+          "prior_season_games": 16
         },
         {
-          "player": "Ricky Pearsall",
+          "player": "Jaxon Smith-Njigba",
           "position": "WR",
-          "status": "IR",
-          "body_part": "Knee - PCL",
-          "practice": null
+          "snap_pct": 0.77,
+          "prior_season_games": 17
         },
         {
-          "player": "De'Zhaun Stribling",
+          "player": "Cooper Kupp",
           "position": "WR",
-          "status": "IR",
-          "body_part": "Ankle",
-          "practice": null
+          "snap_pct": 0.76,
+          "prior_season_games": 16
         },
         {
-          "player": "Christian Kirk",
+          "player": "Rashid Shaheed",
           "position": "WR",
-          "status": "IR",
-          "body_part": "Knee - Meniscus",
-          "practice": null
+          "snap_pct": 0.52,
+          "prior_season_games": 8
+        },
+        {
+          "player": "AJ Barner",
+          "position": "TE",
+          "snap_pct": 0.77,
+          "prior_season_games": 17
+        },
+        {
+          "player": "Eric Saubert",
+          "position": "TE",
+          "snap_pct": 0.43,
+          "prior_season_games": 9
+        },
+        {
+          "player": "Nick Kallerup",
+          "position": "TE",
+          "snap_pct": 0.42,
+          "prior_season_games": 3
         }
       ],
-      "home_injuries": [
+      "away_injuries": [
         {
           "player": "LaJohntay Wester",
           "position": "WR",
@@ -1071,926 +2192,235 @@
           "practice": null
         }
       ],
-      "inactives": null
-    },
-    {
-      "game_id": "2026_13_LAC_TB",
-      "away_team": "LAC",
-      "home_team": "TB",
-      "gameday": "2026-12-06",
-      "gametime": "13:00",
-      "spread_line": 6.0,
-      "total_line": 41.5,
-      "roof": "outdoors",
-      "stadium": "Raymond James Stadium",
-      "away_snap_leaders": [
-        {
-          "player": "Justin Herbert",
-          "position": "QB",
-          "snap_pct": 0.97,
-          "prior_season_games": 16
-        },
-        {
-          "player": "Omarion Hampton",
-          "position": "RB",
-          "snap_pct": 0.63,
-          "prior_season_games": 9
-        },
-        {
-          "player": "Ladd McConkey",
-          "position": "WR",
-          "snap_pct": 0.78,
-          "prior_season_games": 16
-        },
-        {
-          "player": "Quentin Johnston",
-          "position": "WR",
-          "snap_pct": 0.77,
-          "prior_season_games": 14
-        },
-        {
-          "player": "Tre Harris",
-          "position": "WR",
-          "snap_pct": 0.55,
-          "prior_season_games": 14
-        },
-        {
-          "player": "Oronde Gadsden II",
-          "position": "TE",
-          "snap_pct": 0.65,
-          "prior_season_games": 14
-        }
-      ],
-      "home_snap_leaders": [
-        {
-          "player": "Baker Mayfield",
-          "position": "QB",
-          "snap_pct": 0.97,
-          "prior_season_games": 17
-        },
-        {
-          "player": "Bucky Irving",
-          "position": "RB",
-          "snap_pct": 0.62,
-          "prior_season_games": 10
-        },
-        {
-          "player": "Sean Tucker",
-          "position": "RB",
-          "snap_pct": 0.37,
-          "prior_season_games": 4
-        },
-        {
-          "player": "Emeka Egbuka",
-          "position": "WR",
-          "snap_pct": 0.78,
-          "prior_season_games": 17
-        },
-        {
-          "player": "Tez Johnson",
-          "position": "WR",
-          "snap_pct": 0.63,
-          "prior_season_games": 10
-        },
-        {
-          "player": "Jalen McMillan",
-          "position": "WR",
-          "snap_pct": 0.52,
-          "prior_season_games": 4
-        },
-        {
-          "player": "Cade Otton",
-          "position": "TE",
-          "snap_pct": 0.94,
-          "prior_season_games": 16
-        },
-        {
-          "player": "Payne Durham",
-          "position": "TE",
-          "snap_pct": 0.44,
-          "prior_season_games": 7
-        }
-      ],
-      "away_injuries": [
-        {
-          "player": "Jaleel McLaughlin",
-          "position": "RB",
-          "status": "Out",
-          "body_part": "Coach's Decision",
-          "practice": null
-        },
-        {
-          "player": "Kimani Vidal",
-          "position": "RB",
-          "status": "Out",
-          "body_part": "Knee - MCL",
-          "practice": null
-        },
-        {
-          "player": "Jake Browning",
-          "position": "QB",
-          "status": "Out",
-          "body_part": "Coach's Decision",
-          "practice": null
-        },
-        {
-          "player": "Derius Davis",
-          "position": "WR",
-          "status": "Out",
-          "body_part": "Concussion",
-          "practice": null
-        },
-        {
-          "player": "Brenen Thompson",
-          "position": "WR",
-          "status": "IR",
-          "body_part": "Hamstring",
-          "practice": null
-        },
-        {
-          "player": "Trey Lance",
-          "position": "QB",
-          "status": "IR",
-          "body_part": "Groin",
-          "practice": null
-        },
-        {
-          "player": "Alec Ingold",
-          "position": "RB",
-          "status": "IR",
-          "body_part": "Undisclosed",
-          "practice": null
-        }
-      ],
       "home_injuries": [
         {
-          "player": "Easton Stick",
-          "position": "QB",
-          "status": "Out",
-          "body_part": "Coach's Decision",
-          "practice": null
-        },
-        {
-          "player": "Chris Godwin Jr.",
-          "position": "WR",
-          "status": "Questionable",
-          "body_part": "Shoulder",
-          "practice": null
-        },
-        {
-          "player": "Kenny Gainwell",
-          "position": "RB",
-          "status": "IR",
-          "body_part": "Shoulder",
-          "practice": null
-        }
-      ],
-      "inactives": null
-    },
-    {
-      "game_id": "2026_13_WAS_TEN",
-      "away_team": "WAS",
-      "home_team": "TEN",
-      "gameday": "2026-12-06",
-      "gametime": "13:00",
-      "spread_line": -3.5,
-      "total_line": 41.5,
-      "roof": "outdoors",
-      "stadium": "Nissan Stadium",
-      "away_snap_leaders": [
-        {
-          "player": "Jayden Daniels",
-          "position": "QB",
-          "snap_pct": 0.9,
-          "prior_season_games": 7
-        },
-        {
-          "player": "Marcus Mariota",
-          "position": "QB",
-          "snap_pct": 0.87,
-          "prior_season_games": 9
-        },
-        {
-          "player": "Austin Ekeler",
-          "position": "RB",
-          "snap_pct": 0.5,
-          "prior_season_games": 2
-        },
-        {
-          "player": "Jacory Croskey-Merritt",
-          "position": "RB",
-          "snap_pct": 0.47,
-          "prior_season_games": 12
-        },
-        {
-          "player": "Treylon Burks",
-          "position": "WR",
-          "snap_pct": 0.6,
-          "prior_season_games": 8
-        },
-        {
-          "player": "John Bates",
-          "position": "TE",
-          "snap_pct": 0.54,
-          "prior_season_games": 14
-        },
-        {
-          "player": "Ben Sinnott",
-          "position": "TE",
-          "snap_pct": 0.52,
-          "prior_season_games": 8
-        },
-        {
-          "player": "Colson Yankoff",
-          "position": "TE",
-          "snap_pct": 0.34,
-          "prior_season_games": 1
-        }
-      ],
-      "home_snap_leaders": [
-        {
-          "player": "Cam Ward",
-          "position": "QB",
-          "snap_pct": 1.0,
-          "prior_season_games": 16
-        },
-        {
-          "player": "Tony Pollard",
-          "position": "RB",
-          "snap_pct": 0.62,
-          "prior_season_games": 17
-        },
-        {
-          "player": "Elic Ayomanor",
-          "position": "WR",
-          "snap_pct": 0.81,
-          "prior_season_games": 16
-        },
-        {
-          "player": "Calvin Ridley",
-          "position": "WR",
-          "snap_pct": 0.78,
-          "prior_season_games": 5
-        },
-        {
-          "player": "Gunnar Helm",
-          "position": "TE",
-          "snap_pct": 0.53,
-          "prior_season_games": 16
-        },
-        {
-          "player": "David Martin-Robinson",
-          "position": "TE",
-          "snap_pct": 0.41,
-          "prior_season_games": 1
-        }
-      ],
-      "away_injuries": [
-        {
-          "player": "Antonio Williams",
-          "position": "WR",
-          "status": "Out",
-          "body_part": "Knee - Meniscus",
-          "practice": null
-        },
-        {
-          "player": "Robert Henry Jr.",
+          "player": "Jacardia Wright",
           "position": "RB",
           "status": "Out",
-          "body_part": "Coach's Decision",
-          "practice": null
-        },
-        {
-          "player": "Athan Kaliakmanis",
-          "position": "QB",
-          "status": "Out",
-          "body_part": "Coach's Decision",
-          "practice": null
-        },
-        {
-          "player": "Luke McCaffrey",
-          "position": "WR",
-          "status": "Out",
-          "body_part": "Neck",
-          "practice": null
-        },
-        {
-          "player": "Jayden Daniels",
-          "position": "QB",
-          "status": "Out",
-          "body_part": "Ankle",
-          "practice": null
-        },
-        {
-          "player": "Jeremy McNichols",
-          "position": "RB",
-          "status": "IR",
           "body_part": "Foot",
           "practice": null
         },
         {
-          "player": "Jaylin Lane",
-          "position": "WR",
-          "status": "IR",
-          "body_part": "Ankle",
-          "practice": null
-        },
-        {
-          "player": "Terry McLaurin",
-          "position": "WR",
-          "status": "IR",
-          "body_part": "Knee",
-          "practice": null
-        }
-      ],
-      "home_injuries": [
-        {
-          "player": "Donnie Ernsberger",
-          "position": "TE",
-          "status": "Questionable",
-          "body_part": null,
-          "practice": null
-        },
-        {
-          "player": "Jaren Kanak",
-          "position": "TE",
-          "status": "IR",
-          "body_part": "Pectoral",
-          "practice": null
-        },
-        {
-          "player": "Chimere Dike",
-          "position": "WR",
-          "status": "IR",
-          "body_part": "Shoulder",
-          "practice": null
-        },
-        {
-          "player": "Tyjae Spears",
+          "player": "Jadarian Price",
           "position": "RB",
-          "status": "IR",
-          "body_part": "Knee",
+          "status": "Out",
+          "body_part": "Knee - ACL",
           "practice": null
         },
         {
-          "player": "Tommy Townsend",
-          "position": "P",
-          "status": "IR",
-          "body_part": "Knee",
-          "practice": null
-        },
-        {
-          "player": "Wan'Dale Robinson",
-          "position": "WR",
-          "status": "IR",
-          "body_part": "Ankle",
-          "practice": null
-        }
-      ],
-      "inactives": null
-    },
-    {
-      "game_id": "2026_13_PHI_ARI",
-      "away_team": "PHI",
-      "home_team": "ARI",
-      "gameday": "2026-12-06",
-      "gametime": "16:05",
-      "spread_line": -3.5,
-      "total_line": 38.5,
-      "roof": "open",
-      "stadium": "State Farm Stadium",
-      "away_snap_leaders": [
-        {
-          "player": "Tanner McKee",
-          "position": "QB",
-          "snap_pct": 1.0,
-          "prior_season_games": 1
-        },
-        {
-          "player": "Saquon Barkley",
-          "position": "RB",
-          "snap_pct": 0.78,
-          "prior_season_games": 16
-        },
-        {
-          "player": "Will Shipley",
-          "position": "RB",
-          "snap_pct": 0.41,
-          "prior_season_games": 1
-        },
-        {
-          "player": "DeVonta Smith",
-          "position": "WR",
-          "snap_pct": 0.89,
-          "prior_season_games": 16
-        },
-        {
-          "player": "Britain Covey",
-          "position": "WR",
-          "snap_pct": 0.55,
-          "prior_season_games": 1
-        },
-        {
-          "player": "Darius Cooper",
-          "position": "WR",
-          "snap_pct": 0.53,
-          "prior_season_games": 3
-        },
-        {
-          "player": "Grant Calcaterra",
-          "position": "TE",
-          "snap_pct": 0.53,
-          "prior_season_games": 9
-        }
-      ],
-      "home_snap_leaders": [
-        {
-          "player": "Trey McBride",
-          "position": "TE",
-          "snap_pct": 0.91,
-          "prior_season_games": 17
-        },
-        {
-          "player": "Elijah Higgins",
-          "position": "TE",
-          "snap_pct": 0.49,
-          "prior_season_games": 13
-        }
-      ],
-      "away_injuries": [
-        {
-          "player": "Cole Payton",
+          "player": "Nick Mullens",
           "position": "QB",
           "status": "Out",
           "body_part": "Coach's Decision",
           "practice": null
         },
         {
-          "player": "Dallas Goedert",
-          "position": "TE",
-          "status": "Out",
-          "body_part": "Shoulder",
-          "practice": null
-        },
-        {
-          "player": "Johnny Wilson",
-          "position": "WR",
-          "status": "IR",
-          "body_part": "Knee",
-          "practice": null
-        },
-        {
-          "player": "Jalen Hurts",
-          "position": "QB",
-          "status": "IR",
-          "body_part": "Calf",
-          "practice": null
-        },
-        {
-          "player": "Dontayvion Wicks",
-          "position": "WR",
-          "status": "IR",
-          "body_part": "Ankle",
-          "practice": null
-        },
-        {
-          "player": "Tank Bigsby",
-          "position": "RB",
-          "status": "IR",
-          "body_part": "Abdomen",
-          "practice": null
-        }
-      ],
-      "home_injuries": [
-        {
-          "player": "Joey Aguilar",
-          "position": "QB",
-          "status": "Out",
-          "body_part": "Coach's Decision",
-          "practice": null
-        },
-        {
-          "player": "Carson Beck",
-          "position": "QB",
-          "status": "Out",
-          "body_part": "Back",
-          "practice": null
-        },
-        {
-          "player": "Zonovan Knight",
-          "position": "RB",
-          "status": "Out",
-          "body_part": "Back",
-          "practice": null
-        },
-        {
-          "player": "Michael Wilson",
-          "position": "WR",
-          "status": "IR",
-          "body_part": "Neck",
-          "practice": null
-        },
-        {
-          "player": "Trey Benson",
-          "position": "RB",
-          "status": "IR",
-          "body_part": "Knee",
-          "practice": null
-        },
-        {
-          "player": "James Conner",
-          "position": "RB",
-          "status": "IR",
-          "body_part": "Foot",
-          "practice": null
-        },
-        {
-          "player": "Jeremiyah Love",
-          "position": "RB",
-          "status": "IR",
-          "body_part": "Ankle",
-          "practice": null
-        },
-        {
-          "player": "Kendrick Bourne",
-          "position": "WR",
-          "status": "IR",
-          "body_part": "Lower Leg",
-          "practice": null
-        },
-        {
-          "player": "Gardner Minshew II",
+          "player": "Drew Lock",
           "position": "QB",
           "status": "IR",
           "body_part": "Elbow",
           "practice": null
         },
         {
-          "player": "Tip Reiman",
-          "position": "TE",
-          "status": "PUP",
-          "body_part": "Ankle",
-          "practice": null
-        },
-        {
-          "player": "Jalen Brooks",
+          "player": "Jake Bobo",
           "position": "WR",
           "status": "IR",
-          "body_part": "Wrist",
+          "body_part": "Knee",
           "practice": null
-        }
-      ],
-      "inactives": null
-    },
-    {
-      "game_id": "2026_13_MIA_DEN",
-      "away_team": "MIA",
-      "home_team": "DEN",
-      "gameday": "2026-12-06",
-      "gametime": "16:05",
-      "spread_line": 16.5,
-      "total_line": 37.5,
-      "roof": "outdoors",
-      "stadium": "Empower Field at Mile High",
-      "away_snap_leaders": [
+        },
         {
-          "player": "Jaylen Wright",
+          "player": "Robbie Ouzts",
           "position": "RB",
-          "snap_pct": 0.43,
-          "prior_season_games": 3
-        },
-        {
-          "player": "Greg Dulcich",
-          "position": "TE",
-          "snap_pct": 0.46,
-          "prior_season_games": 8
-        }
-      ],
-      "home_snap_leaders": [
-        {
-          "player": "Bo Nix",
-          "position": "QB",
-          "snap_pct": 1.0,
-          "prior_season_games": 17
-        },
-        {
-          "player": "RJ Harvey",
-          "position": "RB",
-          "snap_pct": 0.53,
-          "prior_season_games": 10
-        },
-        {
-          "player": "Courtland Sutton",
-          "position": "WR",
-          "snap_pct": 0.85,
-          "prior_season_games": 17
-        },
-        {
-          "player": "Troy Franklin",
-          "position": "WR",
-          "snap_pct": 0.62,
-          "prior_season_games": 16
-        },
-        {
-          "player": "Pat Bryant",
-          "position": "WR",
-          "snap_pct": 0.55,
-          "prior_season_games": 12
-        },
-        {
-          "player": "Adam Trautman",
-          "position": "TE",
-          "snap_pct": 0.57,
-          "prior_season_games": 17
-        },
-        {
-          "player": "Evan Engram",
-          "position": "TE",
-          "snap_pct": 0.43,
-          "prior_season_games": 15
-        },
-        {
-          "player": "Nate Adkins",
-          "position": "TE",
-          "snap_pct": 0.37,
-          "prior_season_games": 7
-        }
-      ],
-      "away_injuries": [
-        {
-          "player": "Justin Joly",
-          "position": "TE",
-          "status": "Out",
-          "body_part": "Coach's Decision",
-          "practice": null
-        },
-        {
-          "player": "Bradley Pinion",
-          "position": "P",
-          "status": "Out",
-          "body_part": "Groin",
-          "practice": null
-        },
-        {
-          "player": "Seydou Traore",
-          "position": "TE",
-          "status": "Out",
-          "body_part": "Calf",
-          "practice": null
-        },
-        {
-          "player": "Jared Wayne",
-          "position": "WR",
-          "status": "Out",
-          "body_part": "Quadriceps",
-          "practice": null
-        },
-        {
-          "player": "Ollie Gordon II",
-          "position": "RB",
-          "status": "Questionable",
-          "body_part": "Ankle",
-          "practice": null
-        },
-        {
-          "player": "Malik Washington",
-          "position": "WR",
-          "status": "IR",
-          "body_part": "Knee - ACL",
-          "practice": null
-        },
-        {
-          "player": "De'Von Achane",
-          "position": "RB",
-          "status": "IR",
-          "body_part": "Knee - ACL",
-          "practice": null
-        },
-        {
-          "player": "Malik Willis",
-          "position": "QB",
-          "status": "IR",
-          "body_part": "Groin",
-          "practice": null
-        },
-        {
-          "player": "Cole Turner",
-          "position": "TE",
           "status": "IR",
           "body_part": "Undisclosed",
           "practice": null
-        }
-      ],
-      "home_injuries": [
+        },
         {
-          "player": "Sam Ehlinger",
-          "position": "QB",
-          "status": "Out",
-          "body_part": "Coach's Decision",
+          "player": "George Holani",
+          "position": "RB",
+          "status": "IR",
+          "body_part": "Knee - MCL",
           "practice": null
         },
         {
-          "player": "Lil'Jordan Humphrey",
-          "position": "WR",
-          "status": "Out",
-          "body_part": "Coach's Decision",
-          "practice": null
-        },
-        {
-          "player": "Dallen Bentley",
-          "position": "TE",
-          "status": "Out",
-          "body_part": "Coach's Decision",
-          "practice": null
-        },
-        {
-          "player": "Caleb Lohner",
+          "player": "Elijah Arroyo",
           "position": "TE",
           "status": "IR",
-          "body_part": "Lower Body",
+          "body_part": "Shoulder",
           "practice": null
         }
       ],
       "inactives": null
     },
     {
-      "game_id": "2026_13_CAR_MIN",
-      "away_team": "CAR",
-      "home_team": "MIN",
-      "gameday": "2026-12-06",
+      "game_id": "2026_14_LA_SF",
+      "away_team": "LA",
+      "home_team": "SF",
+      "gameday": "2026-12-13",
       "gametime": "16:25",
-      "spread_line": 6.5,
-      "total_line": 44.5,
-      "roof": "dome",
-      "stadium": "U.S. Bank Stadium",
+      "spread_line": 6.0,
+      "total_line": 46.5,
+      "roof": "outdoors",
+      "stadium": "Levi's Stadium",
       "away_snap_leaders": [
         {
-          "player": "Bryce Young",
+          "player": "Matthew Stafford",
           "position": "QB",
-          "snap_pct": 0.97,
-          "prior_season_games": 16
+          "snap_pct": 0.99,
+          "prior_season_games": 17
         },
         {
-          "player": "Chuba Hubbard",
+          "player": "Kyren Williams",
           "position": "RB",
-          "snap_pct": 0.52,
-          "prior_season_games": 12
-        },
-        {
-          "player": "Tetairoa McMillan",
-          "position": "WR",
-          "snap_pct": 0.87,
+          "snap_pct": 0.68,
           "prior_season_games": 17
         },
         {
-          "player": "Jalen Coker",
+          "player": "Blake Corum",
+          "position": "RB",
+          "snap_pct": 0.35,
+          "prior_season_games": 8
+        },
+        {
+          "player": "Tutu Atwell",
           "position": "WR",
-          "snap_pct": 0.69,
-          "prior_season_games": 11
+          "snap_pct": 0.47,
+          "prior_season_games": 4
         },
         {
-          "player": "Brycen Tremayne",
+          "player": "Konata Mumpfield",
           "position": "WR",
-          "snap_pct": 0.5,
-          "prior_season_games": 3
-        },
-        {
-          "player": "Tommy Tremble",
-          "position": "TE",
-          "snap_pct": 0.6,
-          "prior_season_games": 17
-        },
-        {
-          "player": "Mitchell Evans",
-          "position": "TE",
           "snap_pct": 0.45,
-          "prior_season_games": 12
-        }
-      ],
-      "home_snap_leaders": [
-        {
-          "player": "Aaron Jones",
-          "position": "RB",
-          "snap_pct": 0.55,
-          "prior_season_games": 12
-        },
-        {
-          "player": "Jordan Mason",
-          "position": "RB",
-          "snap_pct": 0.55,
           "prior_season_games": 10
         },
         {
-          "player": "Justin Jefferson",
+          "player": "Xavier Smith",
           "position": "WR",
-          "snap_pct": 0.94,
-          "prior_season_games": 17
+          "snap_pct": 0.44,
+          "prior_season_games": 5
         },
         {
-          "player": "Jordan Addison",
-          "position": "WR",
-          "snap_pct": 0.85,
+          "player": "Colby Parkinson",
+          "position": "TE",
+          "snap_pct": 0.63,
           "prior_season_games": 14
         },
         {
-          "player": "T.J. Hockenson",
+          "player": "Tyler Higbee",
           "position": "TE",
-          "snap_pct": 0.78,
-          "prior_season_games": 15
-        },
-        {
-          "player": "Ben Yurosek",
-          "position": "TE",
-          "snap_pct": 0.35,
-          "prior_season_games": 2
+          "snap_pct": 0.55,
+          "prior_season_games": 10
         }
       ],
-      "away_injuries": [
+      "home_snap_leaders": [
         {
-          "player": "Haynes King",
+          "player": "Mac Jones",
           "position": "QB",
-          "status": "Out",
-          "body_part": "Coach's Decision",
-          "practice": null
+          "snap_pct": 1.0,
+          "prior_season_games": 8
         },
         {
-          "player": "Ja'Tavion Sanders",
+          "player": "Brock Purdy",
+          "position": "QB",
+          "snap_pct": 0.98,
+          "prior_season_games": 9
+        },
+        {
+          "player": "Christian McCaffrey",
+          "position": "RB",
+          "snap_pct": 0.83,
+          "prior_season_games": 17
+        },
+        {
+          "player": "Demarcus Robinson",
+          "position": "WR",
+          "snap_pct": 0.49,
+          "prior_season_games": 13
+        },
+        {
+          "player": "George Kittle",
           "position": "TE",
-          "status": "Out",
-          "body_part": "Coach's Decision",
-          "practice": null
+          "snap_pct": 0.87,
+          "prior_season_games": 10
         },
         {
-          "player": "Chris Brazzell II",
-          "position": "WR",
-          "status": "IR",
-          "body_part": "Knee",
-          "practice": null
-        },
-        {
-          "player": "Xavier Legette",
-          "position": "WR",
-          "status": "IR",
-          "body_part": "Knee",
-          "practice": null
+          "player": "Luke Farrell",
+          "position": "TE",
+          "snap_pct": 0.44,
+          "prior_season_games": 10
         }
       ],
+      "away_injuries": [],
       "home_injuries": [
         {
-          "player": "Max Brosmer",
+          "player": "Deebo Samuel Sr.",
+          "position": "WR",
+          "status": "Out",
+          "body_part": "Shoulder",
+          "practice": null
+        },
+        {
+          "player": "Kurtis Rourke",
           "position": "QB",
           "status": "Out",
           "body_part": "Coach's Decision",
           "practice": null
         },
         {
-          "player": "Michael Briscoe",
+          "player": "Keenan Allen",
           "position": "WR",
-          "status": "Out",
+          "status": "Questionable",
           "body_part": "Undisclosed",
           "practice": null
         },
         {
-          "player": "Carson Wentz",
-          "position": "QB",
-          "status": "Out",
-          "body_part": "Coach's Decision",
-          "practice": null
-        },
-        {
-          "player": "Myles Price",
-          "position": "WR",
-          "status": "Out",
-          "body_part": "Groin",
-          "practice": null
-        },
-        {
-          "player": "Demond Claiborne",
-          "position": "RB",
+          "player": "Jake Tonges",
+          "position": "TE",
           "status": "IR",
           "body_part": "Knee",
           "practice": null
         },
         {
-          "player": "Josh Oliver",
-          "position": "TE",
+          "player": "Isaac Guerendo",
+          "position": "RB",
+          "status": "PUP",
+          "body_part": "Pectoral",
+          "practice": null
+        },
+        {
+          "player": "Ricky Pearsall",
+          "position": "WR",
           "status": "IR",
-          "body_part": "Biceps",
+          "body_part": "Knee - PCL",
+          "practice": null
+        },
+        {
+          "player": "De'Zhaun Stribling",
+          "position": "WR",
+          "status": "IR",
+          "body_part": "Ankle",
+          "practice": null
+        },
+        {
+          "player": "Christian Kirk",
+          "position": "WR",
+          "status": "IR",
+          "body_part": "Knee - Meniscus",
           "practice": null
         }
       ],
       "inactives": null
     },
     {
-      "game_id": "2026_13_BUF_NE",
+      "game_id": "2026_14_BUF_GB",
       "away_team": "BUF",
-      "home_team": "NE",
-      "gameday": "2026-12-06",
-      "gametime": "16:25",
-      "spread_line": -8.5,
-      "total_line": 44.5,
+      "home_team": "GB",
+      "gameday": "2026-12-13",
+      "gametime": "20:20",
+      "spread_line": -2.5,
+      "total_line": 49.5,
       "roof": "outdoors",
-      "stadium": "Gillette Stadium",
+      "stadium": "Lambeau Field",
       "away_snap_leaders": [
         {
           "player": "Josh Allen",
@@ -2049,28 +2479,40 @@
       ],
       "home_snap_leaders": [
         {
-          "player": "Rhamondre Stevenson",
-          "position": "RB",
-          "snap_pct": 0.59,
-          "prior_season_games": 14
-        },
-        {
-          "player": "Mack Hollins",
-          "position": "WR",
-          "snap_pct": 0.68,
+          "player": "Jordan Love",
+          "position": "QB",
+          "snap_pct": 0.94,
           "prior_season_games": 15
         },
         {
-          "player": "Kyle Williams",
-          "position": "WR",
-          "snap_pct": 0.56,
-          "prior_season_games": 6
+          "player": "Josh Jacobs",
+          "position": "RB",
+          "snap_pct": 0.64,
+          "prior_season_games": 13
         },
         {
-          "player": "Hunter Henry",
+          "player": "Chris Brooks",
+          "position": "RB",
+          "snap_pct": 0.45,
+          "prior_season_games": 3
+        },
+        {
+          "player": "Christian Watson",
+          "position": "WR",
+          "snap_pct": 0.68,
+          "prior_season_games": 10
+        },
+        {
+          "player": "Matthew Golden",
+          "position": "WR",
+          "snap_pct": 0.57,
+          "prior_season_games": 13
+        },
+        {
+          "player": "Tucker Kraft",
           "position": "TE",
-          "snap_pct": 0.79,
-          "prior_season_games": 17
+          "snap_pct": 0.86,
+          "prior_season_games": 8
         }
       ],
       "away_injuries": [
@@ -2091,98 +2533,61 @@
       ],
       "home_injuries": [
         {
-          "player": "Drake Maye",
-          "position": "QB",
+          "player": "MarShawn Lloyd",
+          "position": "RB",
           "status": "Out",
+          "body_part": "Coach's Decision",
+          "practice": null
+        },
+        {
+          "player": "Matthew Golden",
+          "position": "WR",
+          "status": "Questionable",
           "body_part": "Ankle",
           "practice": null
         },
         {
-          "player": "TreVeyon Henderson",
-          "position": "RB",
+          "player": "Jayden Reed",
+          "position": "WR",
           "status": "IR",
-          "body_part": "Illness",
+          "body_part": "Neck",
           "practice": null
         },
         {
-          "player": "Myles Montgomery",
-          "position": "RB",
+          "player": "Thomas Yassmin",
+          "position": "TE",
           "status": "IR",
           "body_part": "Undisclosed",
           "practice": null
         },
         {
-          "player": "A.J. Brown",
-          "position": "WR",
-          "status": "IR",
-          "body_part": "Hamstring",
+          "player": "Luke Musgrave",
+          "position": "TE",
+          "status": "PUP",
+          "body_part": "Undisclosed",
           "practice": null
         },
         {
-          "player": "Julian Hill",
+          "player": "Josh Whyle",
           "position": "TE",
           "status": "IR",
-          "body_part": "Knee",
+          "body_part": "Concussion",
           "practice": null
         }
       ],
       "inactives": null
     },
     {
-      "game_id": "2026_13_HOU_PIT",
-      "away_team": "HOU",
-      "home_team": "PIT",
-      "gameday": "2026-12-06",
-      "gametime": "20:20",
-      "spread_line": -2.5,
-      "total_line": 36.5,
+      "game_id": "2026_14_PIT_JAX",
+      "away_team": "PIT",
+      "home_team": "JAX",
+      "gameday": "2026-12-14",
+      "gametime": "20:15",
+      "spread_line": 6.5,
+      "total_line": 40.5,
       "roof": "outdoors",
-      "stadium": "Acrisure Stadium",
+      "stadium": "EverBank Stadium",
       "away_snap_leaders": [
-        {
-          "player": "C.J. Stroud",
-          "position": "QB",
-          "snap_pct": 0.91,
-          "prior_season_games": 14
-        },
-        {
-          "player": "Davis Mills",
-          "position": "QB",
-          "snap_pct": 0.81,
-          "prior_season_games": 5
-        },
-        {
-          "player": "Woody Marks",
-          "position": "RB",
-          "snap_pct": 0.59,
-          "prior_season_games": 13
-        },
-        {
-          "player": "Nico Collins",
-          "position": "WR",
-          "snap_pct": 0.77,
-          "prior_season_games": 15
-        },
-        {
-          "player": "Xavier Hutchinson",
-          "position": "WR",
-          "snap_pct": 0.59,
-          "prior_season_games": 16
-        },
-        {
-          "player": "Dalton Schultz",
-          "position": "TE",
-          "snap_pct": 0.71,
-          "prior_season_games": 17
-        },
-        {
-          "player": "Cade Stover",
-          "position": "TE",
-          "snap_pct": 0.5,
-          "prior_season_games": 7
-        }
-      ],
-      "home_snap_leaders": [
         {
           "player": "Mason Rudolph",
           "position": "QB",
@@ -2214,72 +2619,33 @@
           "prior_season_games": 16
         }
       ],
-      "away_injuries": [
+      "home_snap_leaders": [
         {
-          "player": "Kayshon Boutte",
-          "position": "WR",
-          "status": "Out",
-          "body_part": "Hip",
-          "practice": null
-        },
-        {
-          "player": "Nikko Remigio",
-          "position": "WR",
-          "status": "Out",
-          "body_part": "Concussion",
-          "practice": null
-        },
-        {
-          "player": "Jawhar Jordan",
-          "position": "RB",
-          "status": "Out",
-          "body_part": "Undisclosed",
-          "practice": null
-        },
-        {
-          "player": "Noah Whittington",
-          "position": "RB",
-          "status": "Out",
-          "body_part": "Quadriceps",
-          "practice": null
-        },
-        {
-          "player": "Tank Dell",
-          "position": "WR",
-          "status": "Questionable",
-          "body_part": "Shoulder",
-          "practice": null
-        },
-        {
-          "player": "British Brooks",
-          "position": "RB",
-          "status": "IR",
-          "body_part": "Hamstring",
-          "practice": null
-        },
-        {
-          "player": "Jaylin Noel",
-          "position": "WR",
-          "status": "IR",
-          "body_part": "Toe",
-          "practice": null
-        },
-        {
-          "player": "Graham Mertz",
+          "player": "Trevor Lawrence",
           "position": "QB",
-          "status": "IR",
-          "body_part": "Knee - ACL",
-          "practice": null
+          "snap_pct": 0.97,
+          "prior_season_games": 17
         },
         {
-          "player": "Jayden Higgins",
+          "player": "Jakobi Meyers",
           "position": "WR",
-          "status": "IR",
-          "body_part": "Knee - ACL",
-          "practice": null
+          "snap_pct": 0.79,
+          "prior_season_games": 9
+        },
+        {
+          "player": "Travis Hunter",
+          "position": "WR",
+          "snap_pct": 0.66,
+          "prior_season_games": 7
+        },
+        {
+          "player": "Quintin Morris",
+          "position": "TE",
+          "snap_pct": 0.46,
+          "prior_season_games": 5
         }
       ],
-      "home_injuries": [
+      "away_injuries": [
         {
           "player": "Rico Dowdle",
           "position": "RB",
@@ -2316,216 +2682,26 @@
           "practice": null
         }
       ],
-      "inactives": null
-    },
-    {
-      "game_id": "2026_13_DAL_SEA",
-      "away_team": "DAL",
-      "home_team": "SEA",
-      "gameday": "2026-12-07",
-      "gametime": "20:15",
-      "spread_line": 6.0,
-      "total_line": 51.5,
-      "roof": "outdoors",
-      "stadium": "Lumen Field",
-      "away_snap_leaders": [
-        {
-          "player": "Dak Prescott",
-          "position": "QB",
-          "snap_pct": 0.95,
-          "prior_season_games": 17
-        },
-        {
-          "player": "Javonte Williams",
-          "position": "RB",
-          "snap_pct": 0.75,
-          "prior_season_games": 14
-        },
-        {
-          "player": "Hunter Luepke",
-          "position": "RB",
-          "snap_pct": 0.34,
-          "prior_season_games": 2
-        },
-        {
-          "player": "George Pickens",
-          "position": "WR",
-          "snap_pct": 0.81,
-          "prior_season_games": 17
-        },
-        {
-          "player": "CeeDee Lamb",
-          "position": "WR",
-          "snap_pct": 0.78,
-          "prior_season_games": 13
-        },
-        {
-          "player": "Ryan Flournoy",
-          "position": "WR",
-          "snap_pct": 0.54,
-          "prior_season_games": 12
-        },
-        {
-          "player": "Jake Ferguson",
-          "position": "TE",
-          "snap_pct": 0.69,
-          "prior_season_games": 16
-        },
-        {
-          "player": "Luke Schoonmaker",
-          "position": "TE",
-          "snap_pct": 0.39,
-          "prior_season_games": 9
-        },
-        {
-          "player": "Brevyn Spann-Ford",
-          "position": "TE",
-          "snap_pct": 0.37,
-          "prior_season_games": 5
-        }
-      ],
-      "home_snap_leaders": [
-        {
-          "player": "Sam Darnold",
-          "position": "QB",
-          "snap_pct": 0.96,
-          "prior_season_games": 17
-        },
-        {
-          "player": "Zach Charbonnet",
-          "position": "RB",
-          "snap_pct": 0.48,
-          "prior_season_games": 16
-        },
-        {
-          "player": "Jaxon Smith-Njigba",
-          "position": "WR",
-          "snap_pct": 0.77,
-          "prior_season_games": 17
-        },
-        {
-          "player": "Cooper Kupp",
-          "position": "WR",
-          "snap_pct": 0.76,
-          "prior_season_games": 16
-        },
-        {
-          "player": "Rashid Shaheed",
-          "position": "WR",
-          "snap_pct": 0.52,
-          "prior_season_games": 8
-        },
-        {
-          "player": "AJ Barner",
-          "position": "TE",
-          "snap_pct": 0.77,
-          "prior_season_games": 17
-        },
-        {
-          "player": "Eric Saubert",
-          "position": "TE",
-          "snap_pct": 0.43,
-          "prior_season_games": 9
-        },
-        {
-          "player": "Nick Kallerup",
-          "position": "TE",
-          "snap_pct": 0.42,
-          "prior_season_games": 3
-        }
-      ],
-      "away_injuries": [
-        {
-          "player": "Jake Ferguson",
-          "position": "TE",
-          "status": "Out",
-          "body_part": "Knee",
-          "practice": null
-        },
-        {
-          "player": "Jonathan Mingo",
-          "position": "WR",
-          "status": "Out",
-          "body_part": "Ankle",
-          "practice": null
-        },
-        {
-          "player": "KaVontae Turpin",
-          "position": "WR",
-          "status": "Out",
-          "body_part": "Toe",
-          "practice": null
-        },
-        {
-          "player": "Tyler Goodson",
-          "position": "RB",
-          "status": "IR",
-          "body_part": "Knee - ACL + MCL",
-          "practice": null
-        },
-        {
-          "player": "Princeton Fant",
-          "position": "TE",
-          "status": "IR",
-          "body_part": "Knee - ACL + MCL",
-          "practice": null
-        },
-        {
-          "player": "Malik Davis",
-          "position": "RB",
-          "status": "IR",
-          "body_part": "Hip",
-          "practice": null
-        }
-      ],
       "home_injuries": [
         {
-          "player": "Jacardia Wright",
-          "position": "RB",
-          "status": "Out",
-          "body_part": "Foot",
-          "practice": null
-        },
-        {
-          "player": "Jadarian Price",
-          "position": "RB",
-          "status": "Out",
-          "body_part": "Knee - ACL",
-          "practice": null
-        },
-        {
-          "player": "Drew Lock",
-          "position": "QB",
-          "status": "IR",
-          "body_part": "Elbow",
-          "practice": null
-        },
-        {
-          "player": "Jake Bobo",
+          "player": "Parker Washington",
           "position": "WR",
-          "status": "IR",
-          "body_part": "Knee",
-          "practice": null
-        },
-        {
-          "player": "Robbie Ouzts",
-          "position": "RB",
-          "status": "IR",
-          "body_part": "Undisclosed",
-          "practice": null
-        },
-        {
-          "player": "George Holani",
-          "position": "RB",
-          "status": "IR",
-          "body_part": "Knee - MCL",
-          "practice": null
-        },
-        {
-          "player": "Elijah Arroyo",
-          "position": "TE",
-          "status": "IR",
+          "status": "Out",
           "body_part": "Shoulder",
+          "practice": null
+        },
+        {
+          "player": "Brenton Strange",
+          "position": "TE",
+          "status": "Out",
+          "body_part": "Concussion",
+          "practice": null
+        },
+        {
+          "player": "Bhayshul Tuten",
+          "position": "RB",
+          "status": "Out",
+          "body_part": "Ankle",
           "practice": null
         }
       ],

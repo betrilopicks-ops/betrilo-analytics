@@ -2,69 +2,44 @@
   "sport": "NFL",
   "verdict": "ALL GOOD",
   "headline": "All NFL surfaces current.",
-  "checked_at": "2026-12-07T18:45:50.283737",
+  "checked_at": "2026-12-08T06:01:14.851289",
   "cadence_note": "NFL updates weekly (Wed/Thu/Fri). No games Tue-Wed is normal.",
   "surfaces": [
     {
       "name": "nfl_team_rankings",
       "status": "OK",
-      "last_updated": "2026-12-07T18:45:21.021963",
+      "last_updated": "2026-12-08T06:00:19.373601",
       "age_hours": 0.0
     },
     {
       "name": "nfl_schedule",
       "status": "OK",
-      "last_updated": "2026-12-07T18:45:23.017450",
+      "last_updated": "2026-12-08T06:00:21.154620",
       "age_hours": 0.0
     },
     {
       "name": "nfl_player_projections",
       "status": "OK",
-      "last_updated": "2026-12-07T18:45:28.758916",
+      "last_updated": "2026-12-08T06:00:53.261952",
       "age_hours": 0.0
     },
     {
       "name": "nfl_game_matchups",
       "status": "OK",
-      "last_updated": "2026-12-07T18:45:46.620139",
+      "last_updated": "2026-12-08T06:01:12.199544",
       "age_hours": 0.0
     },
     {
       "name": "week_currency",
       "status": "OK",
-      "detail": "Week 13 matches schedule",
-      "published_week": 13
+      "detail": "Week 14 matches schedule",
+      "published_week": 14
     },
     {
       "name": "freeze_status",
       "status": "OK",
-      "detail": "All required freezes present (1 checked)",
-      "freezes": {
-        "wednesday_initial": {
-          "status": "OK",
-          "pick_count": 33,
-          "coverage_ok": true,
-          "frozen_at": "2026-12-02T14:00:29.893032-05:00",
-          "scope": "2026-12-02",
-          "file": "nfl_picks_2026_wk13_wednesday_initial_2026-12-02.csv"
-        },
-        "friday_final": {
-          "status": "OK",
-          "pick_count": 273,
-          "coverage_ok": true,
-          "frozen_at": "2026-12-04T14:01:15.210005-05:00",
-          "scope": "2026-12-04",
-          "file": "nfl_picks_2026_wk13_friday_final_2026-12-04.csv"
-        },
-        "sunday_mnf": {
-          "status": "OK",
-          "pick_count": 27,
-          "coverage_ok": true,
-          "frozen_at": "2026-12-06T10:00:22.476469-05:00",
-          "scope": "2026-12-06",
-          "file": "nfl_picks_2026_wk13_sunday_mnf_2026-12-06.csv"
-        }
-      }
+      "detail": "freeze_status.json is from Week 13 but current week is 14 \u2014 new week, no freezes expected yet",
+      "freezes": {}
     }
   ]
 }
