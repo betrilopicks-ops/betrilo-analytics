@@ -1,10 +1,10 @@
 {
   "result": "PASS",
   "file": "E:\\Betrilo\\NBA\\outputs\\site\\nba_player_projections_latest.json",
-  "run_at": "2026-12-10T15:16:18.871242+00:00",
+  "run_at": "2026-12-10T22:46:53.483691+00:00",
   "slate_date": "2026-12-10",
   "today_et": "2026-12-10",
-  "player_count": 255,
+  "player_count": 254,
   "game_count": 13,
   "checks": {
     "1_slate_date_and_sample": {
@@ -39,15 +39,15 @@
         {
           "player": "Terrence Shannon Jr.",
           "player_id": "1028028501",
-          "proj_pts": 17.0,
+          "proj_pts": 18.0,
           "avg_pts": 6.7,
-          "ratio": 2.55,
+          "ratio": 2.7,
           "exempt": true,
           "current_season_avg": 13.7,
           "current_season_games": 21
         }
       ],
-      "players_checked": 195,
+      "players_checked": 194,
       "players_dropped": 0
     },
     "7_integrity": {
@@ -58,7 +58,7 @@
     },
     "6_7_systemic_guard": {
       "passed": true,
-      "total_players": 255,
+      "total_players": 254,
       "players_dropped": 0,
       "drop_pct": 0.0,
       "threshold": 0.05
@@ -69,30 +69,30 @@
       "rotation_count": 236,
       "median_rotation_pts": 8.0,
       "team_scores": {
-        "NYK": 92.0,
+        "NYK": 93.0,
         "CHA": 92.0,
-        "CHI": 99.0,
+        "CHI": 100.0,
         "ORL": 100.0,
         "IND": 107.0,
         "WAS": 110.0,
         "DET": 94.0,
         "PHI": 102.0,
-        "NOP": 106.0,
+        "NOP": 103.0,
         "BKN": 106.0,
         "CLE": 107.0,
-        "MIA": 107.0,
-        "TOR": 103.0,
+        "MIA": 106.0,
+        "TOR": 104.0,
         "MIL": 109.0,
         "POR": 104.0,
         "DAL": 103.0,
         "OKC": 101.0,
         "PHX": 102.0,
         "DEN": 99.0,
-        "GSW": 105.0,
+        "GSW": 106.0,
         "UTA": 101.0,
         "LAL": 101.0,
-        "MIN": 100.0,
-        "HOU": 101.0,
+        "MIN": 102.0,
+        "HOU": 100.0,
         "LAC": 102.0
       },
       "zero_pts_pct": 0.0,
