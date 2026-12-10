@@ -1,10 +1,10 @@
 {
   "season": 2026,
   "week": 14,
-  "generated_at": "2026-12-08T06:00:53.227869-05:00",
+  "generated_at": "2026-12-10T18:16:34.878995-05:00",
   "week1_mode": false,
   "data_note": "Projections based on 2026 Weeks 1-13 + prior season data",
-  "player_count": 421,
+  "player_count": 459,
   "games": [
     {
       "game_id": "2026_14_MIN_NE",
@@ -132,11 +132,11 @@
         "targets": 3.6
       },
       "lines": {
-        "rec_yds": 28.5,
-        "receptions": 3.5
+        "rec_yds": 22.5,
+        "receptions": 2.5
       },
       "dvp": {
-        "rank": 30,
+        "rank": 29,
         "label": "Avoid"
       },
       "injury": null
@@ -160,7 +160,7 @@
         "targets": 3.9
       },
       "lines": {
-        "rec_yds": 24.5,
+        "rec_yds": 30.5,
         "receptions": 2.5
       },
       "dvp": {
@@ -194,11 +194,7 @@
         "rank": 17,
         "label": "Neutral"
       },
-      "injury": {
-        "status": "Questionable",
-        "body_part": "Knee",
-        "practice": null
-      }
+      "injury": null
     },
     {
       "player_name": "Rhamondre Stevenson",
@@ -224,8 +220,8 @@
       },
       "lines": {
         "rush_yds": 53.5,
-        "rec_yds": 18.5,
-        "receptions": 2.5
+        "rec_yds": 19.5,
+        "receptions": 3.5
       },
       "dvp": {
         "rank": 17,
@@ -252,8 +248,8 @@
         "targets": 3.6
       },
       "lines": {
-        "rec_yds": 22.5,
-        "receptions": 2.5
+        "rec_yds": 21.5,
+        "receptions": 1.5
       },
       "dvp": {
         "rank": 24,
@@ -282,9 +278,9 @@
         "rush_yds": 8.2
       },
       "lines": {
-        "pass_yds": 182.5,
+        "pass_yds": 172.5,
         "pass_tds": 0.5,
-        "rush_yds": 15.5
+        "rush_yds": 16.5
       },
       "dvp": {
         "rank": 31,
@@ -307,7 +303,7 @@
       "projections": {},
       "lines": null,
       "dvp": {
-        "rank": 30,
+        "rank": 29,
         "label": "Avoid"
       },
       "injury": null
@@ -331,18 +327,14 @@
         "targets": 3.7
       },
       "lines": {
-        "rec_yds": 30.5,
-        "receptions": 3.5
+        "rec_yds": 24.5,
+        "receptions": 2.5
       },
       "dvp": {
         "rank": 24,
         "label": "Tough"
       },
-      "injury": {
-        "status": "Questionable",
-        "body_part": "Ankle",
-        "practice": null
-      }
+      "injury": null
     },
     {
       "player_name": "Kyle Williams",
@@ -491,11 +483,11 @@
         "targets": 2.4
       },
       "lines": {
-        "rec_yds": 22.5,
-        "receptions": 2.5
+        "rec_yds": 18.5,
+        "receptions": 1.5
       },
       "dvp": {
-        "rank": 30,
+        "rank": 29,
         "label": "Avoid"
       },
       "injury": null
@@ -522,9 +514,37 @@
         "rush_tds": 0.12
       },
       "lines": {
-        "pass_yds": 235.5,
-        "pass_tds": 1.5
+        "pass_yds": 238.5,
+        "pass_tds": 1.5,
+        "rush_yds": 1.5
       },
+      "dvp": {
+        "rank": 21,
+        "label": "Tough"
+      },
+      "injury": null
+    },
+    {
+      "player_name": "Carson Wentz",
+      "player_id": "00-0032950",
+      "team": "MIN",
+      "position": "QB",
+      "opponent": "NE",
+      "game_id": "2026_14_MIN_NE",
+      "is_home": false,
+      "depth_chart_rank": 3,
+      "usage": {
+        "blend_source": "blended (cw=0.65, pw=0.35)"
+      },
+      "projections": {
+        "pass_yds": 107.9,
+        "pass_tds": 0.66,
+        "completions": 9.6,
+        "pass_att": 17.2,
+        "interceptions": 0.39,
+        "rush_yds": 2.9
+      },
+      "lines": null,
       "dvp": {
         "rank": 21,
         "label": "Tough"
@@ -554,8 +574,8 @@
         "rush_rec_yds": 55.8
       },
       "lines": {
-        "rush_yds": 35.5,
-        "rec_yds": 8.5,
+        "rush_yds": 36.5,
+        "rec_yds": 11.5,
         "receptions": 1.5
       },
       "dvp": {
@@ -611,7 +631,7 @@
         "targets": 4.7
       },
       "lines": {
-        "rec_yds": 43.5,
+        "rec_yds": 39.5,
         "receptions": 4.5
       },
       "dvp": {
@@ -638,7 +658,10 @@
         "receptions": 0.7,
         "targets": 1.3
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 10.5,
+        "receptions": 1.5
+      },
       "dvp": {
         "rank": 15,
         "label": "Neutral"
@@ -664,8 +687,8 @@
         "targets": 7.4
       },
       "lines": {
-        "rec_yds": 83.5,
-        "receptions": 6.5
+        "rec_yds": 86.5,
+        "receptions": 7.5
       },
       "dvp": {
         "rank": 15,
@@ -723,7 +746,9 @@
         "rush_rec_yds": 43.1
       },
       "lines": {
-        "rush_yds": 47.5
+        "rush_yds": 48.5,
+        "rec_yds": 1.5,
+        "receptions": 0.5
       },
       "dvp": {
         "rank": 21,
@@ -750,18 +775,14 @@
         "targets": 4.3
       },
       "lines": {
-        "rec_yds": 34.5,
-        "receptions": 2.5
+        "rec_yds": 41.5,
+        "receptions": 3.5
       },
       "dvp": {
         "rank": 15,
         "label": "Neutral"
       },
-      "injury": {
-        "status": "Questionable",
-        "body_part": "Thumb",
-        "practice": null
-      }
+      "injury": null
     },
     {
       "player_name": "Jeshaun Jones",
@@ -804,7 +825,10 @@
         "receptions": 1.1,
         "targets": 1.9
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 6.5,
+        "receptions": 0.5
+      },
       "dvp": {
         "rank": 15,
         "label": "Neutral"
@@ -829,9 +853,37 @@
         "receptions": 1.7,
         "targets": 2.5
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 4.5,
+        "receptions": 0.5
+      },
       "dvp": {
         "rank": 20,
+        "label": "Tough"
+      },
+      "injury": null
+    },
+    {
+      "player_name": "Max Brosmer",
+      "player_id": "00-0040494",
+      "team": "MIN",
+      "position": "QB",
+      "opponent": "NE",
+      "game_id": "2026_14_MIN_NE",
+      "is_home": false,
+      "depth_chart_rank": 4,
+      "usage": {
+        "blend_source": "blended (cw=0.65, pw=0.35)"
+      },
+      "projections": {
+        "pass_yds": 41.3,
+        "completions": 4.6,
+        "pass_att": 5.9,
+        "rush_yds": 0.3
+      },
+      "lines": null,
+      "dvp": {
+        "rank": 21,
         "label": "Tough"
       },
       "injury": null
@@ -929,7 +981,11 @@
         "targets": 1.8,
         "rush_rec_yds": 75.1
       },
-      "lines": null,
+      "lines": {
+        "rush_yds": 61.5,
+        "rec_yds": 11.5,
+        "receptions": 2.5
+      },
       "dvp": {
         "rank": 29,
         "label": "Avoid"
@@ -957,7 +1013,11 @@
         "rush_yds": 8.7,
         "rush_tds": 0.08
       },
-      "lines": null,
+      "lines": {
+        "pass_yds": 244.5,
+        "pass_tds": 1.5,
+        "rush_yds": 5.5
+      },
       "dvp": {
         "rank": 6,
         "label": "Smash"
@@ -982,7 +1042,10 @@
         "receptions": 3.6,
         "targets": 4.8
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 24.5,
+        "receptions": 2.5
+      },
       "dvp": {
         "rank": 3,
         "label": "Smash"
@@ -1011,7 +1074,11 @@
         "targets": 3.2,
         "rush_rec_yds": 37.9
       },
-      "lines": null,
+      "lines": {
+        "rush_yds": 19.5,
+        "rec_yds": 17.5,
+        "receptions": 2.5
+      },
       "dvp": {
         "rank": 29,
         "label": "Avoid"
@@ -1036,14 +1103,17 @@
         "receptions": 2.0,
         "targets": 3.5
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 23.5,
+        "receptions": 1.5
+      },
       "dvp": {
         "rank": 14,
         "label": "Neutral"
       },
       "injury": {
         "status": "Questionable",
-        "body_part": "Undisclosed",
+        "body_part": "Illness",
         "practice": null
       }
     },
@@ -1065,30 +1135,13 @@
         "receptions": 5.4,
         "targets": 7.7
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 77.5,
+        "receptions": 5.5
+      },
       "dvp": {
         "rank": 14,
         "label": "Neutral"
-      },
-      "injury": null
-    },
-    {
-      "player_name": "Austin Reed",
-      "player_id": "00-0039464",
-      "team": "BAL",
-      "position": "QB",
-      "opponent": "TB",
-      "game_id": "2026_14_TB_BAL",
-      "is_home": true,
-      "depth_chart_rank": 2,
-      "usage": {
-        "blend_source": "positional_prior (dc_rank=2)"
-      },
-      "projections": {},
-      "lines": null,
-      "dvp": {
-        "rank": 6,
-        "label": "Smash"
       },
       "injury": null
     },
@@ -1186,6 +1239,33 @@
         "receptions": 2.0,
         "targets": 4.2
       },
+      "lines": {
+        "rec_yds": 17.5,
+        "receptions": 1.5
+      },
+      "dvp": {
+        "rank": 14,
+        "label": "Neutral"
+      },
+      "injury": null
+    },
+    {
+      "player_name": "Elijah Sarratt",
+      "player_id": "00-0040876",
+      "team": "BAL",
+      "position": "WR",
+      "opponent": "TB",
+      "game_id": "2026_14_TB_BAL",
+      "is_home": true,
+      "depth_chart_rank": 5,
+      "usage": {
+        "blend_source": "current_season_only"
+      },
+      "projections": {
+        "rec_yds": 13.1,
+        "receptions": 1.0,
+        "targets": 2.0
+      },
       "lines": null,
       "dvp": {
         "rank": 14,
@@ -1211,7 +1291,10 @@
         "receptions": 1.3,
         "targets": 1.7
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 10.5,
+        "receptions": 1.5
+      },
       "dvp": {
         "rank": 3,
         "label": "Smash"
@@ -1318,6 +1401,30 @@
         "rush_yds": 17.7,
         "rush_tds": 0.17
       },
+      "lines": {
+        "pass_yds": 203.5,
+        "pass_tds": 1.5,
+        "rush_yds": 15.5
+      },
+      "dvp": {
+        "rank": 2,
+        "label": "Smash"
+      },
+      "injury": null
+    },
+    {
+      "player_name": "Easton Stick",
+      "player_id": "00-0035282",
+      "team": "TB",
+      "position": "QB",
+      "opponent": "BAL",
+      "game_id": "2026_14_TB_BAL",
+      "is_home": false,
+      "depth_chart_rank": 3,
+      "usage": {
+        "blend_source": "positional_prior (dc_rank=3)"
+      },
+      "projections": {},
       "lines": null,
       "dvp": {
         "rank": 2,
@@ -1363,7 +1470,10 @@
         "receptions": 2.9,
         "targets": 4.3
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 24.5,
+        "receptions": 2.5
+      },
       "dvp": {
         "rank": 17,
         "label": "Neutral"
@@ -1378,7 +1488,7 @@
       "opponent": "BAL",
       "game_id": "2026_14_TB_BAL",
       "is_home": false,
-      "depth_chart_rank": 2,
+      "depth_chart_rank": 3,
       "usage": {
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
@@ -1446,7 +1556,11 @@
         "targets": 2.9,
         "rush_rec_yds": 82.4
       },
-      "lines": null,
+      "lines": {
+        "rush_yds": 87.5,
+        "rec_yds": 20.5,
+        "receptions": 3.5
+      },
       "dvp": {
         "rank": 27,
         "label": "Avoid"
@@ -1496,7 +1610,10 @@
         "receptions": 1.1,
         "targets": 2.4
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 11.5,
+        "receptions": 1.5
+      },
       "dvp": {
         "rank": 2,
         "label": "Smash"
@@ -1521,7 +1638,10 @@
         "receptions": 3.9,
         "targets": 6.8
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 45.5,
+        "receptions": 3.5
+      },
       "dvp": {
         "rank": 2,
         "label": "Smash"
@@ -1554,30 +1674,6 @@
       "injury": null
     },
     {
-      "player_name": "Josh Williams",
-      "player_id": "00-0040429",
-      "team": "TB",
-      "position": "RB",
-      "opponent": "BAL",
-      "game_id": "2026_14_TB_BAL",
-      "is_home": false,
-      "depth_chart_rank": 3,
-      "usage": {
-        "blend_source": "blended (cw=0.65, pw=0.35)"
-      },
-      "projections": {
-        "rush_yds": 1.1,
-        "carries": 0.4,
-        "rush_rec_yds": 1.1
-      },
-      "lines": null,
-      "dvp": {
-        "rank": 27,
-        "label": "Avoid"
-      },
-      "injury": null
-    },
-    {
       "player_name": "Ted Hurst III",
       "player_id": "00-0041048",
       "team": "TB",
@@ -1595,7 +1691,10 @@
         "receptions": 2.0,
         "targets": 3.8
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 26.5,
+        "receptions": 1.5
+      },
       "dvp": {
         "rank": 2,
         "label": "Smash"
@@ -1671,12 +1770,19 @@
         "receptions": 2.4,
         "targets": 3.6
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 22.5,
+        "receptions": 2.5
+      },
       "dvp": {
         "rank": 9,
         "label": "Favorable"
       },
-      "injury": null
+      "injury": {
+        "status": "Questionable",
+        "body_part": "Knee",
+        "practice": null
+      }
     },
     {
       "player_name": "Chuba Hubbard",
@@ -1700,9 +1806,13 @@
         "targets": 3.6,
         "rush_rec_yds": 104.9
       },
-      "lines": null,
+      "lines": {
+        "rush_yds": 87.5,
+        "rec_yds": 21.5,
+        "receptions": 3.5
+      },
       "dvp": {
-        "rank": 5,
+        "rank": 6,
         "label": "Smash"
       },
       "injury": null
@@ -1727,7 +1837,11 @@
         "rank": 9,
         "label": "Favorable"
       },
-      "injury": null
+      "injury": {
+        "status": "Questionable",
+        "body_part": "Wrist",
+        "practice": null
+      }
     },
     {
       "player_name": "Tommy Tremble",
@@ -1747,12 +1861,19 @@
         "receptions": 2.4,
         "targets": 3.3
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 17.5,
+        "receptions": 2.5
+      },
       "dvp": {
         "rank": 9,
         "label": "Favorable"
       },
-      "injury": null
+      "injury": {
+        "status": "Questionable",
+        "body_part": "Knee",
+        "practice": null
+      }
     },
     {
       "player_name": "John Metchie III",
@@ -1772,7 +1893,10 @@
         "receptions": 1.9,
         "targets": 2.9
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 8.5,
+        "receptions": 1.5
+      },
       "dvp": {
         "rank": 20,
         "label": "Tough"
@@ -1852,7 +1976,11 @@
         "rush_yds": 7.7,
         "rush_tds": 0.13
       },
-      "lines": null,
+      "lines": {
+        "pass_yds": 246.5,
+        "pass_tds": 1.5,
+        "rush_yds": 5.5
+      },
       "dvp": {
         "rank": 20,
         "label": "Tough"
@@ -1879,10 +2007,37 @@
         "targets": 1.2,
         "rush_rec_yds": 19.5
       },
+      "lines": {
+        "rush_yds": 11.5
+      },
+      "dvp": {
+        "rank": 6,
+        "label": "Smash"
+      },
+      "injury": null
+    },
+    {
+      "player_name": "Ja'Tavion Sanders",
+      "player_id": "00-0039356",
+      "team": "CAR",
+      "position": "TE",
+      "opponent": "NO",
+      "game_id": "2026_14_NO_CAR",
+      "is_home": true,
+      "depth_chart_rank": 5,
+      "usage": {
+        "blend_source": "prior_season_only"
+      },
+      "projections": {
+        "rec_yds": 19.2,
+        "rec_tds": 0.08,
+        "receptions": 2.4,
+        "targets": 2.9
+      },
       "lines": null,
       "dvp": {
-        "rank": 5,
-        "label": "Smash"
+        "rank": 9,
+        "label": "Favorable"
       },
       "injury": null
     },
@@ -1904,7 +2059,10 @@
         "receptions": 3.3,
         "targets": 5.4
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 47.5,
+        "receptions": 3.5
+      },
       "dvp": {
         "rank": 20,
         "label": "Tough"
@@ -1929,7 +2087,10 @@
         "receptions": 4.3,
         "targets": 7.0
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 68.5,
+        "receptions": 5.5
+      },
       "dvp": {
         "rank": 20,
         "label": "Tough"
@@ -1954,7 +2115,10 @@
         "receptions": 1.5,
         "targets": 1.9
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 13.5,
+        "receptions": 1.5
+      },
       "dvp": {
         "rank": 9,
         "label": "Favorable"
@@ -1981,7 +2145,7 @@
       },
       "lines": null,
       "dvp": {
-        "rank": 5,
+        "rank": 6,
         "label": "Smash"
       },
       "injury": null
@@ -2008,8 +2172,28 @@
       },
       "lines": null,
       "dvp": {
-        "rank": 5,
+        "rank": 6,
         "label": "Smash"
+      },
+      "injury": null
+    },
+    {
+      "player_name": "Haynes King",
+      "player_id": "00-0041149",
+      "team": "CAR",
+      "position": "QB",
+      "opponent": "NO",
+      "game_id": "2026_14_NO_CAR",
+      "is_home": true,
+      "depth_chart_rank": 3,
+      "usage": {
+        "blend_source": "positional_prior (dc_rank=3)"
+      },
+      "projections": {},
+      "lines": null,
+      "dvp": {
+        "rank": 20,
+        "label": "Tough"
       },
       "injury": null
     },
@@ -2035,7 +2219,9 @@
         "targets": 3.8,
         "rush_rec_yds": 50.2
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 5.5
+      },
       "dvp": {
         "rank": 1,
         "label": "Smash"
@@ -2060,7 +2246,10 @@
         "receptions": 1.9,
         "targets": 3.0
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 12.5,
+        "receptions": 1.5
+      },
       "dvp": {
         "rank": 13,
         "label": "Favorable"
@@ -2085,7 +2274,10 @@
         "receptions": 3.1,
         "targets": 4.4
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 13.5,
+        "receptions": 1.5
+      },
       "dvp": {
         "rank": 13,
         "label": "Favorable"
@@ -2164,7 +2356,10 @@
         "receptions": 6.2,
         "targets": 9.4
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 56.5,
+        "receptions": 5.5
+      },
       "dvp": {
         "rank": 17,
         "label": "Neutral"
@@ -2192,7 +2387,9 @@
         "targets": 0.9,
         "rush_rec_yds": 55.3
       },
-      "lines": null,
+      "lines": {
+        "rush_yds": 37.5
+      },
       "dvp": {
         "rank": 1,
         "label": "Smash"
@@ -2219,7 +2416,11 @@
         "interceptions": 0.46,
         "rush_yds": 13.4
       },
-      "lines": null,
+      "lines": {
+        "pass_yds": 188.5,
+        "pass_tds": 1.5,
+        "rush_yds": 18.5
+      },
       "dvp": {
         "rank": 16,
         "label": "Neutral"
@@ -2244,7 +2445,10 @@
         "receptions": 3.8,
         "targets": 5.5
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 30.5,
+        "receptions": 2.5
+      },
       "dvp": {
         "rank": 17,
         "label": "Neutral"
@@ -2268,7 +2472,10 @@
         "receptions": 4.3,
         "targets": 5.7
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 30.5,
+        "receptions": 3.5
+      },
       "dvp": {
         "rank": 17,
         "label": "Neutral"
@@ -2325,34 +2532,6 @@
       "injury": null
     },
     {
-      "player_name": "Barion Brown",
-      "player_id": "00-0041099",
-      "team": "NO",
-      "position": "WR",
-      "opponent": "CAR",
-      "game_id": "2026_14_NO_CAR",
-      "is_home": false,
-      "depth_chart_rank": 5,
-      "usage": {
-        "blend_source": "current_season_only"
-      },
-      "projections": {
-        "rec_yds": 10.2,
-        "receptions": 0.5,
-        "targets": 0.5
-      },
-      "lines": null,
-      "dvp": {
-        "rank": 17,
-        "label": "Neutral"
-      },
-      "injury": {
-        "status": "Questionable",
-        "body_part": "Knee",
-        "practice": null
-      }
-    },
-    {
       "player_name": "CJ Donaldson",
       "player_id": "00-0041326",
       "team": "NO",
@@ -2406,7 +2585,11 @@
         "rank": 13,
         "label": "Favorable"
       },
-      "injury": null
+      "injury": {
+        "status": "Questionable",
+        "body_part": "Hip",
+        "practice": null
+      }
     },
     {
       "player_name": "Tylan Wallace",
@@ -2416,7 +2599,7 @@
       "opponent": "ATL",
       "game_id": "2026_14_ATL_CLE",
       "is_home": true,
-      "depth_chart_rank": 5,
+      "depth_chart_rank": 4,
       "usage": {
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
@@ -2481,6 +2664,34 @@
         "label": "Tough"
       },
       "injury": null
+    },
+    {
+      "player_name": "Malachi Corley",
+      "player_id": "00-0039920",
+      "team": "CLE",
+      "position": "WR",
+      "opponent": "ATL",
+      "game_id": "2026_14_ATL_CLE",
+      "is_home": true,
+      "depth_chart_rank": 5,
+      "usage": {
+        "blend_source": "blended (cw=0.65, pw=0.35)"
+      },
+      "projections": {
+        "rec_yds": 3.6,
+        "receptions": 0.4,
+        "targets": 0.5
+      },
+      "lines": null,
+      "dvp": {
+        "rank": 13,
+        "label": "Favorable"
+      },
+      "injury": {
+        "status": "Questionable",
+        "body_part": "Quadriceps",
+        "practice": null
+      }
     },
     {
       "player_name": "Dylan Sampson",
@@ -2557,12 +2768,19 @@
         "receptions": 3.1,
         "targets": 4.5
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 40.5,
+        "receptions": 3.5
+      },
       "dvp": {
         "rank": 22,
         "label": "Tough"
       },
-      "injury": null
+      "injury": {
+        "status": "Questionable",
+        "body_part": "Groin",
+        "practice": null
+      }
     },
     {
       "player_name": "Shedeur Sanders",
@@ -2585,7 +2803,11 @@
         "rush_yds": 16.1,
         "rush_tds": 0.03
       },
-      "lines": null,
+      "lines": {
+        "pass_yds": 184.5,
+        "pass_tds": 1.5,
+        "rush_yds": 26.5
+      },
       "dvp": {
         "rank": 12,
         "label": "Favorable"
@@ -2664,14 +2886,18 @@
         "targets": 2.2,
         "rush_rec_yds": 53.4
       },
-      "lines": null,
+      "lines": {
+        "rush_yds": 50.5,
+        "rec_yds": 10.5,
+        "receptions": 1.5
+      },
       "dvp": {
         "rank": 11,
         "label": "Favorable"
       },
       "injury": {
         "status": "Questionable",
-        "body_part": "Undisclosed",
+        "body_part": "Concussion",
         "practice": null
       }
     },
@@ -2683,7 +2909,7 @@
       "opponent": "ATL",
       "game_id": "2026_14_ATL_CLE",
       "is_home": true,
-      "depth_chart_rank": 1,
+      "depth_chart_rank": 2,
       "usage": {
         "blend_source": "current_season_only"
       },
@@ -2693,9 +2919,36 @@
         "receptions": 2.7,
         "targets": 4.8
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 29.5,
+        "receptions": 2.5
+      },
       "dvp": {
         "rank": 13,
+        "label": "Favorable"
+      },
+      "injury": {
+        "status": "Questionable",
+        "body_part": "Quadriceps",
+        "practice": null
+      }
+    },
+    {
+      "player_name": "Taylen Green",
+      "player_id": "00-0041092",
+      "team": "CLE",
+      "position": "QB",
+      "opponent": "ATL",
+      "game_id": "2026_14_ATL_CLE",
+      "is_home": true,
+      "depth_chart_rank": 3,
+      "usage": {
+        "blend_source": "positional_prior (dc_rank=3)"
+      },
+      "projections": {},
+      "lines": null,
+      "dvp": {
+        "rank": 12,
         "label": "Favorable"
       },
       "injury": null
@@ -2728,7 +2981,7 @@
       "opponent": "ATL",
       "game_id": "2026_14_ATL_CLE",
       "is_home": true,
-      "depth_chart_rank": 2,
+      "depth_chart_rank": 1,
       "usage": {
         "blend_source": "current_season_only"
       },
@@ -2738,7 +2991,10 @@
         "receptions": 3.4,
         "targets": 5.2
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 35.5,
+        "receptions": 3.5
+      },
       "dvp": {
         "rank": 13,
         "label": "Favorable"
@@ -2753,7 +3009,7 @@
       "opponent": "CLE",
       "game_id": "2026_14_ATL_CLE",
       "is_home": false,
-      "depth_chart_rank": 2,
+      "depth_chart_rank": 1,
       "usage": {
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
@@ -2765,7 +3021,11 @@
         "interceptions": 0.25,
         "rush_yds": 1.1
       },
-      "lines": null,
+      "lines": {
+        "pass_yds": 171.5,
+        "pass_tds": 0.5,
+        "rush_yds": 1.5
+      },
       "dvp": {
         "rank": 29,
         "label": "Avoid"
@@ -2795,11 +3055,7 @@
         "rank": 16,
         "label": "Neutral"
       },
-      "injury": {
-        "status": "Questionable",
-        "body_part": "Concussion",
-        "practice": null
-      }
+      "injury": null
     },
     {
       "player_name": "Olamide Zaccheaus",
@@ -2921,7 +3177,10 @@
         "receptions": 2.6,
         "targets": 3.8
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 23.5,
+        "receptions": 2.5
+      },
       "dvp": {
         "rank": 16,
         "label": "Neutral"
@@ -2946,16 +3205,15 @@
         "receptions": 3.8,
         "targets": 6.6
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 56.5,
+        "receptions": 4.5
+      },
       "dvp": {
         "rank": 27,
         "label": "Avoid"
       },
-      "injury": {
-        "status": "Questionable",
-        "body_part": "Arm",
-        "practice": null
-      }
+      "injury": null
     },
     {
       "player_name": "Nick Muse",
@@ -2983,6 +3241,38 @@
       "injury": null
     },
     {
+      "player_name": "Jahan Dotson",
+      "player_id": "00-0037741",
+      "team": "ATL",
+      "position": "WR",
+      "opponent": "CLE",
+      "game_id": "2026_14_ATL_CLE",
+      "is_home": false,
+      "depth_chart_rank": 2,
+      "usage": {
+        "blend_source": "blended (cw=0.65, pw=0.35)"
+      },
+      "projections": {
+        "rec_yds": 24.2,
+        "rec_tds": 0.11,
+        "receptions": 1.2,
+        "targets": 2.5
+      },
+      "lines": {
+        "rec_yds": 20.5,
+        "receptions": 1.5
+      },
+      "dvp": {
+        "rank": 27,
+        "label": "Avoid"
+      },
+      "injury": {
+        "status": "Questionable",
+        "body_part": "Hamstring",
+        "practice": null
+      }
+    },
+    {
       "player_name": "Bijan Robinson",
       "player_id": "00-0038542",
       "team": "ATL",
@@ -3004,7 +3294,11 @@
         "targets": 4.0,
         "rush_rec_yds": 95.2
       },
-      "lines": null,
+      "lines": {
+        "rush_yds": 92.5,
+        "rec_yds": 29.5,
+        "receptions": 3.5
+      },
       "dvp": {
         "rank": 16,
         "label": "Neutral"
@@ -3061,7 +3355,11 @@
         "rank": 27,
         "label": "Avoid"
       },
-      "injury": null
+      "injury": {
+        "status": "Questionable",
+        "body_part": "Hamstring",
+        "practice": null
+      }
     },
     {
       "player_name": "Jam Miller",
@@ -3087,6 +3385,31 @@
       "dvp": {
         "rank": 16,
         "label": "Neutral"
+      },
+      "injury": null
+    },
+    {
+      "player_name": "Jack Strand",
+      "player_id": "00-0041194",
+      "team": "ATL",
+      "position": "QB",
+      "opponent": "CLE",
+      "game_id": "2026_14_ATL_CLE",
+      "is_home": false,
+      "depth_chart_rank": 2,
+      "usage": {
+        "blend_source": "current_season_only"
+      },
+      "projections": {
+        "pass_yds": 42.9,
+        "completions": 5.6,
+        "pass_att": 11.8,
+        "rush_yds": 12.6
+      },
+      "lines": null,
+      "dvp": {
+        "rank": 29,
+        "label": "Avoid"
       },
       "injury": null
     },
@@ -3127,15 +3450,19 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "pass_yds": 363.2,
-        "pass_tds": 2.46,
-        "completions": 28.5,
-        "pass_att": 40.1,
+        "pass_yds": 356.5,
+        "pass_tds": 2.42,
+        "completions": 28.0,
+        "pass_att": 39.3,
         "interceptions": 0.96,
         "rush_yds": 4.5,
         "rush_tds": 0.06
       },
-      "lines": null,
+      "lines": {
+        "pass_yds": 282.5,
+        "pass_tds": 2.5,
+        "rush_yds": 1.5
+      },
       "dvp": {
         "rank": 3,
         "label": "Smash"
@@ -3155,10 +3482,10 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "pass_yds": 36.6,
-        "pass_tds": 0.14,
-        "completions": 3.5,
-        "pass_att": 4.5,
+        "pass_yds": 36.0,
+        "pass_tds": 0.13,
+        "completions": 3.4,
+        "pass_att": 4.4,
         "interceptions": 0.05,
         "rush_tds": 0.11
       },
@@ -3182,7 +3509,7 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 13.3,
+        "rec_yds": 13.1,
         "rec_tds": 0.04,
         "receptions": 1.3,
         "targets": 1.7
@@ -3207,9 +3534,9 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 11.3,
+        "rec_yds": 11.1,
         "rec_tds": 0.12,
-        "receptions": 1.5,
+        "receptions": 1.4,
         "targets": 1.9
       },
       "lines": null,
@@ -3232,12 +3559,15 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 120.6,
-        "rec_tds": 0.89,
-        "receptions": 9.6,
-        "targets": 12.0
+        "rec_yds": 118.4,
+        "rec_tds": 0.88,
+        "receptions": 9.4,
+        "targets": 11.7
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 80.5,
+        "receptions": 6.5
+      },
       "dvp": {
         "rank": 1,
         "label": "Smash"
@@ -3257,21 +3587,20 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 90.2,
-        "rec_tds": 0.64,
-        "receptions": 5.1,
-        "targets": 7.2
+        "rec_yds": 88.5,
+        "rec_tds": 0.63,
+        "receptions": 5.0,
+        "targets": 7.1
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 61.5,
+        "receptions": 3.5
+      },
       "dvp": {
         "rank": 1,
         "label": "Smash"
       },
-      "injury": {
-        "status": "Questionable",
-        "body_part": "Arm",
-        "practice": null
-      }
+      "injury": null
     },
     {
       "player_name": "Tay Martin",
@@ -3286,10 +3615,10 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 12.9,
+        "rec_yds": 12.6,
         "rec_tds": 0.14,
         "receptions": 0.6,
-        "targets": 0.7
+        "targets": 0.6
       },
       "lines": null,
       "dvp": {
@@ -3317,7 +3646,7 @@
       },
       "lines": null,
       "dvp": {
-        "rank": 19,
+        "rank": 18,
         "label": "Neutral"
       },
       "injury": null
@@ -3335,12 +3664,15 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 51.2,
-        "rec_tds": 0.52,
-        "receptions": 4.5,
-        "targets": 6.4
+        "rec_yds": 50.3,
+        "rec_tds": 0.51,
+        "receptions": 4.4,
+        "targets": 6.3
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 41.5,
+        "receptions": 3.5
+      },
       "dvp": {
         "rank": 26,
         "label": "Tough"
@@ -3360,18 +3692,22 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rush_yds": 119.1,
-        "rush_tds": 1.46,
-        "carries": 24.2,
-        "rec_yds": 45.2,
-        "rec_tds": 0.25,
-        "receptions": 4.5,
-        "targets": 6.6,
-        "rush_rec_yds": 164.3
+        "rush_yds": 116.9,
+        "rush_tds": 1.43,
+        "carries": 23.7,
+        "rec_yds": 44.4,
+        "rec_tds": 0.24,
+        "receptions": 4.4,
+        "targets": 6.4,
+        "rush_rec_yds": 161.3
       },
-      "lines": null,
+      "lines": {
+        "rush_yds": 89.5,
+        "rec_yds": 28.5,
+        "receptions": 3.5
+      },
       "dvp": {
-        "rank": 19,
+        "rank": 18,
         "label": "Neutral"
       },
       "injury": {
@@ -3393,16 +3729,16 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rush_yds": 15.4,
-        "carries": 3.7,
-        "rec_yds": 5.7,
+        "rush_yds": 15.2,
+        "carries": 3.6,
+        "rec_yds": 5.6,
         "receptions": 0.7,
-        "targets": 1.0,
-        "rush_rec_yds": 21.1
+        "targets": 0.9,
+        "rush_rec_yds": 20.8
       },
       "lines": null,
       "dvp": {
-        "rank": 19,
+        "rank": 18,
         "label": "Neutral"
       },
       "injury": null
@@ -3420,12 +3756,15 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 29.0,
-        "rec_tds": 0.3,
+        "rec_yds": 28.4,
+        "rec_tds": 0.29,
         "receptions": 1.5,
         "targets": 3.0
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 14.5,
+        "receptions": 1.5
+      },
       "dvp": {
         "rank": 1,
         "label": "Smash"
@@ -3445,10 +3784,10 @@
         "blend_source": "prior_season_only"
       },
       "projections": {
-        "pass_yds": 78.7,
-        "pass_tds": 1.02,
-        "completions": 6.3,
-        "pass_att": 8.2,
+        "pass_yds": 77.2,
+        "pass_tds": 1.0,
+        "completions": 6.2,
+        "pass_att": 8.1,
         "interceptions": 0.39,
         "rush_yds": 1.1
       },
@@ -3472,12 +3811,15 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 39.3,
-        "rec_tds": 0.14,
+        "rec_yds": 38.5,
+        "rec_tds": 0.13,
         "receptions": 2.5,
-        "targets": 4.8
+        "targets": 4.7
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 15.5,
+        "receptions": 1.5
+      },
       "dvp": {
         "rank": 6,
         "label": "Smash"
@@ -3497,44 +3839,23 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rush_yds": 68.1,
-        "rush_tds": 0.5,
-        "carries": 17.2,
-        "rec_yds": 16.5,
+        "rush_yds": 66.9,
+        "rush_tds": 0.49,
+        "carries": 16.9,
+        "rec_yds": 16.2,
         "rec_tds": 0.06,
-        "receptions": 2.6,
-        "targets": 3.5,
-        "rush_rec_yds": 84.6
+        "receptions": 2.5,
+        "targets": 3.4,
+        "rush_rec_yds": 83.1
       },
-      "lines": null,
+      "lines": {
+        "rush_yds": 67.5,
+        "rec_yds": 17.5,
+        "receptions": 3.5
+      },
       "dvp": {
         "rank": 30,
         "label": "Avoid"
-      },
-      "injury": null
-    },
-    {
-      "player_name": "K.J. Osborn",
-      "player_id": "00-0036345",
-      "team": "TEN",
-      "position": "WR",
-      "opponent": "DET",
-      "game_id": "2026_14_TEN_DET",
-      "is_home": false,
-      "depth_chart_rank": 5,
-      "usage": {
-        "blend_source": "blended (cw=0.65, pw=0.35)"
-      },
-      "projections": {
-        "rec_yds": 1.1,
-        "rec_tds": 0.02,
-        "receptions": 0.1,
-        "targets": 0.4
-      },
-      "lines": null,
-      "dvp": {
-        "rank": 6,
-        "label": "Smash"
       },
       "injury": null
     },
@@ -3553,11 +3874,11 @@
       "projections": {
         "rec_yds": 2.6,
         "receptions": 0.3,
-        "targets": 1.4
+        "targets": 1.3
       },
       "lines": null,
       "dvp": {
-        "rank": 5,
+        "rank": 4,
         "label": "Smash"
       },
       "injury": null
@@ -3601,14 +3922,17 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 15.7,
+        "rec_yds": 15.4,
         "rec_tds": 0.13,
         "receptions": 1.7,
         "targets": 2.6
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 9.5,
+        "receptions": 1.5
+      },
       "dvp": {
-        "rank": 5,
+        "rank": 4,
         "label": "Smash"
       },
       "injury": null
@@ -3633,7 +3957,7 @@
       },
       "lines": null,
       "dvp": {
-        "rank": 5,
+        "rank": 4,
         "label": "Smash"
       },
       "injury": null
@@ -3651,12 +3975,15 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 35.8,
-        "rec_tds": 0.29,
+        "rec_yds": 35.2,
+        "rec_tds": 0.28,
         "receptions": 2.5,
-        "targets": 5.0
+        "targets": 4.9
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 32.5,
+        "receptions": 2.5
+      },
       "dvp": {
         "rank": 6,
         "label": "Smash"
@@ -3676,11 +4003,14 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 21.8,
-        "receptions": 2.5,
-        "targets": 3.4
+        "rec_yds": 21.4,
+        "receptions": 2.4,
+        "targets": 3.3
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 32.5,
+        "receptions": 3.5
+      },
       "dvp": {
         "rank": 6,
         "label": "Smash"
@@ -3700,14 +4030,17 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 24.2,
+        "rec_yds": 23.8,
         "rec_tds": 0.04,
-        "receptions": 2.8,
+        "receptions": 2.7,
         "targets": 4.0
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 20.5,
+        "receptions": 2.5
+      },
       "dvp": {
-        "rank": 5,
+        "rank": 4,
         "label": "Smash"
       },
       "injury": null
@@ -3725,15 +4058,19 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "pass_yds": 231.7,
-        "pass_tds": 1.21,
-        "completions": 22.5,
-        "pass_att": 32.8,
+        "pass_yds": 227.4,
+        "pass_tds": 1.19,
+        "completions": 22.1,
+        "pass_att": 32.2,
         "interceptions": 0.46,
         "rush_yds": 13.6,
         "rush_tds": 0.29
       },
-      "lines": null,
+      "lines": {
+        "pass_yds": 241.5,
+        "pass_tds": 1.5,
+        "rush_yds": 16.5
+      },
       "dvp": {
         "rank": 4,
         "label": "Smash"
@@ -3753,9 +4090,9 @@
         "blend_source": "current_season_only"
       },
       "projections": {
-        "rush_yds": 4.5,
-        "carries": 2.3,
-        "rush_rec_yds": 4.5
+        "rush_yds": 4.4,
+        "carries": 2.2,
+        "rush_rec_yds": 4.4
       },
       "lines": null,
       "dvp": {
@@ -3777,12 +4114,15 @@
         "blend_source": "current_season_only"
       },
       "projections": {
-        "rec_yds": 102.7,
-        "rec_tds": 0.39,
-        "receptions": 6.4,
-        "targets": 9.8
+        "rec_yds": 100.8,
+        "rec_tds": 0.38,
+        "receptions": 6.3,
+        "targets": 9.6
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 77.5,
+        "receptions": 5.5
+      },
       "dvp": {
         "rank": 6,
         "label": "Smash"
@@ -3802,9 +4142,9 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 1.6,
+        "rec_yds": 1.4,
         "receptions": 0.1,
-        "targets": 0.5
+        "targets": 0.4
       },
       "lines": null,
       "dvp": {
@@ -3826,10 +4166,10 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 28.2,
-        "rec_tds": 0.07,
-        "receptions": 2.7,
-        "targets": 4.0
+        "rec_yds": 26.3,
+        "rec_tds": 0.06,
+        "receptions": 2.5,
+        "targets": 3.7
       },
       "lines": null,
       "dvp": {
@@ -3851,10 +4191,10 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 18.6,
-        "rec_tds": 0.15,
-        "receptions": 1.1,
-        "targets": 1.9
+        "rec_yds": 17.3,
+        "rec_tds": 0.14,
+        "receptions": 1.0,
+        "targets": 1.8
       },
       "lines": null,
       "dvp": {
@@ -3862,6 +4202,34 @@
         "label": "Favorable"
       },
       "injury": null
+    },
+    {
+      "player_name": "Jared Wayne",
+      "player_id": "00-0038728",
+      "team": "MIA",
+      "position": "WR",
+      "opponent": "CHI",
+      "game_id": "2026_14_CHI_MIA",
+      "is_home": true,
+      "depth_chart_rank": 5,
+      "usage": {
+        "blend_source": "blended (cw=0.65, pw=0.35)"
+      },
+      "projections": {
+        "rec_yds": 12.9,
+        "receptions": 0.9,
+        "targets": 1.8
+      },
+      "lines": null,
+      "dvp": {
+        "rank": 10,
+        "label": "Favorable"
+      },
+      "injury": {
+        "status": "Questionable",
+        "body_part": "Quadriceps",
+        "practice": null
+      }
     },
     {
       "player_name": "Jaylen Wright",
@@ -3876,13 +4244,13 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rush_yds": 13.4,
+        "rush_yds": 12.4,
         "rush_tds": 0.05,
-        "carries": 4.4,
-        "rec_yds": 2.5,
-        "receptions": 0.5,
-        "targets": 0.8,
-        "rush_rec_yds": 15.9
+        "carries": 4.1,
+        "rec_yds": 2.3,
+        "receptions": 0.4,
+        "targets": 0.7,
+        "rush_rec_yds": 14.7
       },
       "lines": null,
       "dvp": {
@@ -3904,10 +4272,10 @@
         "blend_source": "current_season_only"
       },
       "projections": {
-        "pass_yds": 172.6,
-        "pass_tds": 0.45,
-        "completions": 16.3,
-        "pass_att": 31.3,
+        "pass_yds": 160.7,
+        "pass_tds": 0.42,
+        "completions": 15.2,
+        "pass_att": 29.2,
         "interceptions": 0.25,
         "rush_yds": 6.9,
         "rush_tds": 0.26
@@ -3932,14 +4300,14 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rush_yds": 45.4,
-        "rush_tds": 0.27,
-        "carries": 9.7,
-        "rec_yds": 6.8,
+        "rush_yds": 42.3,
+        "rush_tds": 0.25,
+        "carries": 9.0,
+        "rec_yds": 6.3,
         "rec_tds": 0.01,
-        "receptions": 1.3,
-        "targets": 1.7,
-        "rush_rec_yds": 52.2
+        "receptions": 1.2,
+        "targets": 1.5,
+        "rush_rec_yds": 48.6
       },
       "lines": null,
       "dvp": {
@@ -3965,10 +4333,10 @@
         "blend_source": "prior_season_only"
       },
       "projections": {
-        "pass_yds": 103.3,
-        "pass_tds": 0.25,
-        "completions": 11.3,
-        "pass_att": 20.7,
+        "pass_yds": 96.2,
+        "pass_tds": 0.23,
+        "completions": 10.5,
+        "pass_att": 19.2,
         "interceptions": 0.14,
         "rush_yds": 7.0
       },
@@ -3976,6 +4344,26 @@
       "dvp": {
         "rank": 11,
         "label": "Favorable"
+      },
+      "injury": null
+    },
+    {
+      "player_name": "Justin Joly",
+      "player_id": "00-0041077",
+      "team": "MIA",
+      "position": "TE",
+      "opponent": "CHI",
+      "game_id": "2026_14_CHI_MIA",
+      "is_home": true,
+      "depth_chart_rank": 3,
+      "usage": {
+        "blend_source": "positional_prior (dc_rank=3)"
+      },
+      "projections": {},
+      "lines": null,
+      "dvp": {
+        "rank": 19,
+        "label": "Neutral"
       },
       "injury": null
     },
@@ -3992,12 +4380,12 @@
         "blend_source": "current_season_only"
       },
       "projections": {
-        "rush_yds": 6.8,
-        "carries": 1.8,
-        "rec_yds": 4.6,
+        "rush_yds": 6.3,
+        "carries": 1.7,
+        "rec_yds": 4.3,
         "receptions": 0.3,
         "targets": 0.3,
-        "rush_rec_yds": 11.4
+        "rush_rec_yds": 10.6
       },
       "lines": null,
       "dvp": {
@@ -4019,10 +4407,10 @@
         "blend_source": "current_season_only"
       },
       "projections": {
-        "rec_yds": 8.5,
-        "receptions": 0.8,
-        "targets": 1.1,
-        "rush_rec_yds": 8.5
+        "rec_yds": 7.9,
+        "receptions": 0.7,
+        "targets": 1.0,
+        "rush_rec_yds": 7.9
       },
       "lines": null,
       "dvp": {
@@ -4044,10 +4432,10 @@
         "blend_source": "current_season_only"
       },
       "projections": {
-        "rec_yds": 59.4,
-        "rec_tds": 0.21,
-        "receptions": 3.1,
-        "targets": 6.1
+        "rec_yds": 55.3,
+        "rec_tds": 0.2,
+        "receptions": 2.9,
+        "targets": 5.7
       },
       "lines": null,
       "dvp": {
@@ -4069,9 +4457,9 @@
         "blend_source": "current_season_only"
       },
       "projections": {
-        "rec_yds": 4.8,
-        "receptions": 0.6,
-        "targets": 1.1
+        "rec_yds": 4.5,
+        "receptions": 0.5,
+        "targets": 1.0
       },
       "lines": null,
       "dvp": {
@@ -4093,10 +4481,10 @@
         "blend_source": "current_season_only"
       },
       "projections": {
-        "rec_yds": 20.1,
-        "rec_tds": 0.09,
-        "receptions": 1.4,
-        "targets": 3.1
+        "rec_yds": 18.7,
+        "rec_tds": 0.08,
+        "receptions": 1.3,
+        "targets": 2.9
       },
       "lines": null,
       "dvp": {
@@ -4118,15 +4506,43 @@
         "blend_source": "current_season_only"
       },
       "projections": {
-        "rec_yds": 10.1,
-        "rec_tds": 0.18,
-        "receptions": 1.0,
-        "targets": 2.9
+        "rec_yds": 9.4,
+        "rec_tds": 0.16,
+        "receptions": 0.9,
+        "targets": 2.7
       },
       "lines": null,
       "dvp": {
         "rank": 10,
         "label": "Favorable"
+      },
+      "injury": null
+    },
+    {
+      "player_name": "Case Keenum",
+      "player_id": "00-0028986",
+      "team": "CHI",
+      "position": "QB",
+      "opponent": "MIA",
+      "game_id": "2026_14_CHI_MIA",
+      "is_home": false,
+      "depth_chart_rank": 3,
+      "usage": {
+        "blend_source": "current_season_only"
+      },
+      "projections": {
+        "pass_yds": 153.2,
+        "pass_tds": 0.98,
+        "completions": 15.3,
+        "pass_att": 22.9,
+        "interceptions": 0.5,
+        "rush_yds": 3.9,
+        "rush_tds": 0.49
+      },
+      "lines": null,
+      "dvp": {
+        "rank": 18,
+        "label": "Neutral"
       },
       "injury": null
     },
@@ -4143,12 +4559,15 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 21.4,
+        "rec_yds": 19.9,
         "rec_tds": 0.08,
-        "receptions": 2.3,
-        "targets": 2.8
+        "receptions": 2.1,
+        "targets": 2.6
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 20.5,
+        "receptions": 2.5
+      },
       "dvp": {
         "rank": 25,
         "label": "Tough"
@@ -4168,13 +4587,16 @@
         "blend_source": "current_season_only"
       },
       "projections": {
-        "rec_yds": 13.9,
-        "receptions": 1.4,
-        "targets": 2.6
+        "rec_yds": 12.9,
+        "receptions": 1.3,
+        "targets": 2.4
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 11.5,
+        "receptions": 1.5
+      },
       "dvp": {
-        "rank": 4,
+        "rank": 5,
         "label": "Smash"
       },
       "injury": null
@@ -4192,12 +4614,12 @@
         "blend_source": "current_season_only"
       },
       "projections": {
-        "rush_yds": 36.5,
-        "carries": 4.6,
-        "rec_yds": 5.9,
-        "receptions": 0.7,
+        "rush_yds": 34.0,
+        "carries": 4.3,
+        "rec_yds": 5.5,
+        "receptions": 0.6,
         "targets": 0.6,
-        "rush_rec_yds": 42.4
+        "rush_rec_yds": 39.5
       },
       "lines": null,
       "dvp": {
@@ -4219,21 +4641,29 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rush_yds": 62.8,
-        "rush_tds": 0.71,
-        "carries": 15.1,
-        "rec_yds": 22.4,
+        "rush_yds": 58.5,
+        "rush_tds": 0.66,
+        "carries": 14.0,
+        "rec_yds": 20.8,
         "rec_tds": 0.06,
-        "receptions": 2.6,
-        "targets": 3.0,
-        "rush_rec_yds": 85.2
+        "receptions": 2.4,
+        "targets": 2.8,
+        "rush_rec_yds": 79.3
       },
-      "lines": null,
+      "lines": {
+        "rush_yds": 55.5,
+        "rec_yds": 13.5,
+        "receptions": 2.5
+      },
       "dvp": {
         "rank": 9,
         "label": "Favorable"
       },
-      "injury": null
+      "injury": {
+        "status": "Questionable",
+        "body_part": "Knee",
+        "practice": null
+      }
     },
     {
       "player_name": "Tyson Bagent",
@@ -4248,9 +4678,9 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "pass_yds": 87.8,
-        "completions": 8.9,
-        "pass_att": 13.4,
+        "pass_yds": 81.7,
+        "completions": 8.3,
+        "pass_att": 12.4,
         "rush_yds": 3.6
       },
       "lines": null,
@@ -4273,40 +4703,18 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rush_yds": 10.4,
-        "rush_tds": 0.12,
-        "carries": 2.9,
-        "rec_yds": 8.2,
-        "receptions": 0.9,
-        "targets": 1.0,
-        "rush_rec_yds": 18.6
+        "rush_yds": 9.7,
+        "rush_tds": 0.11,
+        "carries": 2.7,
+        "rec_yds": 7.6,
+        "receptions": 0.8,
+        "targets": 0.9,
+        "rush_rec_yds": 17.3
       },
       "lines": null,
       "dvp": {
         "rank": 9,
         "label": "Favorable"
-      },
-      "injury": null
-    },
-    {
-      "player_name": "Qadir Ismail",
-      "player_id": "00-0039843",
-      "team": "CHI",
-      "position": "TE",
-      "opponent": "MIA",
-      "game_id": "2026_14_CHI_MIA",
-      "is_home": false,
-      "depth_chart_rank": 4,
-      "usage": {
-        "blend_source": "current_season_only"
-      },
-      "projections": {
-        "targets": 1.0
-      },
-      "lines": null,
-      "dvp": {
-        "rank": 4,
-        "label": "Smash"
       },
       "injury": null
     },
@@ -4323,24 +4731,24 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "pass_yds": 227.4,
-        "pass_tds": 1.68,
-        "completions": 19.8,
-        "pass_att": 30.6,
+        "pass_yds": 211.7,
+        "pass_tds": 1.56,
+        "completions": 18.5,
+        "pass_att": 28.5,
         "interceptions": 0.8,
         "rush_yds": 16.3,
         "rush_tds": 0.18
       },
-      "lines": null,
+      "lines": {
+        "pass_yds": 227.5,
+        "pass_tds": 1.5,
+        "rush_yds": 11.5
+      },
       "dvp": {
         "rank": 18,
         "label": "Neutral"
       },
-      "injury": {
-        "status": "Questionable",
-        "body_part": "Finger",
-        "practice": null
-      }
+      "injury": null
     },
     {
       "player_name": "Rome Odunze",
@@ -4355,12 +4763,15 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 52.9,
-        "rec_tds": 0.38,
-        "receptions": 3.3,
-        "targets": 5.0
+        "rec_yds": 49.2,
+        "rec_tds": 0.36,
+        "receptions": 3.1,
+        "targets": 4.6
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 51.5,
+        "receptions": 3.5
+      },
       "dvp": {
         "rank": 25,
         "label": "Tough"
@@ -4380,15 +4791,17 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rush_yds": 50.2,
-        "rush_tds": 0.5,
-        "carries": 10.5,
-        "rec_yds": 8.9,
+        "rush_yds": 46.8,
+        "rush_tds": 0.46,
+        "carries": 9.8,
+        "rec_yds": 8.3,
         "receptions": 0.9,
-        "targets": 1.2,
-        "rush_rec_yds": 59.1
+        "targets": 1.1,
+        "rush_rec_yds": 55.1
       },
-      "lines": null,
+      "lines": {
+        "rush_yds": 49.5
+      },
       "dvp": {
         "rank": 9,
         "label": "Favorable"
@@ -4408,8 +4821,8 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 3.2,
-        "rec_tds": 0.15,
+        "rec_yds": 2.9,
+        "rec_tds": 0.14,
         "receptions": 0.3,
         "targets": 0.5
       },
@@ -4433,12 +4846,15 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 43.8,
-        "rec_tds": 0.23,
-        "receptions": 3.4,
-        "targets": 4.3
+        "rec_yds": 40.8,
+        "rec_tds": 0.22,
+        "receptions": 3.2,
+        "targets": 4.0
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 56.5,
+        "receptions": 4.5
+      },
       "dvp": {
         "rank": 25,
         "label": "Tough"
@@ -4458,12 +4874,15 @@
         "blend_source": "current_season_only"
       },
       "projections": {
-        "rec_yds": 11.8,
+        "rec_yds": 11.0,
         "rec_tds": 0.08,
-        "receptions": 0.9,
+        "receptions": 0.8,
         "targets": 1.1
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 17.5,
+        "receptions": 1.5
+      },
       "dvp": {
         "rank": 25,
         "label": "Tough"
@@ -4483,13 +4902,16 @@
         "blend_source": "current_season_only"
       },
       "projections": {
-        "rec_yds": 12.2,
-        "receptions": 1.3,
-        "targets": 1.6
+        "rec_yds": 11.4,
+        "receptions": 1.2,
+        "targets": 1.5
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 13.5,
+        "receptions": 1.5
+      },
       "dvp": {
-        "rank": 4,
+        "rank": 5,
         "label": "Smash"
       },
       "injury": null
@@ -4515,7 +4937,11 @@
         "rush_yds": 6.2,
         "rush_tds": 0.01
       },
-      "lines": null,
+      "lines": {
+        "pass_yds": 200.5,
+        "pass_tds": 1.5,
+        "rush_yds": 4.5
+      },
       "dvp": {
         "rank": 19,
         "label": "Neutral"
@@ -4618,10 +5044,37 @@
         "receptions": 4.9,
         "targets": 8.1
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 49.5,
+        "receptions": 4.5
+      },
       "dvp": {
         "rank": 23,
         "label": "Tough"
+      },
+      "injury": null
+    },
+    {
+      "player_name": "Jelani Woods",
+      "player_id": "00-0037755",
+      "team": "NYJ",
+      "position": "TE",
+      "opponent": "DEN",
+      "game_id": "2026_14_DEN_NYJ",
+      "is_home": true,
+      "depth_chart_rank": 5,
+      "usage": {
+        "blend_source": "blended (cw=0.65, pw=0.35)"
+      },
+      "projections": {
+        "rec_yds": 4.9,
+        "receptions": 0.6,
+        "targets": 1.0
+      },
+      "lines": null,
+      "dvp": {
+        "rank": 7,
+        "label": "Favorable"
       },
       "injury": null
     },
@@ -4672,7 +5125,11 @@
         "targets": 3.2,
         "rush_rec_yds": 75.2
       },
-      "lines": null,
+      "lines": {
+        "rush_yds": 45.5,
+        "rec_yds": 16.5,
+        "receptions": 2.5
+      },
       "dvp": {
         "rank": 23,
         "label": "Tough"
@@ -4726,7 +5183,11 @@
         "targets": 1.8,
         "rush_rec_yds": 49.7
       },
-      "lines": null,
+      "lines": {
+        "rush_yds": 43.5,
+        "rec_yds": 6.5,
+        "receptions": 1.5
+      },
       "dvp": {
         "rank": 23,
         "label": "Tough"
@@ -4780,7 +5241,10 @@
         "receptions": 2.4,
         "targets": 5.4
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 28.5,
+        "receptions": 2.5
+      },
       "dvp": {
         "rank": 23,
         "label": "Tough"
@@ -4805,7 +5269,10 @@
         "receptions": 2.9,
         "targets": 4.0
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 19.5,
+        "receptions": 2.5
+      },
       "dvp": {
         "rank": 7,
         "label": "Favorable"
@@ -4830,7 +5297,10 @@
         "receptions": 2.3,
         "targets": 3.4
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 17.5,
+        "receptions": 2.5
+      },
       "dvp": {
         "rank": 7,
         "label": "Favorable"
@@ -4883,6 +5353,34 @@
       "injury": null
     },
     {
+      "player_name": "Omar Cooper Jr.",
+      "player_id": "00-0041511",
+      "team": "NYJ",
+      "position": "WR",
+      "opponent": "DEN",
+      "game_id": "2026_14_DEN_NYJ",
+      "is_home": true,
+      "depth_chart_rank": 3,
+      "usage": {
+        "blend_source": "current_season_only"
+      },
+      "projections": {
+        "rec_yds": 68.9,
+        "rec_tds": 0.38,
+        "receptions": 4.6,
+        "targets": 6.0
+      },
+      "lines": {
+        "rec_yds": 28.5,
+        "receptions": 2.5
+      },
+      "dvp": {
+        "rank": 23,
+        "label": "Tough"
+      },
+      "injury": null
+    },
+    {
       "player_name": "Evan Engram",
       "player_id": "00-0033881",
       "team": "DEN",
@@ -4900,7 +5398,10 @@
         "receptions": 2.4,
         "targets": 3.8
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 18.5,
+        "receptions": 2.5
+      },
       "dvp": {
         "rank": 11,
         "label": "Favorable"
@@ -4925,7 +5426,10 @@
         "receptions": 2.6,
         "targets": 4.9
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 21.5,
+        "receptions": 2.5
+      },
       "dvp": {
         "rank": 30,
         "label": "Avoid"
@@ -4952,6 +5456,31 @@
       "lines": null,
       "dvp": {
         "rank": 27,
+        "label": "Avoid"
+      },
+      "injury": null
+    },
+    {
+      "player_name": "Lil'Jordan Humphrey",
+      "player_id": "00-0035406",
+      "team": "DEN",
+      "position": "WR",
+      "opponent": "NYJ",
+      "game_id": "2026_14_DEN_NYJ",
+      "is_home": false,
+      "depth_chart_rank": 6,
+      "usage": {
+        "blend_source": "blended (cw=0.65, pw=0.35)"
+      },
+      "projections": {
+        "rec_yds": 9.2,
+        "rec_tds": 0.04,
+        "receptions": 1.0,
+        "targets": 1.7
+      },
+      "lines": null,
+      "dvp": {
+        "rank": 30,
         "label": "Avoid"
       },
       "injury": null
@@ -4999,7 +5528,10 @@
         "receptions": 3.0,
         "targets": 4.9
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 40.5,
+        "receptions": 3.5
+      },
       "dvp": {
         "rank": 30,
         "label": "Avoid"
@@ -5030,6 +5562,26 @@
       "dvp": {
         "rank": 4,
         "label": "Smash"
+      },
+      "injury": null
+    },
+    {
+      "player_name": "Sam Ehlinger",
+      "player_id": "00-0036879",
+      "team": "DEN",
+      "position": "QB",
+      "opponent": "NYJ",
+      "game_id": "2026_14_DEN_NYJ",
+      "is_home": false,
+      "depth_chart_rank": 3,
+      "usage": {
+        "blend_source": "positional_prior (dc_rank=3)"
+      },
+      "projections": {},
+      "lines": null,
+      "dvp": {
+        "rank": 27,
+        "label": "Avoid"
       },
       "injury": null
     },
@@ -5131,7 +5683,11 @@
         "rush_yds": 13.6,
         "rush_tds": 0.2
       },
-      "lines": null,
+      "lines": {
+        "pass_yds": 205.5,
+        "pass_tds": 1.5,
+        "rush_yds": 8.5
+      },
       "dvp": {
         "rank": 27,
         "label": "Avoid"
@@ -5181,7 +5737,10 @@
         "receptions": 2.3,
         "targets": 3.2
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 34.5,
+        "receptions": 2.5
+      },
       "dvp": {
         "rank": 30,
         "label": "Avoid"
@@ -5210,7 +5769,11 @@
         "targets": 3.5,
         "rush_rec_yds": 44.2
       },
-      "lines": null,
+      "lines": {
+        "rush_yds": 16.5,
+        "rec_yds": 23.5,
+        "receptions": 3.5
+      },
       "dvp": {
         "rank": 4,
         "label": "Smash"
@@ -5238,7 +5801,11 @@
         "targets": 3.4,
         "rush_rec_yds": 75.6
       },
-      "lines": null,
+      "lines": {
+        "rush_yds": 69.5,
+        "rec_yds": 13.5,
+        "receptions": 2.5
+      },
       "dvp": {
         "rank": 4,
         "label": "Smash"
@@ -5258,10 +5825,10 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 16.9,
+        "rec_yds": 17.3,
         "rec_tds": 0.14,
         "receptions": 1.7,
-        "targets": 2.9
+        "targets": 3.0
       },
       "lines": null,
       "dvp": {
@@ -5283,10 +5850,10 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 5.3,
+        "rec_yds": 5.5,
         "rec_tds": 0.02,
         "receptions": 0.8,
-        "targets": 1.2
+        "targets": 1.3
       },
       "lines": null,
       "dvp": {
@@ -5294,6 +5861,35 @@
         "label": "Favorable"
       },
       "injury": null
+    },
+    {
+      "player_name": "Dallas Goedert",
+      "player_id": "00-0034351",
+      "team": "PHI",
+      "position": "TE",
+      "opponent": "IND",
+      "game_id": "2026_14_IND_PHI",
+      "is_home": true,
+      "depth_chart_rank": 1,
+      "usage": {
+        "blend_source": "blended (cw=0.65, pw=0.35)"
+      },
+      "projections": {
+        "rec_yds": 41.0,
+        "rec_tds": 0.41,
+        "receptions": 3.6,
+        "targets": 4.7
+      },
+      "lines": null,
+      "dvp": {
+        "rank": 8,
+        "label": "Favorable"
+      },
+      "injury": {
+        "status": "Questionable",
+        "body_part": "Shoulder",
+        "practice": null
+      }
     },
     {
       "player_name": "Saquon Barkley",
@@ -5308,16 +5904,20 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rush_yds": 59.9,
-        "rush_tds": 0.54,
-        "carries": 13.1,
-        "rec_yds": 8.5,
+        "rush_yds": 61.4,
+        "rush_tds": 0.55,
+        "carries": 13.5,
+        "rec_yds": 8.7,
         "rec_tds": 0.04,
         "receptions": 1.1,
         "targets": 1.7,
-        "rush_rec_yds": 68.4
+        "rush_rec_yds": 70.1
       },
-      "lines": null,
+      "lines": {
+        "rush_yds": 57.5,
+        "rec_yds": 6.5,
+        "receptions": 1.5
+      },
       "dvp": {
         "rank": 13,
         "label": "Favorable"
@@ -5337,42 +5937,15 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 24.6,
+        "rec_yds": 25.2,
         "rec_tds": 0.07,
         "receptions": 1.9,
-        "targets": 3.0
+        "targets": 3.1
       },
       "lines": null,
       "dvp": {
         "rank": 5,
         "label": "Smash"
-      },
-      "injury": null
-    },
-    {
-      "player_name": "AJ Dillon",
-      "player_id": "00-0036265",
-      "team": "PHI",
-      "position": "RB",
-      "opponent": "IND",
-      "game_id": "2026_14_IND_PHI",
-      "is_home": true,
-      "depth_chart_rank": 3,
-      "usage": {
-        "blend_source": "blended (cw=0.65, pw=0.35)"
-      },
-      "projections": {
-        "rush_yds": 7.8,
-        "carries": 2.7,
-        "rec_yds": 3.1,
-        "receptions": 0.4,
-        "targets": 0.6,
-        "rush_rec_yds": 10.9
-      },
-      "lines": null,
-      "dvp": {
-        "rank": 13,
-        "label": "Favorable"
       },
       "injury": null
     },
@@ -5389,17 +5962,24 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 79.9,
-        "rec_tds": 0.54,
-        "receptions": 5.5,
-        "targets": 8.8
+        "rec_yds": 81.8,
+        "rec_tds": 0.55,
+        "receptions": 5.6,
+        "targets": 9.0
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 70.5,
+        "receptions": 5.5
+      },
       "dvp": {
         "rank": 5,
         "label": "Smash"
       },
-      "injury": null
+      "injury": {
+        "status": "Questionable",
+        "body_part": "Lower Back",
+        "practice": null
+      }
     },
     {
       "player_name": "Elijah Moore",
@@ -5414,10 +5994,10 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 18.8,
+        "rec_yds": 19.3,
         "rec_tds": 0.01,
-        "receptions": 1.6,
-        "targets": 2.7
+        "receptions": 1.7,
+        "targets": 2.8
       },
       "lines": null,
       "dvp": {
@@ -5439,7 +6019,7 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 4.1,
+        "rec_yds": 4.2,
         "rec_tds": 0.04,
         "receptions": 0.4,
         "targets": 0.8
@@ -5488,10 +6068,10 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "pass_yds": 171.5,
-        "pass_tds": 0.69,
-        "completions": 17.1,
-        "pass_att": 27.3,
+        "pass_yds": 175.6,
+        "pass_tds": 0.71,
+        "completions": 17.5,
+        "pass_att": 28.0,
         "interceptions": 0.35,
         "rush_yds": 5.3
       },
@@ -5515,10 +6095,10 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "pass_yds": 165.4,
-        "pass_tds": 0.96,
-        "completions": 12.6,
-        "pass_att": 21.2,
+        "pass_yds": 169.4,
+        "pass_tds": 0.98,
+        "completions": 12.9,
+        "pass_att": 21.7,
         "interceptions": 0.49,
         "rush_yds": 15.7,
         "rush_tds": 0.27
@@ -5543,13 +6123,13 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rush_yds": 12.8,
-        "rush_tds": 0.07,
-        "carries": 3.7,
-        "rec_yds": 3.5,
+        "rush_yds": 13.1,
+        "rush_tds": 0.08,
+        "carries": 3.8,
+        "rec_yds": 3.6,
         "receptions": 0.5,
         "targets": 1.0,
-        "rush_rec_yds": 16.3
+        "rush_rec_yds": 16.7
       },
       "lines": null,
       "dvp": {
@@ -5571,12 +6151,15 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 20.7,
-        "rec_tds": 0.25,
-        "receptions": 1.3,
+        "rec_yds": 21.2,
+        "rec_tds": 0.26,
+        "receptions": 1.4,
         "targets": 2.7
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 29.5,
+        "receptions": 2.5
+      },
       "dvp": {
         "rank": 5,
         "label": "Smash"
@@ -5596,15 +6179,38 @@
         "blend_source": "current_season_only"
       },
       "projections": {
-        "rec_yds": 33.0,
-        "rec_tds": 0.15,
+        "rec_yds": 33.8,
+        "rec_tds": 0.16,
         "receptions": 3.6,
-        "targets": 5.3
+        "targets": 5.4
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 35.5,
+        "receptions": 3.5
+      },
       "dvp": {
         "rank": 5,
         "label": "Smash"
+      },
+      "injury": null
+    },
+    {
+      "player_name": "Cole Payton",
+      "player_id": "00-0040891",
+      "team": "PHI",
+      "position": "QB",
+      "opponent": "IND",
+      "game_id": "2026_14_IND_PHI",
+      "is_home": true,
+      "depth_chart_rank": 3,
+      "usage": {
+        "blend_source": "positional_prior (dc_rank=3)"
+      },
+      "projections": {},
+      "lines": null,
+      "dvp": {
+        "rank": 8,
+        "label": "Favorable"
       },
       "injury": null
     },
@@ -5621,11 +6227,14 @@
         "blend_source": "current_season_only"
       },
       "projections": {
-        "rec_yds": 17.3,
+        "rec_yds": 17.7,
         "receptions": 1.4,
-        "targets": 2.0
+        "targets": 2.1
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 17.5,
+        "receptions": 1.5
+      },
       "dvp": {
         "rank": 8,
         "label": "Favorable"
@@ -5645,12 +6254,15 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 13.3,
+        "rec_yds": 13.6,
         "rec_tds": 0.04,
         "receptions": 1.0,
-        "targets": 1.9
+        "targets": 2.0
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 20.5,
+        "receptions": 1.5
+      },
       "dvp": {
         "rank": 7,
         "label": "Favorable"
@@ -5670,7 +6282,7 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 3.7,
+        "rec_yds": 3.8,
         "receptions": 0.6,
         "targets": 0.6
       },
@@ -5694,35 +6306,10 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 14.0,
+        "rec_yds": 14.4,
         "rec_tds": 0.07,
         "receptions": 0.6,
-        "targets": 1.5
-      },
-      "lines": null,
-      "dvp": {
-        "rank": 7,
-        "label": "Favorable"
-      },
-      "injury": null
-    },
-    {
-      "player_name": "Nick Westbrook-Ikhine",
-      "player_id": "00-0036182",
-      "team": "IND",
-      "position": "WR",
-      "opponent": "PHI",
-      "game_id": "2026_14_IND_PHI",
-      "is_home": false,
-      "depth_chart_rank": 6,
-      "usage": {
-        "blend_source": "blended (cw=0.65, pw=0.35)"
-      },
-      "projections": {
-        "rec_yds": 5.3,
-        "rec_tds": 0.05,
-        "receptions": 0.4,
-        "targets": 1.3
+        "targets": 1.6
       },
       "lines": null,
       "dvp": {
@@ -5744,16 +6331,20 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rush_yds": 75.5,
-        "rush_tds": 0.78,
-        "carries": 17.9,
-        "rec_yds": 16.5,
+        "rush_yds": 77.3,
+        "rush_tds": 0.8,
+        "carries": 18.3,
+        "rec_yds": 16.9,
         "rec_tds": 0.03,
         "receptions": 2.0,
         "targets": 3.3,
-        "rush_rec_yds": 92.0
+        "rush_rec_yds": 94.2
       },
-      "lines": null,
+      "lines": {
+        "rush_yds": 74.5,
+        "rec_yds": 17.5,
+        "receptions": 2.5
+      },
       "dvp": {
         "rank": 15,
         "label": "Neutral"
@@ -5773,7 +6364,7 @@
         "blend_source": "current_season_only"
       },
       "projections": {
-        "rec_yds": 12.7,
+        "rec_yds": 13.0,
         "receptions": 0.5,
         "targets": 2.0
       },
@@ -5781,6 +6372,31 @@
       "dvp": {
         "rank": 7,
         "label": "Favorable"
+      },
+      "injury": null
+    },
+    {
+      "player_name": "Shane Buechele",
+      "player_id": "00-0036679",
+      "team": "IND",
+      "position": "QB",
+      "opponent": "PHI",
+      "game_id": "2026_14_IND_PHI",
+      "is_home": false,
+      "depth_chart_rank": 3,
+      "usage": {
+        "blend_source": "prior_season_only"
+      },
+      "projections": {
+        "pass_yds": 54.3,
+        "completions": 4.2,
+        "pass_att": 8.9,
+        "rush_yds": 3.0
+      },
+      "lines": null,
+      "dvp": {
+        "rank": 24,
+        "label": "Tough"
       },
       "injury": null
     },
@@ -5810,6 +6426,34 @@
       "injury": null
     },
     {
+      "player_name": "Will Mallory",
+      "player_id": "00-0038394",
+      "team": "IND",
+      "position": "TE",
+      "opponent": "PHI",
+      "game_id": "2026_14_IND_PHI",
+      "is_home": false,
+      "depth_chart_rank": 2,
+      "usage": {
+        "blend_source": "blended (cw=0.65, pw=0.35)"
+      },
+      "projections": {
+        "rec_yds": 7.9,
+        "receptions": 0.7,
+        "targets": 2.4
+      },
+      "lines": null,
+      "dvp": {
+        "rank": 32,
+        "label": "Avoid"
+      },
+      "injury": {
+        "status": "Questionable",
+        "body_part": "Hamstring",
+        "practice": null
+      }
+    },
+    {
       "player_name": "Anthony Richardson",
       "player_id": "00-0039164",
       "team": "IND",
@@ -5822,15 +6466,19 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "pass_yds": 54.3,
-        "pass_tds": 0.05,
-        "completions": 4.0,
-        "pass_att": 8.0,
+        "pass_yds": 55.6,
+        "pass_tds": 0.06,
+        "completions": 4.1,
+        "pass_att": 8.2,
         "interceptions": 0.04,
         "rush_yds": 18.6,
         "rush_tds": 0.27
       },
-      "lines": null,
+      "lines": {
+        "pass_yds": 167.5,
+        "pass_tds": 0.5,
+        "rush_yds": 43.5
+      },
       "dvp": {
         "rank": 24,
         "label": "Tough"
@@ -5850,11 +6498,14 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 11.2,
+        "rec_yds": 11.5,
         "receptions": 0.5,
         "targets": 0.8
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 18.5,
+        "receptions": 2.5
+      },
       "dvp": {
         "rank": 7,
         "label": "Favorable"
@@ -5874,12 +6525,15 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 24.9,
-        "rec_tds": 0.13,
-        "receptions": 2.9,
-        "targets": 4.5
+        "rec_yds": 25.5,
+        "rec_tds": 0.14,
+        "receptions": 3.0,
+        "targets": 4.6
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 40.5,
+        "receptions": 4.5
+      },
       "dvp": {
         "rank": 32,
         "label": "Avoid"
@@ -5899,12 +6553,12 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rush_yds": 14.3,
+        "rush_yds": 14.7,
         "carries": 3.0,
         "rec_yds": 1.8,
         "receptions": 0.2,
         "targets": 0.3,
-        "rush_rec_yds": 16.1
+        "rush_rec_yds": 16.5
       },
       "lines": null,
       "dvp": {
@@ -5926,10 +6580,10 @@
         "blend_source": "prior_season_only"
       },
       "projections": {
-        "pass_yds": 50.0,
+        "pass_yds": 51.2,
         "pass_tds": 0.2,
-        "completions": 4.5,
-        "pass_att": 8.3,
+        "completions": 4.6,
+        "pass_att": 8.5,
         "interceptions": 0.14,
         "rush_yds": 4.0,
         "rush_tds": 0.27
@@ -5940,6 +6594,38 @@
         "label": "Tough"
       },
       "injury": null
+    },
+    {
+      "player_name": "Seth McGowan",
+      "player_id": "00-0041125",
+      "team": "IND",
+      "position": "RB",
+      "opponent": "PHI",
+      "game_id": "2026_14_IND_PHI",
+      "is_home": false,
+      "depth_chart_rank": 2,
+      "usage": {
+        "blend_source": "current_season_only"
+      },
+      "projections": {
+        "rush_yds": 25.0,
+        "rush_tds": 0.16,
+        "carries": 5.3,
+        "rec_yds": 0.7,
+        "receptions": 0.4,
+        "targets": 0.6,
+        "rush_rec_yds": 25.7
+      },
+      "lines": null,
+      "dvp": {
+        "rank": 15,
+        "label": "Neutral"
+      },
+      "injury": {
+        "status": "Questionable",
+        "body_part": "Hamstring",
+        "practice": null
+      }
     },
     {
       "player_name": "Deion Burks",
@@ -5954,39 +6640,17 @@
         "blend_source": "current_season_only"
       },
       "projections": {
-        "rec_yds": 7.5,
-        "receptions": 0.6,
+        "rec_yds": 7.7,
+        "receptions": 0.7,
         "targets": 1.5
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 13.5,
+        "receptions": 1.5
+      },
       "dvp": {
         "rank": 7,
         "label": "Favorable"
-      },
-      "injury": null
-    },
-    {
-      "player_name": "Davon Booth",
-      "player_id": "00-0041277",
-      "team": "IND",
-      "position": "RB",
-      "opponent": "PHI",
-      "game_id": "2026_14_IND_PHI",
-      "is_home": false,
-      "depth_chart_rank": 4,
-      "usage": {
-        "blend_source": "current_season_only"
-      },
-      "projections": {
-        "rec_yds": 5.2,
-        "receptions": 0.7,
-        "targets": 0.9,
-        "rush_rec_yds": 5.2
-      },
-      "lines": null,
-      "dvp": {
-        "rank": 15,
-        "label": "Neutral"
       },
       "injury": null
     },
@@ -6008,7 +6672,10 @@
         "receptions": 4.4,
         "targets": 6.9
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 49.5,
+        "receptions": 4.5
+      },
       "dvp": {
         "rank": 12,
         "label": "Favorable"
@@ -6064,7 +6731,11 @@
         "targets": 2.8,
         "rush_rec_yds": 32.4
       },
-      "lines": null,
+      "lines": {
+        "rush_yds": 14.5,
+        "rec_yds": 13.5,
+        "receptions": 2.5
+      },
       "dvp": {
         "rank": 26,
         "label": "Tough"
@@ -6193,7 +6864,10 @@
         "receptions": 1.5,
         "targets": 3.0
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 30.5,
+        "receptions": 2.5
+      },
       "dvp": {
         "rank": 12,
         "label": "Favorable"
@@ -6218,12 +6892,44 @@
         "receptions": 3.2,
         "targets": 5.0
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 40.5,
+        "receptions": 3.5
+      },
       "dvp": {
         "rank": 25,
         "label": "Tough"
       },
       "injury": null
+    },
+    {
+      "player_name": "Luke McCaffrey",
+      "player_id": "00-0039355",
+      "team": "WAS",
+      "position": "WR",
+      "opponent": "HOU",
+      "game_id": "2026_14_HOU_WAS",
+      "is_home": true,
+      "depth_chart_rank": 6,
+      "usage": {
+        "blend_source": "blended (cw=0.65, pw=0.35)"
+      },
+      "projections": {
+        "rec_yds": 7.7,
+        "rec_tds": 0.07,
+        "receptions": 0.5,
+        "targets": 0.8
+      },
+      "lines": null,
+      "dvp": {
+        "rank": 12,
+        "label": "Favorable"
+      },
+      "injury": {
+        "status": "Questionable",
+        "body_part": "Neck",
+        "practice": null
+      }
     },
     {
       "player_name": "Colson Yankoff",
@@ -6246,6 +6952,38 @@
       "dvp": {
         "rank": 25,
         "label": "Tough"
+      },
+      "injury": null
+    },
+    {
+      "player_name": "Jayden Daniels",
+      "player_id": "00-0039910",
+      "team": "WAS",
+      "position": "QB",
+      "opponent": "HOU",
+      "game_id": "2026_14_HOU_WAS",
+      "is_home": true,
+      "depth_chart_rank": 1,
+      "usage": {
+        "blend_source": "blended (cw=0.65, pw=0.35)"
+      },
+      "projections": {
+        "pass_yds": 191.6,
+        "pass_tds": 0.93,
+        "completions": 16.6,
+        "pass_att": 27.5,
+        "interceptions": 0.54,
+        "rush_yds": 34.5,
+        "rush_tds": 0.24
+      },
+      "lines": {
+        "pass_yds": 230.5,
+        "pass_tds": 1.5,
+        "rush_yds": 25.5
+      },
+      "dvp": {
+        "rank": 17,
+        "label": "Neutral"
       },
       "injury": null
     },
@@ -6295,7 +7033,11 @@
         "targets": 1.4,
         "rush_rec_yds": 39.7
       },
-      "lines": null,
+      "lines": {
+        "rush_yds": 48.5,
+        "rec_yds": 9.5,
+        "receptions": 1.5
+      },
       "dvp": {
         "rank": 26,
         "label": "Tough"
@@ -6303,22 +7045,53 @@
       "injury": null
     },
     {
-      "player_name": "Nick DeGennaro",
-      "player_id": "00-0041317",
+      "player_name": "Athan Kaliakmanis",
+      "player_id": "00-0041117",
       "team": "WAS",
-      "position": "WR",
+      "position": "QB",
       "opponent": "HOU",
       "game_id": "2026_14_HOU_WAS",
       "is_home": true,
-      "depth_chart_rank": 7,
+      "depth_chart_rank": 3,
       "usage": {
         "blend_source": "current_season_only"
       },
-      "projections": {},
+      "projections": {
+        "pass_yds": 184.8,
+        "pass_tds": 0.86,
+        "completions": 13.9,
+        "pass_att": 32.6,
+        "interceptions": 0.5,
+        "rush_yds": 14.1
+      },
       "lines": null,
       "dvp": {
-        "rank": 12,
-        "label": "Favorable"
+        "rank": 17,
+        "label": "Neutral"
+      },
+      "injury": null
+    },
+    {
+      "player_name": "Robert Henry Jr.",
+      "player_id": "00-0041178",
+      "team": "WAS",
+      "position": "RB",
+      "opponent": "HOU",
+      "game_id": "2026_14_HOU_WAS",
+      "is_home": true,
+      "depth_chart_rank": 4,
+      "usage": {
+        "blend_source": "current_season_only"
+      },
+      "projections": {
+        "rush_yds": 3.4,
+        "carries": 1.9,
+        "rush_rec_yds": 3.4
+      },
+      "lines": null,
+      "dvp": {
+        "rank": 26,
+        "label": "Tough"
       },
       "injury": null
     },
@@ -6340,7 +7113,10 @@
         "receptions": 3.7,
         "targets": 5.1
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 20.5,
+        "receptions": 2.5
+      },
       "dvp": {
         "rank": 2,
         "label": "Smash"
@@ -6373,35 +7149,6 @@
       "injury": null
     },
     {
-      "player_name": "David Montgomery",
-      "player_id": "00-0035685",
-      "team": "HOU",
-      "position": "RB",
-      "opponent": "WAS",
-      "game_id": "2026_14_HOU_WAS",
-      "is_home": false,
-      "depth_chart_rank": 1,
-      "usage": {
-        "blend_source": "blended (cw=0.65, pw=0.35)"
-      },
-      "projections": {
-        "rush_yds": 40.0,
-        "rush_tds": 0.35,
-        "carries": 11.9,
-        "rec_yds": 14.9,
-        "rec_tds": 0.08,
-        "receptions": 1.6,
-        "targets": 2.1,
-        "rush_rec_yds": 54.9
-      },
-      "lines": null,
-      "dvp": {
-        "rank": 10,
-        "label": "Favorable"
-      },
-      "injury": null
-    },
-    {
       "player_name": "Nico Collins",
       "player_id": "00-0036554",
       "team": "HOU",
@@ -6419,7 +7166,10 @@
         "receptions": 5.0,
         "targets": 7.5
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 64.5,
+        "receptions": 4.5
+      },
       "dvp": {
         "rank": 11,
         "label": "Favorable"
@@ -6479,6 +7229,63 @@
       "injury": null
     },
     {
+      "player_name": "Nikko Remigio",
+      "player_id": "00-0038519",
+      "team": "HOU",
+      "position": "WR",
+      "opponent": "WAS",
+      "game_id": "2026_14_HOU_WAS",
+      "is_home": false,
+      "depth_chart_rank": 6,
+      "usage": {
+        "blend_source": "blended (cw=0.65, pw=0.35)"
+      },
+      "projections": {
+        "rec_yds": 1.5,
+        "receptions": 0.1,
+        "targets": 0.2
+      },
+      "lines": null,
+      "dvp": {
+        "rank": 11,
+        "label": "Favorable"
+      },
+      "injury": {
+        "status": "Questionable",
+        "body_part": "Concussion",
+        "practice": null
+      }
+    },
+    {
+      "player_name": "Kayshon Boutte",
+      "player_id": "00-0038608",
+      "team": "HOU",
+      "position": "WR",
+      "opponent": "WAS",
+      "game_id": "2026_14_HOU_WAS",
+      "is_home": false,
+      "depth_chart_rank": 4,
+      "usage": {
+        "blend_source": "blended (cw=0.65, pw=0.35)"
+      },
+      "projections": {
+        "rec_yds": 37.6,
+        "rec_tds": 0.34,
+        "receptions": 2.3,
+        "targets": 3.2
+      },
+      "lines": null,
+      "dvp": {
+        "rank": 11,
+        "label": "Favorable"
+      },
+      "injury": {
+        "status": "Questionable",
+        "body_part": "Hip",
+        "practice": null
+      }
+    },
+    {
       "player_name": "Xavier Hutchinson",
       "player_id": "00-0038618",
       "team": "HOU",
@@ -6496,7 +7303,10 @@
         "receptions": 2.5,
         "targets": 4.6
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 30.5,
+        "receptions": 2.5
+      },
       "dvp": {
         "rank": 11,
         "label": "Favorable"
@@ -6511,7 +7321,7 @@
       "opponent": "WAS",
       "game_id": "2026_14_HOU_WAS",
       "is_home": false,
-      "depth_chart_rank": 3,
+      "depth_chart_rank": 2,
       "usage": {
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
@@ -6550,7 +7360,10 @@
         "receptions": 2.5,
         "targets": 3.7
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 34.5,
+        "receptions": 2.5
+      },
       "dvp": {
         "rank": 11,
         "label": "Favorable"
@@ -6582,7 +7395,11 @@
         "rush_yds": 14.7,
         "rush_tds": 0.07
       },
-      "lines": null,
+      "lines": {
+        "pass_yds": 261.5,
+        "pass_tds": 1.5,
+        "rush_yds": 10.5
+      },
       "dvp": {
         "rank": 7,
         "label": "Favorable"
@@ -6632,31 +7449,10 @@
         "receptions": 2.6,
         "targets": 4.6
       },
-      "lines": null,
-      "dvp": {
-        "rank": 11,
-        "label": "Favorable"
+      "lines": {
+        "rec_yds": 31.5,
+        "receptions": 2.5
       },
-      "injury": null
-    },
-    {
-      "player_name": "Josh Kelly",
-      "player_id": "00-0040049",
-      "team": "HOU",
-      "position": "WR",
-      "opponent": "WAS",
-      "game_id": "2026_14_HOU_WAS",
-      "is_home": false,
-      "depth_chart_rank": 7,
-      "usage": {
-        "blend_source": "current_season_only"
-      },
-      "projections": {
-        "rec_yds": 7.1,
-        "receptions": 1.0,
-        "targets": 1.0
-      },
-      "lines": null,
       "dvp": {
         "rank": 11,
         "label": "Favorable"
@@ -6671,7 +7467,7 @@
       "opponent": "WAS",
       "game_id": "2026_14_HOU_WAS",
       "is_home": false,
-      "depth_chart_rank": 2,
+      "depth_chart_rank": 1,
       "usage": {
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
@@ -6685,7 +7481,11 @@
         "targets": 2.3,
         "rush_rec_yds": 49.8
       },
-      "lines": null,
+      "lines": {
+        "rush_yds": 55.5,
+        "rec_yds": 16.5,
+        "receptions": 2.5
+      },
       "dvp": {
         "rank": 10,
         "label": "Favorable"
@@ -6768,7 +7568,9 @@
         "rush_rec_yds": 32.4
       },
       "lines": {
-        "rush_yds": 32.5
+        "rush_yds": 32.5,
+        "rec_yds": 5.5,
+        "receptions": 1.5
       },
       "dvp": {
         "rank": 28,
@@ -6794,7 +7596,10 @@
         "receptions": 3.0,
         "targets": 4.0
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 19.5,
+        "receptions": 2.5
+      },
       "dvp": {
         "rank": 6,
         "label": "Smash"
@@ -6827,6 +7632,34 @@
       "injury": null
     },
     {
+      "player_name": "Tee Higgins",
+      "player_id": "00-0036410",
+      "team": "CIN",
+      "position": "WR",
+      "opponent": "KC",
+      "game_id": "2026_14_KC_CIN",
+      "is_home": true,
+      "depth_chart_rank": 2,
+      "usage": {
+        "blend_source": "blended (cw=0.65, pw=0.35)"
+      },
+      "projections": {
+        "rec_yds": 69.1,
+        "rec_tds": 0.61,
+        "receptions": 4.9,
+        "targets": 7.6
+      },
+      "lines": {
+        "rec_yds": 61.5,
+        "receptions": 4.5
+      },
+      "dvp": {
+        "rank": 31,
+        "label": "Avoid"
+      },
+      "injury": null
+    },
+    {
       "player_name": "Joe Burrow",
       "player_id": "00-0036442",
       "team": "CIN",
@@ -6848,8 +7681,9 @@
         "rush_tds": 0.23
       },
       "lines": {
-        "pass_yds": 276.5,
-        "pass_tds": 1.5
+        "pass_yds": 271.5,
+        "pass_tds": 1.5,
+        "rush_yds": 7.5
       },
       "dvp": {
         "rank": 30,
@@ -6876,31 +7710,11 @@
         "targets": 10.8
       },
       "lines": {
-        "rec_yds": 89.5,
+        "rec_yds": 83.5,
         "receptions": 7.5
       },
       "dvp": {
         "rank": 31,
-        "label": "Avoid"
-      },
-      "injury": null
-    },
-    {
-      "player_name": "Sean Clifford",
-      "player_id": "00-0038391",
-      "team": "CIN",
-      "position": "QB",
-      "opponent": "KC",
-      "game_id": "2026_14_KC_CIN",
-      "is_home": true,
-      "depth_chart_rank": 3,
-      "usage": {
-        "blend_source": "positional_prior (dc_rank=3)"
-      },
-      "projections": {},
-      "lines": null,
-      "dvp": {
-        "rank": 30,
         "label": "Avoid"
       },
       "injury": null
@@ -6928,8 +7742,8 @@
         "rush_rec_yds": 67.6
       },
       "lines": {
-        "rush_yds": 31.5,
-        "rec_yds": 23.5,
+        "rush_yds": 29.5,
+        "rec_yds": 19.5,
         "receptions": 3.5
       },
       "dvp": {
@@ -6956,7 +7770,10 @@
         "receptions": 2.0,
         "targets": 3.5
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 17.5,
+        "receptions": 1.5
+      },
       "dvp": {
         "rank": 31,
         "label": "Avoid"
@@ -7105,7 +7922,10 @@
         "receptions": 2.2,
         "targets": 2.4
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 10.5,
+        "receptions": 1.5
+      },
       "dvp": {
         "rank": 6,
         "label": "Smash"
@@ -7131,8 +7951,8 @@
         "targets": 7.8
       },
       "lines": {
-        "rec_yds": 42.5,
-        "receptions": 4.5
+        "rec_yds": 45.5,
+        "receptions": 3.5
       },
       "dvp": {
         "rank": 1,
@@ -7162,9 +7982,9 @@
         "rush_tds": 0.15
       },
       "lines": {
-        "pass_yds": 264.5,
+        "pass_yds": 261.5,
         "pass_tds": 1.5,
-        "rush_yds": 11.5
+        "rush_yds": 12.5
       },
       "dvp": {
         "rank": 9,
@@ -7190,7 +8010,10 @@
         "receptions": 2.3,
         "targets": 3.3
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 15.5,
+        "receptions": 1.5
+      },
       "dvp": {
         "rank": 1,
         "label": "Smash"
@@ -7273,8 +8096,8 @@
         "rush_rec_yds": 118.5
       },
       "lines": {
-        "rush_yds": 76.5,
-        "rec_yds": 20.5,
+        "rush_yds": 81.5,
+        "rec_yds": 18.5,
         "receptions": 2.5
       },
       "dvp": {
@@ -7302,8 +8125,8 @@
         "targets": 5.6
       },
       "lines": {
-        "rec_yds": 45.5,
-        "receptions": 4.5
+        "rec_yds": 48.5,
+        "receptions": 3.5
       },
       "dvp": {
         "rank": 29,
@@ -7358,8 +8181,8 @@
         "targets": 4.8
       },
       "lines": {
-        "rec_yds": 21.5,
-        "receptions": 2.5
+        "rec_yds": 19.5,
+        "receptions": 1.5
       },
       "dvp": {
         "rank": 29,
@@ -7434,10 +8257,33 @@
         "receptions": 1.1,
         "targets": 2.1
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 11.5,
+        "receptions": 1.5
+      },
       "dvp": {
         "rank": 29,
         "label": "Avoid"
+      },
+      "injury": null
+    },
+    {
+      "player_name": "Garrett Nussmeier",
+      "player_id": "00-0040906",
+      "team": "KC",
+      "position": "QB",
+      "opponent": "CIN",
+      "game_id": "2026_14_KC_CIN",
+      "is_home": false,
+      "depth_chart_rank": 3,
+      "usage": {
+        "blend_source": "positional_prior (dc_rank=3)"
+      },
+      "projections": {},
+      "lines": null,
+      "dvp": {
+        "rank": 9,
+        "label": "Favorable"
       },
       "injury": null
     },
@@ -7488,8 +8334,8 @@
         "rush_rec_yds": 72.3
       },
       "lines": {
-        "rush_yds": 14.5,
-        "rec_yds": 20.5,
+        "rush_yds": 10.5,
+        "rec_yds": 15.5,
         "receptions": 2.5
       },
       "dvp": {
@@ -7521,11 +8367,7 @@
         "rank": 15,
         "label": "Neutral"
       },
-      "injury": {
-        "status": "Questionable",
-        "body_part": "Ankle",
-        "practice": null
-      }
+      "injury": null
     },
     {
       "player_name": "Dareke Young",
@@ -7600,7 +8442,7 @@
       },
       "lines": null,
       "dvp": {
-        "rank": 18,
+        "rank": 19,
         "label": "Neutral"
       },
       "injury": null
@@ -7623,7 +8465,10 @@
         "receptions": 2.8,
         "targets": 5.1
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 30.5,
+        "receptions": 2.5
+      },
       "dvp": {
         "rank": 22,
         "label": "Tough"
@@ -7684,6 +8529,38 @@
       "injury": null
     },
     {
+      "player_name": "Brock Bowers",
+      "player_id": "00-0039338",
+      "team": "LV",
+      "position": "TE",
+      "opponent": "LAC",
+      "game_id": "2026_14_LAC_LV",
+      "is_home": true,
+      "depth_chart_rank": 1,
+      "usage": {
+        "blend_source": "blended (cw=0.65, pw=0.35)"
+      },
+      "projections": {
+        "rec_yds": 72.8,
+        "rec_tds": 0.51,
+        "receptions": 5.4,
+        "targets": 7.0
+      },
+      "lines": {
+        "rec_yds": 63.5,
+        "receptions": 5.5
+      },
+      "dvp": {
+        "rank": 15,
+        "label": "Neutral"
+      },
+      "injury": {
+        "status": "Questionable",
+        "body_part": "Ankle",
+        "practice": null
+      }
+    },
+    {
       "player_name": "Dylan Laube",
       "player_id": "00-0039407",
       "team": "LV",
@@ -7706,7 +8583,7 @@
       },
       "lines": null,
       "dvp": {
-        "rank": 18,
+        "rank": 19,
         "label": "Neutral"
       },
       "injury": null
@@ -7733,9 +8610,13 @@
         "targets": 4.7,
         "rush_rec_yds": 67.5
       },
-      "lines": null,
+      "lines": {
+        "rush_yds": 46.5,
+        "rec_yds": 28.5,
+        "receptions": 3.5
+      },
       "dvp": {
-        "rank": 18,
+        "rank": 19,
         "label": "Neutral"
       },
       "injury": null
@@ -7761,6 +8642,30 @@
       "dvp": {
         "rank": 15,
         "label": "Neutral"
+      },
+      "injury": null
+    },
+    {
+      "player_name": "Dont'e Thornton Jr.",
+      "player_id": "00-0040581",
+      "team": "LV",
+      "position": "WR",
+      "opponent": "LAC",
+      "game_id": "2026_14_LAC_LV",
+      "is_home": true,
+      "depth_chart_rank": 6,
+      "usage": {
+        "blend_source": "prior_season_only"
+      },
+      "projections": {
+        "rec_yds": 8.0,
+        "receptions": 0.6,
+        "targets": 1.7
+      },
+      "lines": null,
+      "dvp": {
+        "rank": 22,
+        "label": "Tough"
       },
       "injury": null
     },
@@ -7810,9 +8715,11 @@
         "targets": 0.6,
         "rush_rec_yds": 29.8
       },
-      "lines": null,
+      "lines": {
+        "rush_yds": 30.5
+      },
       "dvp": {
-        "rank": 18,
+        "rank": 19,
         "label": "Neutral"
       },
       "injury": null
@@ -7862,7 +8769,11 @@
         "rush_yds": 12.3,
         "rush_tds": 0.26
       },
-      "lines": null,
+      "lines": {
+        "pass_yds": 200.5,
+        "pass_tds": 1.5,
+        "rush_yds": 17.5
+      },
       "dvp": {
         "rank": 25,
         "label": "Tough"
@@ -7887,10 +8798,45 @@
         "receptions": 2.9,
         "targets": 4.2
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 19.5,
+        "receptions": 2.5
+      },
       "dvp": {
         "rank": 21,
         "label": "Tough"
+      },
+      "injury": {
+        "status": "Questionable",
+        "body_part": "Shoulder",
+        "practice": null
+      }
+    },
+    {
+      "player_name": "Jake Browning",
+      "player_id": "00-0035100",
+      "team": "LAC",
+      "position": "QB",
+      "opponent": "LV",
+      "game_id": "2026_14_LAC_LV",
+      "is_home": false,
+      "depth_chart_rank": 3,
+      "usage": {
+        "blend_source": "prior_season_only"
+      },
+      "projections": {
+        "pass_yds": 102.4,
+        "pass_tds": 0.88,
+        "completions": 10.5,
+        "pass_att": 16.2,
+        "interceptions": 0.42,
+        "rush_yds": 4.3,
+        "rush_tds": 0.14
+      },
+      "lines": null,
+      "dvp": {
+        "rank": 14,
+        "label": "Neutral"
       },
       "injury": null
     },
@@ -7915,7 +8861,11 @@
         "rush_yds": 22.3,
         "rush_tds": 0.16
       },
-      "lines": null,
+      "lines": {
+        "pass_yds": 205.5,
+        "pass_tds": 1.5,
+        "rush_yds": 25.5
+      },
       "dvp": {
         "rank": 14,
         "label": "Neutral"
@@ -7969,9 +8919,13 @@
         "targets": 1.8,
         "rush_rec_yds": 26.6
       },
-      "lines": null,
+      "lines": {
+        "rush_yds": 11.5,
+        "rec_yds": 10.5,
+        "receptions": 1.5
+      },
       "dvp": {
-        "rank": 3,
+        "rank": 2,
         "label": "Smash"
       },
       "injury": null
@@ -7994,12 +8948,44 @@
         "receptions": 2.2,
         "targets": 4.2
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 22.5,
+        "receptions": 1.5
+      },
       "dvp": {
         "rank": 9,
         "label": "Favorable"
       },
       "injury": null
+    },
+    {
+      "player_name": "Derius Davis",
+      "player_id": "00-0038573",
+      "team": "LAC",
+      "position": "WR",
+      "opponent": "LV",
+      "game_id": "2026_14_LAC_LV",
+      "is_home": false,
+      "depth_chart_rank": 5,
+      "usage": {
+        "blend_source": "blended (cw=0.65, pw=0.35)"
+      },
+      "projections": {
+        "rec_yds": 2.2,
+        "rec_tds": 0.08,
+        "receptions": 0.2,
+        "targets": 0.4
+      },
+      "lines": null,
+      "dvp": {
+        "rank": 9,
+        "label": "Favorable"
+      },
+      "injury": {
+        "status": "Questionable",
+        "body_part": "Concussion",
+        "practice": null
+      }
     },
     {
       "player_name": "Scott Matlock",
@@ -8022,10 +9008,72 @@
       },
       "lines": null,
       "dvp": {
-        "rank": 3,
+        "rank": 2,
         "label": "Smash"
       },
       "injury": null
+    },
+    {
+      "player_name": "Jaleel McLaughlin",
+      "player_id": "00-0038794",
+      "team": "LAC",
+      "position": "RB",
+      "opponent": "LV",
+      "game_id": "2026_14_LAC_LV",
+      "is_home": false,
+      "depth_chart_rank": 4,
+      "usage": {
+        "blend_source": "blended (cw=0.65, pw=0.35)"
+      },
+      "projections": {
+        "rush_yds": 19.6,
+        "rush_tds": 0.15,
+        "carries": 3.4,
+        "rec_yds": 2.6,
+        "rec_tds": 0.01,
+        "receptions": 0.7,
+        "targets": 1.1,
+        "rush_rec_yds": 22.2
+      },
+      "lines": null,
+      "dvp": {
+        "rank": 2,
+        "label": "Smash"
+      },
+      "injury": null
+    },
+    {
+      "player_name": "Kimani Vidal",
+      "player_id": "00-0039391",
+      "team": "LAC",
+      "position": "RB",
+      "opponent": "LV",
+      "game_id": "2026_14_LAC_LV",
+      "is_home": false,
+      "depth_chart_rank": 3,
+      "usage": {
+        "blend_source": "blended (cw=0.65, pw=0.35)"
+      },
+      "projections": {
+        "rush_yds": 30.0,
+        "rush_tds": 0.11,
+        "carries": 6.9,
+        "rec_yds": 8.5,
+        "rec_tds": 0.09,
+        "receptions": 1.3,
+        "targets": 2.0,
+        "rush_rec_yds": 38.5
+      },
+      "lines": null,
+      "dvp": {
+        "rank": 2,
+        "label": "Smash"
+      },
+      "injury": {
+        "status": "Doubtful",
+        "body_part": "Knee - MCL",
+        "practice": null
+      }
     },
     {
       "player_name": "Ladd McConkey",
@@ -8045,35 +9093,13 @@
         "receptions": 3.4,
         "targets": 5.2
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 56.5,
+        "receptions": 4.5
+      },
       "dvp": {
         "rank": 9,
         "label": "Favorable"
-      },
-      "injury": null
-    },
-    {
-      "player_name": "Amar Johnson",
-      "player_id": "00-0040039",
-      "team": "LAC",
-      "position": "RB",
-      "opponent": "LV",
-      "game_id": "2026_14_LAC_LV",
-      "is_home": false,
-      "depth_chart_rank": 5,
-      "usage": {
-        "blend_source": "blended (cw=0.65, pw=0.35)"
-      },
-      "projections": {
-        "rush_yds": 2.1,
-        "carries": 0.5,
-        "targets": 0.2,
-        "rush_rec_yds": 2.1
-      },
-      "lines": null,
-      "dvp": {
-        "rank": 3,
-        "label": "Smash"
       },
       "injury": null
     },
@@ -8150,7 +9176,11 @@
         "rank": 9,
         "label": "Favorable"
       },
-      "injury": null
+      "injury": {
+        "status": "Questionable",
+        "body_part": "Groin",
+        "practice": null
+      }
     },
     {
       "player_name": "DJ Uiagalelei",
@@ -8201,9 +9231,13 @@
         "targets": 1.8,
         "rush_rec_yds": 65.4
       },
-      "lines": null,
+      "lines": {
+        "rush_yds": 71.5,
+        "rec_yds": 6.5,
+        "receptions": 1.5
+      },
       "dvp": {
-        "rank": 3,
+        "rank": 2,
         "label": "Smash"
       },
       "injury": null
@@ -8226,10 +9260,37 @@
         "receptions": 2.4,
         "targets": 3.4
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 29.5,
+        "receptions": 2.5
+      },
       "dvp": {
         "rank": 9,
         "label": "Favorable"
+      },
+      "injury": null
+    },
+    {
+      "player_name": "Nick Mullens",
+      "player_id": "00-0033319",
+      "team": "SEA",
+      "position": "QB",
+      "opponent": "NYG",
+      "game_id": "2026_14_NYG_SEA",
+      "is_home": true,
+      "depth_chart_rank": 3,
+      "usage": {
+        "blend_source": "blended (cw=0.65, pw=0.35)"
+      },
+      "projections": {
+        "pass_yds": 1.9,
+        "completions": 0.2,
+        "pass_att": 0.2
+      },
+      "lines": null,
+      "dvp": {
+        "rank": 23,
+        "label": "Tough"
       },
       "injury": null
     },
@@ -8276,7 +9337,10 @@
         "receptions": 2.5,
         "targets": 3.8
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 19.5,
+        "receptions": 2.5
+      },
       "dvp": {
         "rank": 16,
         "label": "Neutral"
@@ -8304,7 +9368,11 @@
         "rush_yds": 13.2,
         "rush_tds": 0.01
       },
-      "lines": null,
+      "lines": {
+        "pass_yds": 215.5,
+        "pass_tds": 1.5,
+        "rush_yds": 8.5
+      },
       "dvp": {
         "rank": 23,
         "label": "Tough"
@@ -8329,7 +9397,11 @@
         "rank": 16,
         "label": "Neutral"
       },
-      "injury": null
+      "injury": {
+        "status": "Questionable",
+        "body_part": "Knee",
+        "practice": null
+      }
     },
     {
       "player_name": "Rashid Shaheed",
@@ -8349,7 +9421,10 @@
         "receptions": 2.1,
         "targets": 4.0
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 18.5,
+        "receptions": 1.5
+      },
       "dvp": {
         "rank": 16,
         "label": "Neutral"
@@ -8378,7 +9453,7 @@
       },
       "lines": null,
       "dvp": {
-        "rank": 6,
+        "rank": 5,
         "label": "Smash"
       },
       "injury": null
@@ -8403,7 +9478,7 @@
       },
       "lines": null,
       "dvp": {
-        "rank": 6,
+        "rank": 5,
         "label": "Smash"
       },
       "injury": null
@@ -8426,7 +9501,10 @@
         "receptions": 6.3,
         "targets": 8.9
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 99.5,
+        "receptions": 6.5
+      },
       "dvp": {
         "rank": 16,
         "label": "Neutral"
@@ -8457,10 +9535,14 @@
       },
       "lines": null,
       "dvp": {
-        "rank": 6,
+        "rank": 5,
         "label": "Smash"
       },
-      "injury": null
+      "injury": {
+        "status": "Questionable",
+        "body_part": "Shoulder",
+        "practice": null
+      }
     },
     {
       "player_name": "Zach Charbonnet",
@@ -8484,9 +9566,13 @@
         "targets": 1.9,
         "rush_rec_yds": 70.2
       },
-      "lines": null,
+      "lines": {
+        "rush_yds": 72.5,
+        "rec_yds": 12.5,
+        "receptions": 2.5
+      },
       "dvp": {
-        "rank": 6,
+        "rank": 5,
         "label": "Smash"
       },
       "injury": null
@@ -8509,7 +9595,10 @@
         "receptions": 2.3,
         "targets": 3.4
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 22.5,
+        "receptions": 2.5
+      },
       "dvp": {
         "rank": 28,
         "label": "Avoid"
@@ -8737,7 +9826,10 @@
         "receptions": 3.9,
         "targets": 5.8
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 48.5,
+        "receptions": 4.5
+      },
       "dvp": {
         "rank": 14,
         "label": "Neutral"
@@ -8810,10 +9902,42 @@
         "receptions": 4.4,
         "targets": 7.7
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 61.5,
+        "receptions": 5.5
+      },
       "dvp": {
         "rank": 32,
         "label": "Avoid"
+      },
+      "injury": {
+        "status": "Questionable",
+        "body_part": "Heel",
+        "practice": null
+      }
+    },
+    {
+      "player_name": "Theo Johnson",
+      "player_id": "00-0039847",
+      "team": "NYG",
+      "position": "TE",
+      "opponent": "SEA",
+      "game_id": "2026_14_NYG_SEA",
+      "is_home": false,
+      "depth_chart_rank": 4,
+      "usage": {
+        "blend_source": "blended (cw=0.65, pw=0.35)"
+      },
+      "projections": {
+        "rec_yds": 17.4,
+        "rec_tds": 0.14,
+        "receptions": 1.5,
+        "targets": 2.8
+      },
+      "lines": null,
+      "dvp": {
+        "rank": 14,
+        "label": "Neutral"
       },
       "injury": null
     },
@@ -8838,37 +9962,13 @@
         "rush_yds": 12.2,
         "rush_tds": 0.1
       },
-      "lines": null,
+      "lines": {
+        "pass_yds": 200.5,
+        "pass_tds": 0.5,
+        "rush_yds": 14.5
+      },
       "dvp": {
         "rank": 32,
-        "label": "Avoid"
-      },
-      "injury": null
-    },
-    {
-      "player_name": "Phil Mafah",
-      "player_id": "00-0040021",
-      "team": "NYG",
-      "position": "RB",
-      "opponent": "SEA",
-      "game_id": "2026_14_NYG_SEA",
-      "is_home": false,
-      "depth_chart_rank": 4,
-      "usage": {
-        "blend_source": "blended (cw=0.65, pw=0.35)"
-      },
-      "projections": {
-        "rush_yds": 12.5,
-        "rush_tds": 0.21,
-        "carries": 4.2,
-        "rec_yds": 2.4,
-        "receptions": 0.5,
-        "targets": 0.4,
-        "rush_rec_yds": 14.9
-      },
-      "lines": null,
-      "dvp": {
-        "rank": 31,
         "label": "Avoid"
       },
       "injury": null
@@ -8898,6 +9998,43 @@
       "injury": null
     },
     {
+      "player_name": "Cam Skattebo",
+      "player_id": "00-0040715",
+      "team": "NYG",
+      "position": "RB",
+      "opponent": "SEA",
+      "game_id": "2026_14_NYG_SEA",
+      "is_home": false,
+      "depth_chart_rank": 1,
+      "usage": {
+        "blend_source": "blended (cw=0.65, pw=0.35)"
+      },
+      "projections": {
+        "rush_yds": 37.7,
+        "rush_tds": 0.38,
+        "carries": 11.1,
+        "rec_yds": 15.0,
+        "rec_tds": 0.05,
+        "receptions": 2.1,
+        "targets": 2.4,
+        "rush_rec_yds": 52.7
+      },
+      "lines": {
+        "rush_yds": 33.5,
+        "rec_yds": 8.5,
+        "receptions": 1.5
+      },
+      "dvp": {
+        "rank": 31,
+        "label": "Avoid"
+      },
+      "injury": {
+        "status": "Questionable",
+        "body_part": "Calf",
+        "practice": null
+      }
+    },
+    {
       "player_name": "Malachi Fields",
       "player_id": "00-0041042",
       "team": "NYG",
@@ -8915,7 +10052,10 @@
         "receptions": 1.9,
         "targets": 4.1
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 32.5,
+        "receptions": 2.5
+      },
       "dvp": {
         "rank": 32,
         "label": "Avoid"
@@ -9001,11 +10141,7 @@
         "rank": 26,
         "label": "Tough"
       },
-      "injury": {
-        "status": "Questionable",
-        "body_part": "Undisclosed",
-        "practice": null
-      }
+      "injury": null
     },
     {
       "player_name": "Mike Evans",
@@ -9026,14 +10162,18 @@
         "targets": 6.9
       },
       "lines": {
-        "rec_yds": 56.5,
+        "rec_yds": 55.5,
         "receptions": 3.5
       },
       "dvp": {
         "rank": 26,
         "label": "Tough"
       },
-      "injury": null
+      "injury": {
+        "status": "Questionable",
+        "body_part": "Achilles",
+        "practice": null
+      }
     },
     {
       "player_name": "Demarcus Robinson",
@@ -9084,7 +10224,7 @@
       },
       "lines": {
         "rush_yds": 58.5,
-        "rec_yds": 30.5,
+        "rec_yds": 34.5,
         "receptions": 3.5
       },
       "dvp": {
@@ -9112,7 +10252,7 @@
         "targets": 7.3
       },
       "lines": {
-        "rec_yds": 48.5,
+        "rec_yds": 49.5,
         "receptions": 3.5
       },
       "dvp": {
@@ -9120,6 +10260,35 @@
         "label": "Tough"
       },
       "injury": null
+    },
+    {
+      "player_name": "Deebo Samuel Sr.",
+      "player_id": "00-0035719",
+      "team": "SF",
+      "position": "WR",
+      "opponent": "LA",
+      "game_id": "2026_14_LA_SF",
+      "is_home": true,
+      "depth_chart_rank": 2,
+      "usage": {
+        "blend_source": "blended (cw=0.65, pw=0.35)"
+      },
+      "projections": {
+        "rec_yds": 42.3,
+        "rec_tds": 0.44,
+        "receptions": 3.5,
+        "targets": 4.8
+      },
+      "lines": null,
+      "dvp": {
+        "rank": 26,
+        "label": "Tough"
+      },
+      "injury": {
+        "status": "Questionable",
+        "body_part": "Shoulder",
+        "practice": null
+      }
     },
     {
       "player_name": "Luke Farrell",
@@ -9172,7 +10341,11 @@
         "rank": 22,
         "label": "Tough"
       },
-      "injury": null
+      "injury": {
+        "status": "Questionable",
+        "body_part": "Ankle",
+        "practice": null
+      }
     },
     {
       "player_name": "Brock Purdy",
@@ -9196,7 +10369,7 @@
         "rush_tds": 0.24
       },
       "lines": {
-        "pass_yds": 259.5,
+        "pass_yds": 261.5,
         "pass_tds": 1.5,
         "rush_yds": 15.5
       },
@@ -9305,6 +10478,26 @@
       "injury": null
     },
     {
+      "player_name": "Kurtis Rourke",
+      "player_id": "00-0040589",
+      "team": "SF",
+      "position": "QB",
+      "opponent": "LA",
+      "game_id": "2026_14_LA_SF",
+      "is_home": true,
+      "depth_chart_rank": 3,
+      "usage": {
+        "blend_source": "positional_prior (dc_rank=3)"
+      },
+      "projections": {},
+      "lines": null,
+      "dvp": {
+        "rank": 22,
+        "label": "Tough"
+      },
+      "injury": null
+    },
+    {
       "player_name": "Kaelon Black",
       "player_id": "00-0041052",
       "team": "SF",
@@ -9382,7 +10575,7 @@
         "targets": 4.6
       },
       "lines": {
-        "rec_yds": 27.5,
+        "rec_yds": 28.5,
         "receptions": 2.5
       },
       "dvp": {
@@ -9411,7 +10604,7 @@
       },
       "lines": {
         "rec_yds": 20.5,
-        "receptions": 2.5
+        "receptions": 3.5
       },
       "dvp": {
         "rank": 18,
@@ -9463,7 +10656,7 @@
         "targets": 2.4
       },
       "lines": {
-        "rec_yds": 4.5,
+        "rec_yds": 5.5,
         "receptions": 0.5
       },
       "dvp": {
@@ -9522,8 +10715,8 @@
         "rush_rec_yds": 78.9
       },
       "lines": {
-        "rush_yds": 25.5,
-        "rec_yds": 13.5,
+        "rush_yds": 24.5,
+        "rec_yds": 14.5,
         "receptions": 2.5
       },
       "dvp": {
@@ -9551,7 +10744,7 @@
         "targets": 0.9
       },
       "lines": {
-        "rec_yds": 7.5,
+        "rec_yds": 5.5,
         "receptions": 0.5
       },
       "dvp": {
@@ -9608,7 +10801,7 @@
         "rush_rec_yds": 60.6
       },
       "lines": {
-        "rush_yds": 75.5,
+        "rush_yds": 77.5,
         "rec_yds": 15.5,
         "receptions": 2.5
       },
@@ -9637,7 +10830,7 @@
         "targets": 2.8
       },
       "lines": {
-        "rec_yds": 51.5,
+        "rec_yds": 48.5,
         "receptions": 3.5
       },
       "dvp": {
@@ -9712,11 +10905,31 @@
         "targets": 2.2
       },
       "lines": {
-        "rec_yds": 7.5,
-        "receptions": 0.5
+        "rec_yds": 10.5,
+        "receptions": 1.5
       },
       "dvp": {
         "rank": 18,
+        "label": "Neutral"
+      },
+      "injury": null
+    },
+    {
+      "player_name": "Ty Simpson",
+      "player_id": "00-0041568",
+      "team": "LA",
+      "position": "QB",
+      "opponent": "SF",
+      "game_id": "2026_14_LA_SF",
+      "is_home": false,
+      "depth_chart_rank": 3,
+      "usage": {
+        "blend_source": "positional_prior (dc_rank=3)"
+      },
+      "projections": {},
+      "lines": null,
+      "dvp": {
+        "rank": 15,
         "label": "Neutral"
       },
       "injury": null
@@ -9734,10 +10947,10 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "pass_yds": 40.1,
-        "pass_tds": 0.34,
-        "completions": 4.7,
-        "pass_att": 8.0,
+        "pass_yds": 40.9,
+        "pass_tds": 0.35,
+        "completions": 4.8,
+        "pass_att": 8.1,
         "interceptions": 0.18,
         "rush_yds": 5.5,
         "rush_tds": 0.04
@@ -9762,10 +10975,10 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 24.2,
+        "rec_yds": 24.7,
         "rec_tds": 0.07,
         "receptions": 2.0,
-        "targets": 2.9
+        "targets": 3.0
       },
       "lines": null,
       "dvp": {
@@ -9787,23 +11000,29 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rush_yds": 51.4,
-        "rush_tds": 0.51,
-        "carries": 15.2,
-        "rec_yds": 22.2,
-        "rec_tds": 0.38,
-        "receptions": 3.8,
-        "targets": 4.1,
-        "rush_rec_yds": 73.6
+        "rush_yds": 52.5,
+        "rush_tds": 0.52,
+        "carries": 15.5,
+        "rec_yds": 22.6,
+        "rec_tds": 0.39,
+        "receptions": 3.9,
+        "targets": 4.2,
+        "rush_rec_yds": 75.1
       },
       "lines": {
-        "rush_yds": 56.5
+        "rush_yds": 56.5,
+        "rec_yds": 17.5,
+        "receptions": 3.5
       },
       "dvp": {
         "rank": 20,
         "label": "Tough"
       },
-      "injury": null
+      "injury": {
+        "status": "Questionable",
+        "body_part": "Finger",
+        "practice": null
+      }
     },
     {
       "player_name": "Jordan Love",
@@ -9818,17 +11037,18 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "pass_yds": 269.3,
-        "pass_tds": 1.76,
-        "completions": 22.0,
-        "pass_att": 36.6,
+        "pass_yds": 274.7,
+        "pass_tds": 1.8,
+        "completions": 22.4,
+        "pass_att": 37.3,
         "interceptions": 0.93,
         "rush_yds": 5.1,
         "rush_tds": 0.12
       },
       "lines": {
-        "pass_yds": 256.5,
-        "pass_tds": 1.5
+        "pass_yds": 263.5,
+        "pass_tds": 1.5,
+        "rush_yds": 2.5
       },
       "dvp": {
         "rank": 28,
@@ -9849,7 +11069,7 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 6.6,
+        "rec_yds": 6.7,
         "rec_tds": 0.07,
         "receptions": 0.6,
         "targets": 1.4
@@ -9874,16 +11094,20 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 5.5,
-        "receptions": 0.7,
-        "targets": 1.5
+        "rec_yds": 5.6,
+        "receptions": 0.8,
+        "targets": 1.6
       },
       "lines": null,
       "dvp": {
         "rank": 28,
         "label": "Avoid"
       },
-      "injury": null
+      "injury": {
+        "status": "Questionable",
+        "body_part": "Ribs",
+        "practice": null
+      }
     },
     {
       "player_name": "Christian Watson",
@@ -9898,17 +11122,24 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 79.2,
-        "rec_tds": 0.63,
+        "rec_yds": 80.8,
+        "rec_tds": 0.65,
         "receptions": 4.5,
-        "targets": 7.2
+        "targets": 7.3
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 72.5,
+        "receptions": 4.5
+      },
       "dvp": {
         "rank": 28,
         "label": "Avoid"
       },
-      "injury": null
+      "injury": {
+        "status": "Questionable",
+        "body_part": "Ribs",
+        "practice": null
+      }
     },
     {
       "player_name": "Chris Brooks",
@@ -9923,13 +11154,13 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rush_yds": 11.8,
+        "rush_yds": 12.0,
         "rush_tds": 0.01,
-        "carries": 2.7,
-        "rec_yds": 10.6,
+        "carries": 2.8,
+        "rec_yds": 10.8,
         "receptions": 1.4,
-        "targets": 1.7,
-        "rush_rec_yds": 22.4
+        "targets": 1.8,
+        "rush_rec_yds": 22.8
       },
       "lines": null,
       "dvp": {
@@ -9951,14 +11182,46 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 42.1,
-        "rec_tds": 0.34,
-        "receptions": 3.4,
-        "targets": 5.5
+        "rec_yds": 43.0,
+        "rec_tds": 0.35,
+        "receptions": 3.5,
+        "targets": 5.6
+      },
+      "lines": {
+        "rec_yds": 35.5,
+        "receptions": 3.5
+      },
+      "dvp": {
+        "rank": 23,
+        "label": "Tough"
+      },
+      "injury": null
+    },
+    {
+      "player_name": "MarShawn Lloyd",
+      "player_id": "00-0039811",
+      "team": "GB",
+      "position": "RB",
+      "opponent": "BUF",
+      "game_id": "2026_14_BUF_GB",
+      "is_home": true,
+      "depth_chart_rank": 4,
+      "usage": {
+        "blend_source": "blended (cw=0.65, pw=0.35)"
+      },
+      "projections": {
+        "rush_yds": 14.1,
+        "rush_tds": 0.15,
+        "carries": 5.0,
+        "rec_yds": 8.9,
+        "rec_tds": 0.07,
+        "receptions": 1.5,
+        "targets": 1.6,
+        "rush_rec_yds": 23.0
       },
       "lines": null,
       "dvp": {
-        "rank": 23,
+        "rank": 20,
         "label": "Tough"
       },
       "injury": null
@@ -9976,12 +11239,15 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 16.4,
+        "rec_yds": 16.8,
         "rec_tds": 0.11,
-        "receptions": 1.6,
-        "targets": 2.1
+        "receptions": 1.7,
+        "targets": 2.2
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 11.5,
+        "receptions": 1.5
+      },
       "dvp": {
         "rank": 28,
         "label": "Avoid"
@@ -10001,15 +11267,17 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rush_yds": 18.6,
+        "rush_yds": 19.0,
         "rush_tds": 0.07,
-        "carries": 5.2,
-        "rec_yds": 2.4,
+        "carries": 5.3,
+        "rec_yds": 2.5,
         "receptions": 0.2,
         "targets": 0.4,
-        "rush_rec_yds": 21.0
+        "rush_rec_yds": 21.5
       },
-      "lines": null,
+      "lines": {
+        "rush_yds": 6.5
+      },
       "dvp": {
         "rank": 20,
         "label": "Tough"
@@ -10029,8 +11297,8 @@
         "blend_source": "current_season_only"
       },
       "projections": {
-        "rec_yds": 11.5,
-        "receptions": 0.9,
+        "rec_yds": 11.7,
+        "receptions": 1.0,
         "targets": 1.4
       },
       "lines": null,
@@ -10053,12 +11321,15 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 62.7,
+        "rec_yds": 63.9,
         "rec_tds": 0.32,
-        "receptions": 4.1,
-        "targets": 7.6
+        "receptions": 4.2,
+        "targets": 7.8
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 70.5,
+        "receptions": 5.5
+      },
       "dvp": {
         "rank": 28,
         "label": "Avoid"
@@ -10082,7 +11353,7 @@
         "blend_source": "current_season_only"
       },
       "projections": {
-        "rec_yds": 6.9,
+        "rec_yds": 7.0,
         "rec_tds": 0.09,
         "receptions": 0.6,
         "targets": 1.0
@@ -10131,12 +11402,15 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 50.5,
-        "rec_tds": 0.45,
-        "receptions": 4.1,
-        "targets": 6.3
+        "rec_yds": 51.6,
+        "rec_tds": 0.46,
+        "receptions": 4.2,
+        "targets": 6.4
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 51.5,
+        "receptions": 4.5
+      },
       "dvp": {
         "rank": 21,
         "label": "Tough"
@@ -10156,18 +11430,18 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "pass_yds": 231.9,
-        "pass_tds": 1.41,
-        "completions": 20.4,
-        "pass_att": 31.0,
+        "pass_yds": 236.6,
+        "pass_tds": 1.44,
+        "completions": 20.8,
+        "pass_att": 31.6,
         "interceptions": 0.72,
         "rush_yds": 26.8,
         "rush_tds": 0.87
       },
       "lines": {
-        "pass_yds": 228.5,
+        "pass_yds": 222.5,
         "pass_tds": 1.5,
-        "rush_yds": 31.5
+        "rush_yds": 29.5
       },
       "dvp": {
         "rank": 26,
@@ -10188,8 +11462,8 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 6.5,
-        "rec_tds": 0.09,
+        "rec_yds": 6.6,
+        "rec_tds": 0.1,
         "receptions": 0.9,
         "targets": 1.1
       },
@@ -10213,16 +11487,20 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rush_yds": 6.3,
+        "rush_yds": 6.4,
         "rush_tds": 0.05,
         "carries": 1.9,
-        "rec_yds": 25.2,
+        "rec_yds": 25.7,
         "rec_tds": 0.05,
-        "receptions": 2.5,
-        "targets": 2.7,
-        "rush_rec_yds": 31.5
+        "receptions": 2.6,
+        "targets": 2.8,
+        "rush_rec_yds": 32.1
       },
-      "lines": null,
+      "lines": {
+        "rush_yds": 2.5,
+        "rec_yds": 15.5,
+        "receptions": 2.5
+      },
       "dvp": {
         "rank": 8,
         "label": "Favorable"
@@ -10242,12 +11520,15 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 14.3,
-        "rec_tds": 0.1,
+        "rec_yds": 14.6,
+        "rec_tds": 0.11,
         "receptions": 1.7,
         "targets": 2.5
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 11.5,
+        "receptions": 1.5
+      },
       "dvp": {
         "rank": 31,
         "label": "Avoid"
@@ -10267,17 +11548,19 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rush_yds": 111.6,
-        "rush_tds": 0.98,
-        "carries": 23.1,
-        "rec_yds": 13.4,
-        "rec_tds": 0.04,
+        "rush_yds": 113.9,
+        "rush_tds": 1.0,
+        "carries": 23.6,
+        "rec_yds": 13.6,
+        "rec_tds": 0.05,
         "receptions": 1.8,
-        "targets": 2.2,
-        "rush_rec_yds": 125.0
+        "targets": 2.3,
+        "rush_rec_yds": 127.5
       },
       "lines": {
-        "rush_yds": 92.5
+        "rush_yds": 95.5,
+        "rec_yds": 6.5,
+        "receptions": 1.5
       },
       "dvp": {
         "rank": 8,
@@ -10298,12 +11581,15 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 53.9,
-        "rec_tds": 0.23,
-        "receptions": 4.5,
-        "targets": 6.2
+        "rec_yds": 55.0,
+        "rec_tds": 0.24,
+        "receptions": 4.6,
+        "targets": 6.3
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 40.5,
+        "receptions": 3.5
+      },
       "dvp": {
         "rank": 21,
         "label": "Tough"
@@ -10323,7 +11609,7 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 15.2,
+        "rec_yds": 15.5,
         "rec_tds": 0.15,
         "receptions": 0.7,
         "targets": 1.8
@@ -10348,12 +11634,15 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 41.9,
+        "rec_yds": 42.7,
         "rec_tds": 0.25,
-        "receptions": 3.4,
-        "targets": 4.6
+        "receptions": 3.5,
+        "targets": 4.7
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 36.5,
+        "receptions": 3.5
+      },
       "dvp": {
         "rank": 31,
         "label": "Avoid"
@@ -10373,19 +11662,49 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rush_yds": 11.9,
+        "rush_yds": 12.1,
         "rush_tds": 0.02,
         "carries": 3.3,
-        "rec_yds": 5.3,
+        "rec_yds": 5.4,
         "rec_tds": 0.05,
         "receptions": 0.5,
         "targets": 0.8,
-        "rush_rec_yds": 17.2
+        "rush_rec_yds": 17.5
       },
-      "lines": null,
+      "lines": {
+        "rush_yds": 4.5
+      },
       "dvp": {
         "rank": 8,
         "label": "Favorable"
+      },
+      "injury": null
+    },
+    {
+      "player_name": "Keon Coleman",
+      "player_id": "00-0039901",
+      "team": "BUF",
+      "position": "WR",
+      "opponent": "GB",
+      "game_id": "2026_14_BUF_GB",
+      "is_home": false,
+      "depth_chart_rank": 3,
+      "usage": {
+        "blend_source": "blended (cw=0.65, pw=0.35)"
+      },
+      "projections": {
+        "rec_yds": 33.8,
+        "rec_tds": 0.35,
+        "receptions": 2.9,
+        "targets": 4.4
+      },
+      "lines": {
+        "rec_yds": 14.5,
+        "receptions": 1.5
+      },
+      "dvp": {
+        "rank": 21,
+        "label": "Tough"
       },
       "injury": null
     },
@@ -10427,8 +11746,8 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 5.7,
-        "rec_tds": 0.05,
+        "rec_yds": 5.8,
+        "rec_tds": 0.06,
         "receptions": 0.5,
         "targets": 0.7
       },
@@ -10452,7 +11771,7 @@
         "blend_source": "current_season_only"
       },
       "projections": {
-        "targets": 1.4
+        "targets": 1.5
       },
       "lines": null,
       "dvp": {
@@ -10474,14 +11793,14 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rush_yds": 11.0,
+        "rush_yds": 10.4,
         "rush_tds": 0.03,
-        "carries": 2.8,
-        "rec_yds": 6.4,
+        "carries": 2.7,
+        "rec_yds": 6.1,
         "rec_tds": 0.02,
-        "receptions": 1.0,
-        "targets": 1.0,
-        "rush_rec_yds": 17.4
+        "receptions": 0.9,
+        "targets": 0.9,
+        "rush_rec_yds": 16.5
       },
       "lines": null,
       "dvp": {
@@ -10503,15 +11822,47 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 53.6,
-        "rec_tds": 0.13,
-        "receptions": 4.3,
-        "targets": 6.8
+        "rec_yds": 51.0,
+        "rec_tds": 0.12,
+        "receptions": 4.1,
+        "targets": 6.4
       },
       "lines": null,
       "dvp": {
         "rank": 8,
         "label": "Favorable"
+      },
+      "injury": {
+        "status": "Questionable",
+        "body_part": "Ankle",
+        "practice": null
+      }
+    },
+    {
+      "player_name": "J.K. Dobbins",
+      "player_id": "00-0036158",
+      "team": "JAX",
+      "position": "RB",
+      "opponent": "PIT",
+      "game_id": "2026_14_PIT_JAX",
+      "is_home": true,
+      "depth_chart_rank": 2,
+      "usage": {
+        "blend_source": "blended (cw=0.65, pw=0.35)"
+      },
+      "projections": {
+        "rush_yds": 35.0,
+        "rush_tds": 0.31,
+        "carries": 9.6,
+        "rec_yds": 4.1,
+        "receptions": 1.1,
+        "targets": 1.1,
+        "rush_rec_yds": 39.1
+      },
+      "lines": null,
+      "dvp": {
+        "rank": 24,
+        "label": "Tough"
       },
       "injury": null
     },
@@ -10528,8 +11879,8 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 2.1,
-        "rec_tds": 0.04,
+        "rec_yds": 2.0,
+        "rec_tds": 0.03,
         "receptions": 0.2,
         "targets": 0.4
       },
@@ -10538,7 +11889,11 @@
         "rank": 10,
         "label": "Favorable"
       },
-      "injury": null
+      "injury": {
+        "status": "Questionable",
+        "body_part": "Ankle",
+        "practice": null
+      }
     },
     {
       "player_name": "Trevor Lawrence",
@@ -10553,20 +11908,53 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "pass_yds": 237.3,
-        "pass_tds": 1.45,
-        "completions": 19.5,
-        "pass_att": 28.2,
+        "pass_yds": 225.5,
+        "pass_tds": 1.37,
+        "completions": 18.6,
+        "pass_att": 26.8,
         "interceptions": 0.86,
         "rush_yds": 12.3,
         "rush_tds": 0.27
       },
-      "lines": null,
+      "lines": {
+        "pass_yds": 224.5,
+        "pass_tds": 1.5,
+        "rush_yds": 9.5
+      },
       "dvp": {
         "rank": 5,
         "label": "Smash"
       },
       "injury": null
+    },
+    {
+      "player_name": "Parker Washington",
+      "player_id": "00-0038606",
+      "team": "JAX",
+      "position": "WR",
+      "opponent": "PIT",
+      "game_id": "2026_14_PIT_JAX",
+      "is_home": true,
+      "depth_chart_rank": 1,
+      "usage": {
+        "blend_source": "blended (cw=0.65, pw=0.35)"
+      },
+      "projections": {
+        "rec_yds": 60.4,
+        "rec_tds": 0.33,
+        "receptions": 3.7,
+        "targets": 6.8
+      },
+      "lines": null,
+      "dvp": {
+        "rank": 8,
+        "label": "Favorable"
+      },
+      "injury": {
+        "status": "Questionable",
+        "body_part": "Shoulder",
+        "practice": null
+      }
     },
     {
       "player_name": "Chris Rodriguez Jr.",
@@ -10581,18 +11969,43 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rush_yds": 23.3,
-        "rush_tds": 0.48,
-        "carries": 6.2,
-        "rec_yds": 3.9,
+        "rush_yds": 22.2,
+        "rush_tds": 0.45,
+        "carries": 5.9,
+        "rec_yds": 3.7,
         "receptions": 0.4,
         "targets": 0.5,
-        "rush_rec_yds": 27.2
+        "rush_rec_yds": 25.9
       },
       "lines": null,
       "dvp": {
         "rank": 24,
         "label": "Tough"
+      },
+      "injury": null
+    },
+    {
+      "player_name": "Brenton Strange",
+      "player_id": "00-0038935",
+      "team": "JAX",
+      "position": "TE",
+      "opponent": "PIT",
+      "game_id": "2026_14_PIT_JAX",
+      "is_home": true,
+      "depth_chart_rank": 1,
+      "usage": {
+        "blend_source": "blended (cw=0.65, pw=0.35)"
+      },
+      "projections": {
+        "rec_yds": 36.2,
+        "rec_tds": 0.21,
+        "receptions": 3.2,
+        "targets": 3.9
+      },
+      "lines": null,
+      "dvp": {
+        "rank": 10,
+        "label": "Favorable"
       },
       "injury": null
     },
@@ -10609,10 +12022,10 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 29.9,
-        "rec_tds": 0.2,
-        "receptions": 2.2,
-        "targets": 4.4
+        "rec_yds": 28.5,
+        "rec_tds": 0.19,
+        "receptions": 2.1,
+        "targets": 4.2
       },
       "lines": null,
       "dvp": {
@@ -10634,10 +12047,10 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "pass_yds": 42.6,
+        "pass_yds": 40.5,
         "pass_tds": 0.15,
-        "completions": 4.0,
-        "pass_att": 6.3,
+        "completions": 3.8,
+        "pass_att": 6.0,
         "interceptions": 0.09,
         "rush_yds": 0.9
       },
@@ -10663,10 +12076,10 @@
       "projections": {
         "rush_yds": 1.2,
         "carries": 0.4,
-        "rec_yds": 2.1,
+        "rec_yds": 2.0,
         "receptions": 0.5,
         "targets": 0.8,
-        "rush_rec_yds": 3.3
+        "rush_rec_yds": 3.2
       },
       "lines": null,
       "dvp": {
@@ -10688,10 +12101,10 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 16.8,
+        "rec_yds": 16.0,
         "rec_tds": 0.06,
-        "receptions": 1.6,
-        "targets": 2.5
+        "receptions": 1.5,
+        "targets": 2.3
       },
       "lines": null,
       "dvp": {
@@ -10699,6 +12112,39 @@
         "label": "Favorable"
       },
       "injury": null
+    },
+    {
+      "player_name": "Bhayshul Tuten",
+      "player_id": "00-0040719",
+      "team": "JAX",
+      "position": "RB",
+      "opponent": "PIT",
+      "game_id": "2026_14_PIT_JAX",
+      "is_home": true,
+      "depth_chart_rank": 1,
+      "usage": {
+        "blend_source": "blended (cw=0.65, pw=0.35)"
+      },
+      "projections": {
+        "rush_yds": 34.6,
+        "rush_tds": 0.35,
+        "carries": 9.5,
+        "rec_yds": 15.8,
+        "rec_tds": 0.19,
+        "receptions": 1.5,
+        "targets": 1.5,
+        "rush_rec_yds": 50.4
+      },
+      "lines": null,
+      "dvp": {
+        "rank": 24,
+        "label": "Tough"
+      },
+      "injury": {
+        "status": "Questionable",
+        "body_part": "Ankle",
+        "practice": null
+      }
     },
     {
       "player_name": "Tanner Koziol",
@@ -10713,9 +12159,9 @@
         "blend_source": "current_season_only"
       },
       "projections": {
-        "rec_yds": 9.3,
+        "rec_yds": 8.9,
         "receptions": 1.1,
-        "targets": 1.3
+        "targets": 1.2
       },
       "lines": null,
       "dvp": {
@@ -10737,10 +12183,10 @@
         "blend_source": "current_season_only"
       },
       "projections": {
-        "rec_yds": 25.2,
-        "rec_tds": 0.18,
-        "receptions": 1.8,
-        "targets": 3.0
+        "rec_yds": 24.0,
+        "rec_tds": 0.17,
+        "receptions": 1.7,
+        "targets": 2.9
       },
       "lines": null,
       "dvp": {
@@ -10762,7 +12208,7 @@
         "blend_source": "current_season_only"
       },
       "projections": {
-        "rec_yds": 5.4,
+        "rec_yds": 5.2,
         "receptions": 0.5,
         "targets": 1.0
       },
@@ -10786,10 +12232,10 @@
         "blend_source": "current_season_only"
       },
       "projections": {
-        "rec_yds": 16.1,
-        "rec_tds": 0.22,
+        "rec_yds": 15.3,
+        "rec_tds": 0.21,
         "receptions": 1.2,
-        "targets": 1.7
+        "targets": 1.6
       },
       "lines": null,
       "dvp": {
@@ -10812,15 +12258,19 @@
       },
       "projections": {
         "rec_yds": 1.2,
-        "receptions": 0.5,
+        "receptions": 0.4,
         "targets": 0.7
       },
       "lines": null,
       "dvp": {
-        "rank": 29,
+        "rank": 30,
         "label": "Avoid"
       },
-      "injury": null
+      "injury": {
+        "status": "Questionable",
+        "body_part": "Illness",
+        "practice": null
+      }
     },
     {
       "player_name": "Mason Rudolph",
@@ -10835,15 +12285,19 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "pass_yds": 82.6,
-        "pass_tds": 0.38,
-        "completions": 7.2,
-        "pass_att": 10.2,
+        "pass_yds": 78.5,
+        "pass_tds": 0.36,
+        "completions": 6.8,
+        "pass_att": 9.7,
         "interceptions": 0.24,
         "rush_yds": 3.2,
         "rush_tds": 0.01
       },
-      "lines": null,
+      "lines": {
+        "pass_yds": 181.5,
+        "pass_tds": 0.5,
+        "rush_yds": 4.5
+      },
       "dvp": {
         "rank": 10,
         "label": "Favorable"
@@ -10863,10 +12317,10 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rush_yds": 1.3,
-        "carries": 0.6,
+        "rush_yds": 1.2,
+        "carries": 0.5,
         "rec_yds": 0.1,
-        "rush_rec_yds": 1.4
+        "rush_rec_yds": 1.3
       },
       "lines": null,
       "dvp": {
@@ -10888,17 +12342,57 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 47.7,
-        "rec_tds": 0.23,
-        "receptions": 3.6,
-        "targets": 6.8
+        "rec_yds": 45.3,
+        "rec_tds": 0.22,
+        "receptions": 3.5,
+        "targets": 6.4
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 39.5,
+        "receptions": 3.5
+      },
       "dvp": {
         "rank": 4,
         "label": "Smash"
       },
       "injury": null
+    },
+    {
+      "player_name": "Rico Dowdle",
+      "player_id": "00-0036139",
+      "team": "PIT",
+      "position": "RB",
+      "opponent": "JAX",
+      "game_id": "2026_14_PIT_JAX",
+      "is_home": false,
+      "depth_chart_rank": 2,
+      "usage": {
+        "blend_source": "blended (cw=0.65, pw=0.35)"
+      },
+      "projections": {
+        "rush_yds": 28.4,
+        "rush_tds": 0.14,
+        "carries": 7.2,
+        "rec_yds": 11.8,
+        "rec_tds": 0.03,
+        "receptions": 2.2,
+        "targets": 2.4,
+        "rush_rec_yds": 40.2
+      },
+      "lines": {
+        "rush_yds": 30.5,
+        "rec_yds": 7.5,
+        "receptions": 1.5
+      },
+      "dvp": {
+        "rank": 32,
+        "label": "Avoid"
+      },
+      "injury": {
+        "status": "Questionable",
+        "body_part": "Concussion",
+        "practice": null
+      }
     },
     {
       "player_name": "Michael Pittman",
@@ -10913,10 +12407,10 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 31.6,
+        "rec_yds": 30.1,
         "rec_tds": 0.09,
-        "receptions": 2.8,
-        "targets": 4.3
+        "receptions": 2.7,
+        "targets": 4.1
       },
       "lines": null,
       "dvp": {
@@ -10938,14 +12432,17 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 22.9,
-        "rec_tds": 0.37,
-        "receptions": 2.6,
-        "targets": 3.6
+        "rec_yds": 21.7,
+        "rec_tds": 0.36,
+        "receptions": 2.4,
+        "targets": 3.4
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 20.5,
+        "receptions": 2.5
+      },
       "dvp": {
-        "rank": 29,
+        "rank": 30,
         "label": "Avoid"
       },
       "injury": null
@@ -10963,16 +12460,20 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rush_yds": 44.6,
-        "rush_tds": 0.18,
-        "carries": 10.2,
-        "rec_yds": 23.9,
+        "rush_yds": 42.4,
+        "rush_tds": 0.17,
+        "carries": 9.7,
+        "rec_yds": 22.7,
         "rec_tds": 0.07,
-        "receptions": 2.8,
-        "targets": 3.2,
-        "rush_rec_yds": 68.5
+        "receptions": 2.6,
+        "targets": 3.1,
+        "rush_rec_yds": 65.1
       },
-      "lines": null,
+      "lines": {
+        "rush_yds": 60.5,
+        "rec_yds": 17.5,
+        "receptions": 2.5
+      },
       "dvp": {
         "rank": 32,
         "label": "Avoid"
@@ -10992,12 +12493,12 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rush_yds": 2.6,
+        "rush_yds": 2.5,
         "carries": 0.5,
         "rec_yds": 0.1,
         "receptions": 0.1,
         "targets": 0.1,
-        "rush_rec_yds": 2.7
+        "rush_rec_yds": 2.6
       },
       "lines": null,
       "dvp": {
@@ -11019,17 +12520,24 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 21.3,
-        "rec_tds": 0.18,
-        "receptions": 1.8,
-        "targets": 2.8
+        "rec_yds": 20.3,
+        "rec_tds": 0.17,
+        "receptions": 1.7,
+        "targets": 2.6
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 11.5,
+        "receptions": 1.5
+      },
       "dvp": {
-        "rank": 29,
+        "rank": 30,
         "label": "Avoid"
       },
-      "injury": null
+      "injury": {
+        "status": "Questionable",
+        "body_part": "Knee",
+        "practice": null
+      }
     },
     {
       "player_name": "Roman Wilson",
@@ -11044,10 +12552,10 @@
         "blend_source": "blended (cw=0.65, pw=0.35)"
       },
       "projections": {
-        "rec_yds": 27.8,
-        "rec_tds": 0.17,
-        "receptions": 1.8,
-        "targets": 3.1
+        "rec_yds": 26.4,
+        "rec_tds": 0.16,
+        "receptions": 1.7,
+        "targets": 3.0
       },
       "lines": null,
       "dvp": {
@@ -11089,11 +12597,31 @@
         "blend_source": "current_season_only"
       },
       "projections": {
-        "rec_yds": 37.6,
-        "rec_tds": 0.26,
-        "receptions": 2.6,
-        "targets": 3.2
+        "rec_yds": 35.7,
+        "rec_tds": 0.24,
+        "receptions": 2.5,
+        "targets": 3.1
       },
+      "lines": null,
+      "dvp": {
+        "rank": 4,
+        "label": "Smash"
+      },
+      "injury": null
+    },
+    {
+      "player_name": "Kaden Wetjen",
+      "player_id": "00-0041397",
+      "team": "PIT",
+      "position": "WR",
+      "opponent": "JAX",
+      "game_id": "2026_14_PIT_JAX",
+      "is_home": false,
+      "depth_chart_rank": 6,
+      "usage": {
+        "blend_source": "current_season_only"
+      },
+      "projections": {},
       "lines": null,
       "dvp": {
         "rank": 4,
@@ -11136,15 +12664,58 @@
         "blend_source": "current_season_only"
       },
       "projections": {
-        "rec_yds": 34.1,
+        "rec_yds": 32.4,
         "rec_tds": 0.07,
-        "receptions": 3.5,
-        "targets": 5.2
+        "receptions": 3.4,
+        "targets": 4.9
       },
-      "lines": null,
+      "lines": {
+        "rec_yds": 19.5,
+        "receptions": 2.5
+      },
       "dvp": {
         "rank": 4,
         "label": "Smash"
+      },
+      "injury": null
+    },
+    {
+      "player_name": "Eli Heidenreich",
+      "player_id": "00-0041490",
+      "team": "PIT",
+      "position": "RB",
+      "opponent": "JAX",
+      "game_id": "2026_14_PIT_JAX",
+      "is_home": false,
+      "depth_chart_rank": 5,
+      "usage": {
+        "blend_source": "current_season_only"
+      },
+      "projections": {},
+      "lines": null,
+      "dvp": {
+        "rank": 32,
+        "label": "Avoid"
+      },
+      "injury": null
+    },
+    {
+      "player_name": "Drew Allar",
+      "player_id": "00-0041565",
+      "team": "PIT",
+      "position": "QB",
+      "opponent": "JAX",
+      "game_id": "2026_14_PIT_JAX",
+      "is_home": false,
+      "depth_chart_rank": 3,
+      "usage": {
+        "blend_source": "positional_prior (dc_rank=3)"
+      },
+      "projections": {},
+      "lines": null,
+      "dvp": {
+        "rank": 10,
+        "label": "Favorable"
       },
       "injury": null
     }
