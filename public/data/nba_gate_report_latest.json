@@ -1,22 +1,22 @@
 {
   "result": "PASS",
   "file": "E:\\Betrilo\\NBA\\outputs\\site\\nba_player_projections_latest.json",
-  "run_at": "2026-12-08T22:46:15.389764+00:00",
-  "slate_date": "2026-12-08",
-  "today_et": "2026-12-08",
-  "player_count": 40,
-  "game_count": 2,
+  "run_at": "2026-12-10T12:06:50.875571+00:00",
+  "slate_date": "2026-12-10",
+  "today_et": "2026-12-10",
+  "player_count": 255,
+  "game_count": 13,
   "checks": {
     "1_slate_date_and_sample": {
       "passed": true,
-      "slate_date": "2026-12-08",
-      "expected_date": "2026-12-08",
+      "slate_date": "2026-12-10",
+      "expected_date": "2026-12-10",
       "is_sample": false
     },
     "2_game_count": {
       "passed": true,
-      "json_games": 2,
-      "scoreboard_games": 2
+      "json_games": 13,
+      "scoreboard_games": 13
     },
     "3_game_coverage": {
       "passed": true,
@@ -35,19 +35,30 @@
     "6_prior_season_cap": {
       "passed": true,
       "dropped": [],
-      "exempted": [],
-      "players_checked": 34,
+      "exempted": [
+        {
+          "player": "Terrence Shannon Jr.",
+          "player_id": "1028028501",
+          "proj_pts": 17.0,
+          "avg_pts": 6.7,
+          "ratio": 2.55,
+          "exempt": true,
+          "current_season_avg": 13.7,
+          "current_season_games": 21
+        }
+      ],
+      "players_checked": 195,
       "players_dropped": 0
     },
     "7_integrity": {
       "passed": true,
       "issues": [],
       "players_dropped": 0,
-      "skipped_clamp_teams": 0
+      "skipped_clamp_teams": 10
     },
     "6_7_systemic_guard": {
       "passed": true,
-      "total_players": 40,
+      "total_players": 255,
       "players_dropped": 0,
       "drop_pct": 0.0,
       "threshold": 0.05
@@ -55,17 +66,51 @@
     "8_plausible_projections": {
       "passed": true,
       "issues": [],
-      "rotation_count": 40,
-      "median_rotation_pts": 9.0,
+      "rotation_count": 236,
+      "median_rotation_pts": 8.0,
       "team_scores": {
-        "BOS": 98.0,
-        "ATL": 101.0,
-        "SAS": 105.0,
-        "MEM": 102.0
+        "NYK": 92.0,
+        "CHA": 92.0,
+        "CHI": 99.0,
+        "ORL": 100.0,
+        "IND": 107.0,
+        "WAS": 110.0,
+        "DET": 94.0,
+        "PHI": 102.0,
+        "NOP": 106.0,
+        "BKN": 106.0,
+        "CLE": 108.0,
+        "MIA": 108.0,
+        "TOR": 103.0,
+        "MIL": 109.0,
+        "POR": 104.0,
+        "DAL": 103.0,
+        "OKC": 101.0,
+        "PHX": 102.0,
+        "DEN": 99.0,
+        "GSW": 105.0,
+        "UTA": 101.0,
+        "LAL": 101.0,
+        "MIN": 100.0,
+        "HOU": 101.0,
+        "LAC": 102.0
       },
       "zero_pts_pct": 0.0,
-      "dropped_games": [],
-      "thin_teams": {}
+      "dropped_games": [
+        {
+          "game": "MIN@SAC",
+          "game_id": "24975426",
+          "reasons": [
+            "SAC: score=0<85"
+          ],
+          "label": "insufficient roster data"
+        }
+      ],
+      "thin_teams": {
+        "SAC": [
+          "score=0<85"
+        ]
+      }
     },
     "9_core_player_missing": {
       "passed": true,
@@ -74,14 +119,28 @@
     },
     "10_vegas_cal_clamp": {
       "passed": true,
-      "clamped_teams": []
+      "clamped_teams": [
+        {
+          "team": "SAC",
+          "raw_total": 85.0,
+          "calibrated_total": 104.0,
+          "scale": 1.1
+        }
+      ]
     }
   },
   "failures": [],
   "matchups_checks": {
     "slate_date_match": true,
-    "game_count_before": 2,
-    "game_count_after": 2,
-    "dropped_games": []
+    "game_count_before": 13,
+    "game_count_after": 12,
+    "dropped_games": [
+      {
+        "game": "MIN@SAC",
+        "reasons": [
+          "thin roster: SAC"
+        ]
+      }
+    ]
   }
 }
