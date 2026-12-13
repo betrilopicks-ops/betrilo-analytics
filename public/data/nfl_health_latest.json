@@ -2,31 +2,31 @@
   "sport": "NFL",
   "verdict": "ALL GOOD",
   "headline": "All NFL surfaces current.",
-  "checked_at": "2026-12-10T18:17:00.658881",
+  "checked_at": "2026-12-13T06:01:45.022469",
   "cadence_note": "NFL updates weekly (Wed/Thu/Fri). No games Tue-Wed is normal.",
   "surfaces": [
     {
       "name": "nfl_team_rankings",
       "status": "OK",
-      "last_updated": "2026-12-10T18:15:22.246676",
+      "last_updated": "2026-12-13T06:00:25.732583",
       "age_hours": 0.0
     },
     {
       "name": "nfl_schedule",
       "status": "OK",
-      "last_updated": "2026-12-10T18:15:23.939606",
+      "last_updated": "2026-12-13T06:00:27.639977",
       "age_hours": 0.0
     },
     {
       "name": "nfl_player_projections",
       "status": "OK",
-      "last_updated": "2026-12-10T18:16:34.936361",
+      "last_updated": "2026-12-13T06:01:22.809984",
       "age_hours": 0.0
     },
     {
       "name": "nfl_game_matchups",
       "status": "OK",
-      "last_updated": "2026-12-10T18:16:57.598139",
+      "last_updated": "2026-12-13T06:01:41.513213",
       "age_hours": 0.0
     },
     {
@@ -38,7 +38,7 @@
     {
       "name": "freeze_status",
       "status": "OK",
-      "detail": "All required freezes present (1 checked)",
+      "detail": "All required freezes present (2 checked)",
       "freezes": {
         "wednesday_initial": {
           "status": "OK",
@@ -47,6 +47,14 @@
           "frozen_at": "2026-12-09T14:01:28.070354-05:00",
           "scope": "2026-12-09",
           "file": "nfl_picks_2026_wk14_wednesday_initial_2026-12-09.csv"
+        },
+        "friday_final": {
+          "status": "OK",
+          "pick_count": 338,
+          "coverage_ok": true,
+          "frozen_at": "2026-12-11T14:01:29.466260-05:00",
+          "scope": "2026-12-11",
+          "file": "nfl_picks_2026_wk14_friday_final_2026-12-11.csv"
         }
       }
     }
