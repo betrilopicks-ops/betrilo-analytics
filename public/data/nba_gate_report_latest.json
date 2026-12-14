@@ -1,22 +1,22 @@
 {
   "result": "PASS",
   "file": "E:\\Betrilo\\NBA\\outputs\\site\\nba_player_projections_latest.json",
-  "run_at": "2026-12-13T15:16:10.577412+00:00",
-  "slate_date": "2026-12-13",
-  "today_et": "2026-12-13",
-  "player_count": 117,
-  "game_count": 6,
+  "run_at": "2026-12-14T12:06:21.171881+00:00",
+  "slate_date": "2026-12-14",
+  "today_et": "2026-12-14",
+  "player_count": 218,
+  "game_count": 11,
   "checks": {
     "1_slate_date_and_sample": {
       "passed": true,
-      "slate_date": "2026-12-13",
-      "expected_date": "2026-12-13",
+      "slate_date": "2026-12-14",
+      "expected_date": "2026-12-14",
       "is_sample": false
     },
     "2_game_count": {
       "passed": true,
-      "json_games": 6,
-      "scoreboard_games": 6
+      "json_games": 11,
+      "scoreboard_games": 11
     },
     "3_game_coverage": {
       "passed": true,
@@ -36,7 +36,7 @@
       "passed": true,
       "dropped": [],
       "exempted": [],
-      "players_checked": 89,
+      "players_checked": 171,
       "players_dropped": 0
     },
     "7_integrity": {
@@ -47,7 +47,7 @@
     },
     "6_7_systemic_guard": {
       "passed": true,
-      "total_players": 117,
+      "total_players": 218,
       "players_dropped": 0,
       "drop_pct": 0.0,
       "threshold": 0.05
@@ -55,21 +55,31 @@
     "8_plausible_projections": {
       "passed": true,
       "issues": [],
-      "rotation_count": 117,
-      "median_rotation_pts": 9.0,
+      "rotation_count": 218,
+      "median_rotation_pts": 8.0,
       "team_scores": {
-        "BOS": 100.0,
+        "TOR": 95.0,
+        "CHA": 90.0,
         "BKN": 97.0,
-        "TOR": 107.0,
-        "OKC": 101.0,
-        "DET": 103.0,
-        "IND": 100.0,
-        "HOU": 104.0,
-        "CHI": 96.0,
-        "LAC": 101.0,
-        "SAS": 104.0,
-        "NOP": 110.0,
-        "SAC": 109.0
+        "DET": 104.0,
+        "PHI": 101.0,
+        "ORL": 94.0,
+        "WAS": 92.0,
+        "BOS": 103.0,
+        "MIA": 108.0,
+        "CHI": 104.0,
+        "MIL": 113.0,
+        "DAL": 107.0,
+        "GSW": 107.0,
+        "MEM": 101.0,
+        "NYK": 99.0,
+        "HOU": 97.0,
+        "ATL": 97.0,
+        "PHX": 101.0,
+        "MIN": 102.0,
+        "UTA": 100.0,
+        "NOP": 103.0,
+        "LAL": 112.0
       },
       "zero_pts_pct": 0.0,
       "dropped_games": [],
@@ -88,8 +98,8 @@
   "failures": [],
   "matchups_checks": {
     "slate_date_match": true,
-    "game_count_before": 6,
-    "game_count_after": 6,
+    "game_count_before": 11,
+    "game_count_after": 11,
     "dropped_games": []
   }
 }
