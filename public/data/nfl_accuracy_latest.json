@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-13T18:20:41.783411-05:00",
+  "generated_at": "2026-12-14T18:16:15.803366-05:00",
   "through_week": 14,
   "graded_weeks": [
     1,
@@ -17,52 +17,52 @@
     13,
     14
   ],
-  "total_graded": 3927,
+  "total_graded": 4025,
   "overall": {
-    "n": 3927,
-    "model_mae": 17.94,
-    "line_mae": 16.39,
-    "ratio": 1.095,
-    "line_closer_pct": 52.0
+    "n": 4025,
+    "model_mae": 17.86,
+    "line_mae": 16.3,
+    "ratio": 1.096,
+    "line_closer_pct": 52.2
   },
   "pooled": {
     "player_pass_tds": {
-      "n": 298,
-      "model_mae": 0.95,
-      "line_mae": 0.95,
-      "ratio": 1.0,
-      "line_closer_pct": 43.3,
+      "n": 306,
+      "model_mae": 0.96,
+      "line_mae": 0.97,
+      "ratio": 0.99,
+      "line_closer_pct": 43.5,
       "display_name": "Passing TDs"
     },
     "player_receptions": {
-      "n": 1392,
-      "model_mae": 1.69,
+      "n": 1427,
+      "model_mae": 1.68,
       "line_mae": 1.64,
-      "ratio": 1.03,
-      "line_closer_pct": 45.5,
+      "ratio": 1.024,
+      "line_closer_pct": 45.6,
       "display_name": "Receptions"
     },
     "player_reception_yds": {
-      "n": 1358,
-      "model_mae": 24.36,
-      "line_mae": 23.14,
-      "ratio": 1.053,
-      "line_closer_pct": 54.8,
+      "n": 1391,
+      "model_mae": 24.35,
+      "line_mae": 23.1,
+      "ratio": 1.054,
+      "line_closer_pct": 55.0,
       "display_name": "Receiving Yards"
     },
     "player_rush_yds": {
-      "n": 581,
-      "model_mae": 25.18,
-      "line_mae": 22.43,
-      "ratio": 1.123,
-      "line_closer_pct": 60.4,
+      "n": 595,
+      "model_mae": 25.03,
+      "line_mae": 22.26,
+      "ratio": 1.124,
+      "line_closer_pct": 60.7,
       "display_name": "Rushing Yards"
     },
     "player_pass_yds": {
-      "n": 298,
-      "model_mae": 67.47,
-      "line_mae": 58.2,
-      "ratio": 1.159,
+      "n": 306,
+      "model_mae": 66.77,
+      "line_mae": 57.46,
+      "ratio": 1.162,
       "line_closer_pct": 62.1,
       "display_name": "Passing Yards"
     }
@@ -153,40 +153,40 @@
       "line_closer_pct": 52.9
     },
     "14": {
-      "n": 243,
-      "model_mae": 15.73,
-      "line_mae": 14.97,
-      "ratio": 1.051,
-      "line_closer_pct": 50.2
+      "n": 341,
+      "model_mae": 15.46,
+      "line_mae": 14.22,
+      "ratio": 1.087,
+      "line_closer_pct": 52.5
     }
   },
   "by_position": {
     "player_pass_tds": {
       "QB": {
-        "n": 298,
-        "model_mae": 0.95,
-        "line_mae": 0.95,
-        "ratio": 1.0,
-        "line_closer_pct": 43.3
+        "n": 306,
+        "model_mae": 0.96,
+        "line_mae": 0.97,
+        "ratio": 0.99,
+        "line_closer_pct": 43.5
       }
     },
     "player_receptions": {
       "RB": {
-        "n": 289,
+        "n": 298,
         "model_mae": 1.52,
-        "line_mae": 1.53,
-        "ratio": 0.993,
-        "line_closer_pct": 40.8
+        "line_mae": 1.51,
+        "ratio": 1.007,
+        "line_closer_pct": 41.6
       },
       "TE": {
-        "n": 378,
-        "model_mae": 1.64,
-        "line_mae": 1.6,
+        "n": 388,
+        "model_mae": 1.63,
+        "line_mae": 1.59,
         "ratio": 1.025,
-        "line_closer_pct": 47.1
+        "line_closer_pct": 46.9
       },
       "WR": {
-        "n": 725,
+        "n": 741,
         "model_mae": 1.78,
         "line_mae": 1.71,
         "ratio": 1.041,
@@ -195,49 +195,49 @@
     },
     "player_reception_yds": {
       "RB": {
-        "n": 206,
-        "model_mae": 17.68,
-        "line_mae": 16.77,
-        "ratio": 1.054,
-        "line_closer_pct": 55.3
+        "n": 211,
+        "model_mae": 17.63,
+        "line_mae": 16.55,
+        "ratio": 1.065,
+        "line_closer_pct": 55.9
       },
       "TE": {
-        "n": 380,
-        "model_mae": 19.89,
-        "line_mae": 19.26,
-        "ratio": 1.033,
-        "line_closer_pct": 52.9
+        "n": 390,
+        "model_mae": 19.73,
+        "line_mae": 19.08,
+        "ratio": 1.034,
+        "line_closer_pct": 53.1
       },
       "WR": {
-        "n": 772,
-        "model_mae": 28.35,
-        "line_mae": 26.76,
-        "ratio": 1.059,
-        "line_closer_pct": 55.6
+        "n": 790,
+        "model_mae": 28.44,
+        "line_mae": 26.83,
+        "ratio": 1.06,
+        "line_closer_pct": 55.7
       }
     },
     "player_rush_yds": {
       "QB": {
-        "n": 121,
-        "model_mae": 17.61,
-        "line_mae": 15.57,
-        "ratio": 1.131,
+        "n": 124,
+        "model_mae": 17.71,
+        "line_mae": 15.69,
+        "ratio": 1.129,
         "line_closer_pct": 64.5
       },
       "RB": {
-        "n": 460,
-        "model_mae": 27.17,
-        "line_mae": 24.24,
-        "ratio": 1.121,
-        "line_closer_pct": 59.3
+        "n": 471,
+        "model_mae": 26.96,
+        "line_mae": 23.99,
+        "ratio": 1.124,
+        "line_closer_pct": 59.7
       }
     },
     "player_pass_yds": {
       "QB": {
-        "n": 298,
-        "model_mae": 67.47,
-        "line_mae": 58.2,
-        "ratio": 1.159,
+        "n": 306,
+        "model_mae": 66.77,
+        "line_mae": 57.46,
+        "ratio": 1.162,
         "line_closer_pct": 62.1
       }
     }
