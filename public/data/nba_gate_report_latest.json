@@ -1,10 +1,10 @@
 {
   "result": "PASS",
   "file": "E:\\Betrilo\\NBA\\outputs\\site\\nba_player_projections_latest.json",
-  "run_at": "2026-12-16T15:16:33.293223+00:00",
+  "run_at": "2026-12-16T22:46:38.903701+00:00",
   "slate_date": "2026-12-16",
   "today_et": "2026-12-16",
-  "player_count": 258,
+  "player_count": 256,
   "game_count": 13,
   "checks": {
     "1_slate_date_and_sample": {
@@ -34,10 +34,18 @@
     },
     "6_prior_season_cap": {
       "passed": true,
-      "dropped": [],
+      "dropped": [
+        {
+          "player": "Nah'Shon Hyland",
+          "player_id": "17896031",
+          "proj_pts": 22.0,
+          "avg_pts": 8.1,
+          "ratio": 2.71
+        }
+      ],
       "exempted": [],
-      "players_checked": 203,
-      "players_dropped": 0
+      "players_checked": 200,
+      "players_dropped": 1
     },
     "7_integrity": {
       "passed": true,
@@ -47,43 +55,43 @@
     },
     "6_7_systemic_guard": {
       "passed": true,
-      "total_players": 258,
-      "players_dropped": 0,
-      "drop_pct": 0.0,
+      "total_players": 256,
+      "players_dropped": 1,
+      "drop_pct": 0.004,
       "threshold": 0.05
     },
     "8_plausible_projections": {
       "passed": true,
       "issues": [],
-      "rotation_count": 258,
-      "median_rotation_pts": 8.0,
+      "rotation_count": 256,
+      "median_rotation_pts": 9.0,
       "team_scores": {
-        "WAS": 92.0,
-        "BOS": 99.0,
+        "WAS": 93.0,
+        "BOS": 100.0,
         "LAC": 98.0,
         "CHA": 100.0,
         "PHX": 98.0,
         "DET": 98.0,
-        "GSW": 103.0,
-        "IND": 106.0,
+        "GSW": 101.0,
+        "IND": 104.0,
         "CLE": 102.0,
         "ORL": 103.0,
-        "DAL": 100.0,
+        "DAL": 110.0,
         "BKN": 101.0,
-        "SAS": 99.0,
+        "SAS": 100.0,
         "TOR": 101.0,
         "UTA": 110.0,
         "CHI": 108.0,
         "MIA": 105.0,
         "MEM": 104.0,
-        "NYK": 102.0,
+        "NYK": 110.0,
         "NOP": 101.0,
         "SAC": 99.0,
         "OKC": 101.0,
-        "MIL": 104.0,
+        "MIL": 105.0,
         "HOU": 112.0,
         "LAL": 103.0,
-        "MIN": 102.0
+        "MIN": 103.0
       },
       "zero_pts_pct": 0.0,
       "dropped_games": [],
