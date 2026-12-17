@@ -1,10 +1,10 @@
 {
   "result": "PASS",
   "file": "E:\\Betrilo\\NBA\\outputs\\site\\nba_player_projections_latest.json",
-  "run_at": "2026-12-17T15:16:06.802340+00:00",
+  "run_at": "2026-12-17T22:46:35.742615+00:00",
   "slate_date": "2026-12-17",
   "today_et": "2026-12-17",
-  "player_count": 56,
+  "player_count": 57,
   "game_count": 3,
   "checks": {
     "1_slate_date_and_sample": {
@@ -36,7 +36,7 @@
       "passed": true,
       "dropped": [],
       "exempted": [],
-      "players_checked": 44,
+      "players_checked": 46,
       "players_dropped": 0
     },
     "7_integrity": {
@@ -47,7 +47,7 @@
     },
     "6_7_systemic_guard": {
       "passed": true,
-      "total_players": 56,
+      "total_players": 57,
       "players_dropped": 0,
       "drop_pct": 0.0,
       "threshold": 0.05
@@ -55,31 +55,19 @@
     "8_plausible_projections": {
       "passed": true,
       "issues": [],
-      "rotation_count": 40,
-      "median_rotation_pts": 8.0,
+      "rotation_count": 57,
+      "median_rotation_pts": 10.0,
       "team_scores": {
         "POR": 104.0,
-        "IND": 102.0,
-        "DAL": 101.0,
-        "PHI": 102.0,
-        "ATL": 99.0
+        "IND": 105.0,
+        "DAL": 100.0,
+        "PHI": 101.0,
+        "ATL": 108.0,
+        "DEN": 110.0
       },
       "zero_pts_pct": 0.0,
-      "dropped_games": [
-        {
-          "game": "ATL@DEN",
-          "game_id": "21718293",
-          "reasons": [
-            "DEN: players=7<8"
-          ],
-          "label": "insufficient roster data"
-        }
-      ],
-      "thin_teams": {
-        "DEN": [
-          "players=7<8"
-        ]
-      }
+      "dropped_games": [],
+      "thin_teams": {}
     },
     "9_core_player_missing": {
       "passed": true,
@@ -95,14 +83,7 @@
   "matchups_checks": {
     "slate_date_match": true,
     "game_count_before": 3,
-    "game_count_after": 2,
-    "dropped_games": [
-      {
-        "game": "ATL@DEN",
-        "reasons": [
-          "thin roster: DEN"
-        ]
-      }
-    ]
+    "game_count_after": 3,
+    "dropped_games": []
   }
 }
