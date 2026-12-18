@@ -1,22 +1,22 @@
 {
   "result": "PASS",
   "file": "E:\\Betrilo\\NBA\\outputs\\site\\nba_player_projections_latest.json",
-  "run_at": "2026-12-17T22:46:35.742615+00:00",
-  "slate_date": "2026-12-17",
-  "today_et": "2026-12-17",
-  "player_count": 57,
-  "game_count": 3,
+  "run_at": "2026-12-18T12:06:29.763108+00:00",
+  "slate_date": "2026-12-18",
+  "today_et": "2026-12-18",
+  "player_count": 238,
+  "game_count": 12,
   "checks": {
     "1_slate_date_and_sample": {
       "passed": true,
-      "slate_date": "2026-12-17",
-      "expected_date": "2026-12-17",
+      "slate_date": "2026-12-18",
+      "expected_date": "2026-12-18",
       "is_sample": false
     },
     "2_game_count": {
       "passed": true,
-      "json_games": 3,
-      "scoreboard_games": 3
+      "json_games": 12,
+      "scoreboard_games": 12
     },
     "3_game_coverage": {
       "passed": true,
@@ -36,18 +36,18 @@
       "passed": true,
       "dropped": [],
       "exempted": [],
-      "players_checked": 46,
+      "players_checked": 181,
       "players_dropped": 0
     },
     "7_integrity": {
       "passed": true,
       "issues": [],
       "players_dropped": 0,
-      "skipped_clamp_teams": 0
+      "skipped_clamp_teams": 10
     },
     "6_7_systemic_guard": {
       "passed": true,
-      "total_players": 57,
+      "total_players": 238,
       "players_dropped": 0,
       "drop_pct": 0.0,
       "threshold": 0.05
@@ -55,19 +55,49 @@
     "8_plausible_projections": {
       "passed": true,
       "issues": [],
-      "rotation_count": 57,
-      "median_rotation_pts": 10.0,
+      "rotation_count": 218,
+      "median_rotation_pts": 8.0,
       "team_scores": {
-        "POR": 104.0,
-        "IND": 105.0,
-        "DAL": 100.0,
-        "PHI": 101.0,
-        "ATL": 108.0,
-        "DEN": 110.0
+        "OKC": 96.0,
+        "NYK": 100.0,
+        "WAS": 100.0,
+        "GSW": 100.0,
+        "TOR": 94.0,
+        "UTA": 101.0,
+        "BOS": 103.0,
+        "ORL": 100.0,
+        "BKN": 97.0,
+        "CLE": 101.0,
+        "DET": 108.0,
+        "LAC": 108.0,
+        "MIA": 105.0,
+        "HOU": 109.0,
+        "MEM": 102.0,
+        "PHX": 103.0,
+        "MIL": 104.0,
+        "LAL": 104.0,
+        "MIN": 104.0,
+        "SAC": 107.0,
+        "NOP": 114.0,
+        "CHI": 98.0,
+        "SAS": 103.0
       },
       "zero_pts_pct": 0.0,
-      "dropped_games": [],
-      "thin_teams": {}
+      "dropped_games": [
+        {
+          "game": "OKC@CHA",
+          "game_id": "21718294",
+          "reasons": [
+            "CHA: score=0<85"
+          ],
+          "label": "insufficient roster data"
+        }
+      ],
+      "thin_teams": {
+        "CHA": [
+          "score=0<85"
+        ]
+      }
     },
     "9_core_player_missing": {
       "passed": true,
@@ -76,14 +106,28 @@
     },
     "10_vegas_cal_clamp": {
       "passed": true,
-      "clamped_teams": []
+      "clamped_teams": [
+        {
+          "team": "CHA",
+          "raw_total": 86.0,
+          "calibrated_total": 105.0,
+          "scale": 1.1
+        }
+      ]
     }
   },
   "failures": [],
   "matchups_checks": {
     "slate_date_match": true,
-    "game_count_before": 3,
-    "game_count_after": 3,
-    "dropped_games": []
+    "game_count_before": 12,
+    "game_count_after": 11,
+    "dropped_games": [
+      {
+        "game": "OKC@CHA",
+        "reasons": [
+          "thin roster: CHA"
+        ]
+      }
+    ]
   }
 }
