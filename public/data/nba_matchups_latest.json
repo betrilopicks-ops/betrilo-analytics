@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T15:16:23.550262+00:00",
+  "generated_at": "2026-12-18T22:47:19.616852+00:00",
   "slate_date": "2026-12-18",
   "season": "2026-27",
   "is_sample": false,
-  "game_count": 11,
+  "game_count": 10,
   "games": [
     {
       "away_team": "OKC",
@@ -209,6 +209,10 @@
         {
           "player": "John Ukomadu",
           "status": "Out"
+        },
+        {
+          "player": "Alexandre Sarr",
+          "status": "Questionable"
         }
       ],
       "blowout_flag": false,
@@ -309,7 +313,7 @@
           "player": "Alexandre Sarr",
           "player_id": "1028028405",
           "position": "C",
-          "confidence_rate": 70,
+          "confidence_rate": 0,
           "proj_pts": 8,
           "proj_reb": 5,
           "proj_ast": 2,
@@ -321,9 +325,9 @@
       "away_team": "GSW",
       "home_team": "TOR",
       "tip_time_et": "7:00 PM ET",
-      "away_proj_score": 110,
-      "home_proj_score": 104,
-      "proj_total": 214,
+      "away_proj_score": null,
+      "home_proj_score": null,
+      "proj_total": null,
       "injuries": [
         {
           "player": "Kristaps Porzingis",
@@ -343,11 +347,11 @@
         },
         {
           "player": "De'Anthony Melton",
-          "status": "Questionable"
+          "status": "Out"
         },
         {
           "player": "Draymond Green",
-          "status": "Questionable"
+          "status": "Out"
         },
         {
           "player": "Trayce Jackson-Davis",
@@ -355,7 +359,7 @@
         },
         {
           "player": "Collin Murray-Boyles",
-          "status": "Questionable"
+          "status": "Available"
         },
         {
           "player": "Kawhi Leonard",
@@ -363,7 +367,7 @@
         },
         {
           "player": "Jamison Battle",
-          "status": "Questionable"
+          "status": "Out"
         },
         {
           "player": "Kevin McCullar Jr.",
@@ -395,7 +399,7 @@
           "player_id": "56677858",
           "position": "G",
           "confidence_rate": 70,
-          "proj_pts": 17,
+          "proj_pts": 18,
           "proj_reb": 5,
           "proj_ast": 5,
           "proj_3pm": 2
@@ -406,19 +410,19 @@
           "position": "F",
           "confidence_rate": 0,
           "proj_pts": 14,
-          "proj_reb": 7,
+          "proj_reb": 8,
           "proj_ast": 5,
           "proj_3pm": 1
         },
         {
-          "player": "De'Anthony Melton",
-          "player_id": "313",
+          "player": "Brandon Williams",
+          "player_id": "24489167",
           "position": "G",
-          "confidence_rate": 0,
-          "proj_pts": 8,
-          "proj_reb": 3,
-          "proj_ast": 4,
-          "proj_3pm": 2
+          "confidence_rate": 70,
+          "proj_pts": 10,
+          "proj_reb": 2,
+          "proj_ast": 2,
+          "proj_3pm": 1
         },
         {
           "player": "Charles Bassey",
@@ -426,7 +430,7 @@
           "position": "G",
           "confidence_rate": 70,
           "proj_pts": 7,
-          "proj_reb": 7,
+          "proj_reb": 8,
           "proj_ast": 2,
           "proj_3pm": 0
         }
@@ -436,8 +440,8 @@
           "player": "RJ Barrett",
           "player_id": "666423",
           "position": "F",
-          "confidence_rate": 70,
-          "proj_pts": 19,
+          "confidence_rate": 80,
+          "proj_pts": 24,
           "proj_reb": 5,
           "proj_ast": 4,
           "proj_3pm": 1
@@ -447,7 +451,7 @@
           "player_id": "3547269",
           "position": "G",
           "confidence_rate": 0,
-          "proj_pts": 12,
+          "proj_pts": 13,
           "proj_reb": 5,
           "proj_ast": 9,
           "proj_3pm": 2
@@ -457,32 +461,34 @@
           "player_id": "373",
           "position": "C",
           "confidence_rate": 0,
-          "proj_pts": 11,
+          "proj_pts": 12,
           "proj_reb": 8,
           "proj_ast": 2,
           "proj_3pm": 0
         },
         {
-          "player": "Jamison Battle",
-          "player_id": "1028243201",
-          "position": "F",
-          "confidence_rate": 0,
-          "proj_pts": 11,
-          "proj_reb": 6,
-          "proj_ast": 1,
-          "proj_3pm": 2
-        },
-        {
           "player": "Collin Murray-Boyles",
           "player_id": "1057268940",
           "position": "F",
-          "confidence_rate": 0,
-          "proj_pts": 9,
+          "confidence_rate": 70,
+          "proj_pts": 10,
           "proj_reb": 6,
           "proj_ast": 2,
           "proj_3pm": 0
+        },
+        {
+          "player": "Ja'Kobe Walter",
+          "player_id": "1028029111",
+          "position": "G",
+          "confidence_rate": 70,
+          "proj_pts": 9,
+          "proj_reb": 3,
+          "proj_ast": 2,
+          "proj_3pm": 1
         }
-      ]
+      ],
+      "status": "unavailable",
+      "unavailable_reason": "Projections under review"
     },
     {
       "away_team": "UTA",
@@ -676,12 +682,16 @@
           "status": "Available"
         },
         {
+          "player": "Wendell Carter Jr.",
+          "status": "Questionable"
+        },
+        {
           "player": "Nolan Traor\u00e9",
           "status": "Out"
         },
         {
           "player": "Moritz Wagner",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "player": "Joshua Jefferson",
@@ -698,6 +708,10 @@
         {
           "player": "Ben Saraf",
           "status": "Out"
+        },
+        {
+          "player": "Egor Demin",
+          "status": "Questionable"
         }
       ],
       "blowout_flag": false,
@@ -788,7 +802,7 @@
           "player": "Egor Demin",
           "player_id": "1057266813",
           "position": "G",
-          "confidence_rate": 70,
+          "confidence_rate": 0,
           "proj_pts": 10,
           "proj_reb": 2,
           "proj_ast": 3,
@@ -811,8 +825,8 @@
       "home_team": "DET",
       "tip_time_et": "7:30 PM ET",
       "away_proj_score": 111,
-      "home_proj_score": 118,
-      "proj_total": 229,
+      "home_proj_score": 116,
+      "proj_total": 227,
       "injuries": [
         {
           "player": "Nae'Qwan Tomlin",
@@ -840,11 +854,11 @@
         },
         {
           "player": "Paul Reed",
-          "status": "Doubtful"
+          "status": "Out"
         },
         {
           "player": "Javonte Green",
-          "status": "Doubtful"
+          "status": "Out"
         },
         {
           "player": "Isaiah Joe",
@@ -852,6 +866,10 @@
         },
         {
           "player": "Ugonna Onyenso",
+          "status": "Out"
+        },
+        {
+          "player": "Isaac Jones",
           "status": "Out"
         }
       ],
@@ -914,7 +932,7 @@
           "player_id": "3547272",
           "position": "G",
           "confidence_rate": 0,
-          "proj_pts": 16,
+          "proj_pts": 17,
           "proj_reb": 4,
           "proj_ast": 5,
           "proj_3pm": 3
@@ -924,9 +942,19 @@
           "player_id": "1028240128",
           "position": "G",
           "confidence_rate": 0,
-          "proj_pts": 14,
+          "proj_pts": 15,
           "proj_reb": 3,
           "proj_ast": 4,
+          "proj_3pm": 2
+        },
+        {
+          "player": "John Collins",
+          "player_id": "101",
+          "position": "F",
+          "confidence_rate": 0,
+          "proj_pts": 12,
+          "proj_reb": 4,
+          "proj_ast": 1,
           "proj_3pm": 2
         },
         {
@@ -937,16 +965,6 @@
           "proj_pts": 11,
           "proj_reb": 2,
           "proj_ast": 2,
-          "proj_3pm": 2
-        },
-        {
-          "player": "John Collins",
-          "player_id": "101",
-          "position": "F",
-          "confidence_rate": 0,
-          "proj_pts": 11,
-          "proj_reb": 4,
-          "proj_ast": 1,
           "proj_3pm": 2
         },
         {
@@ -988,6 +1006,22 @@
         {
           "player": "Pelle Larsson",
           "status": "Available"
+        },
+        {
+          "player": "Vladislav Goldin",
+          "status": "Out"
+        },
+        {
+          "player": "Keshad Johnson",
+          "status": "Out"
+        },
+        {
+          "player": "Davion Mitchell",
+          "status": "Doubtful"
+        },
+        {
+          "player": "Andrew Wiggins",
+          "status": "Out"
         }
       ],
       "blowout_flag": false,
@@ -1049,8 +1083,8 @@
           "player_id": "15",
           "position": "F",
           "confidence_rate": 80,
-          "proj_pts": 24,
-          "proj_reb": 17,
+          "proj_pts": 25,
+          "proj_reb": 18,
           "proj_ast": 6,
           "proj_3pm": 0
         },
@@ -1059,7 +1093,7 @@
           "player_id": "4",
           "position": "C",
           "confidence_rate": 0,
-          "proj_pts": 16,
+          "proj_pts": 17,
           "proj_reb": 8,
           "proj_ast": 3,
           "proj_3pm": 1
@@ -1069,7 +1103,7 @@
           "player_id": "443",
           "position": "G",
           "confidence_rate": 70,
-          "proj_pts": 13,
+          "proj_pts": 14,
           "proj_reb": 2,
           "proj_ast": 2,
           "proj_3pm": 2
@@ -1079,7 +1113,7 @@
           "player_id": "17553994",
           "position": "G",
           "confidence_rate": 70,
-          "proj_pts": 11,
+          "proj_pts": 12,
           "proj_reb": 3,
           "proj_ast": 9,
           "proj_3pm": 1
@@ -1256,8 +1290,8 @@
       "home_team": "MIL",
       "tip_time_et": "8:00 PM ET",
       "away_proj_score": 113,
-      "home_proj_score": 114,
-      "proj_total": 227,
+      "home_proj_score": 113,
+      "proj_total": 226,
       "injuries": [
         {
           "player": "Mark Williams",
@@ -1281,7 +1315,7 @@
         },
         {
           "player": "Kyle Kuzma",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "player": "Jaime Jaquez Jr.",
@@ -1289,7 +1323,7 @@
         },
         {
           "player": "Nate Ament",
-          "status": "Doubtful"
+          "status": "Out"
         },
         {
           "player": "Kam Jones",
@@ -1305,6 +1339,10 @@
         },
         {
           "player": "Tyler Herro",
+          "status": "Questionable"
+        },
+        {
+          "player": "Caris LeVert",
           "status": "Questionable"
         }
       ],
@@ -1338,7 +1376,7 @@
           "proj_pts": 13,
           "proj_reb": 7,
           "proj_ast": 2,
-          "proj_3pm": 2
+          "proj_3pm": 1
         },
         {
           "player": "Dejounte Murray",
@@ -1377,7 +1415,7 @@
           "player_id": "1091349754",
           "position": "G",
           "confidence_rate": 70,
-          "proj_pts": 18,
+          "proj_pts": 17,
           "proj_reb": 5,
           "proj_ast": 4,
           "proj_3pm": 1
@@ -1387,7 +1425,7 @@
           "player_id": "265",
           "position": "F",
           "confidence_rate": 0,
-          "proj_pts": 11,
+          "proj_pts": 12,
           "proj_reb": 4,
           "proj_ast": 2,
           "proj_3pm": 2
@@ -1397,7 +1435,7 @@
           "player_id": "38017712",
           "position": "G",
           "confidence_rate": 0,
-          "proj_pts": 11,
+          "proj_pts": 12,
           "proj_reb": 3,
           "proj_ast": 5,
           "proj_3pm": 2
@@ -1407,7 +1445,7 @@
           "player_id": "1057272939",
           "position": "G",
           "confidence_rate": 70,
-          "proj_pts": 9,
+          "proj_pts": 10,
           "proj_reb": 2,
           "proj_ast": 2,
           "proj_3pm": 1
@@ -1419,8 +1457,8 @@
       "home_team": "MIN",
       "tip_time_et": "8:00 PM ET",
       "away_proj_score": 113,
-      "home_proj_score": 114,
-      "proj_total": 227,
+      "home_proj_score": 113,
+      "proj_total": 226,
       "injuries": [
         {
           "player": "Bronny James",
@@ -1448,11 +1486,11 @@
         },
         {
           "player": "Terrence Shannon Jr.",
-          "status": "Questionable"
+          "status": "Out"
         },
         {
           "player": "Nah'Shon Hyland",
-          "status": "Questionable"
+          "status": "Available"
         },
         {
           "player": "Isaiah Evans",
@@ -1460,7 +1498,7 @@
         },
         {
           "player": "Jonathan Kuminga",
-          "status": "Questionable"
+          "status": "Available"
         }
       ],
       "blowout_flag": false,
@@ -1518,44 +1556,34 @@
       ],
       "home_top_players": [
         {
+          "player": "Nah'Shon Hyland",
+          "player_id": "17896031",
+          "position": "G",
+          "confidence_rate": 80,
+          "proj_pts": 21,
+          "proj_reb": 5,
+          "proj_ast": 5,
+          "proj_3pm": 3
+        },
+        {
           "player": "Ayo Dosunmu",
           "player_id": "17895983",
           "position": "G",
           "confidence_rate": 70,
-          "proj_pts": 18,
-          "proj_reb": 4,
+          "proj_pts": 20,
+          "proj_reb": 5,
           "proj_ast": 4,
-          "proj_3pm": 1
-        },
-        {
-          "player": "Nah'Shon Hyland",
-          "player_id": "17896031",
-          "position": "G",
-          "confidence_rate": 0,
-          "proj_pts": 18,
-          "proj_reb": 4,
-          "proj_ast": 4,
-          "proj_3pm": 3
+          "proj_3pm": 2
         },
         {
           "player": "LaMelo Ball",
           "player_id": "3547239",
           "position": "G",
           "confidence_rate": 80,
-          "proj_pts": 15,
-          "proj_reb": 4,
+          "proj_pts": 17,
+          "proj_reb": 5,
           "proj_ast": 8,
           "proj_3pm": 2
-        },
-        {
-          "player": "Terrence Shannon Jr.",
-          "player_id": "1028028501",
-          "position": "G",
-          "confidence_rate": 0,
-          "proj_pts": 14,
-          "proj_reb": 3,
-          "proj_ast": 3,
-          "proj_3pm": 1
         },
         {
           "player": "Jaden McDaniels",
@@ -1563,8 +1591,18 @@
           "position": "F",
           "confidence_rate": 70,
           "proj_pts": 10,
-          "proj_reb": 6,
-          "proj_ast": 4,
+          "proj_reb": 7,
+          "proj_ast": 5,
+          "proj_3pm": 1
+        },
+        {
+          "player": "Jonathan Kuminga",
+          "player_id": "17553979",
+          "position": "F",
+          "confidence_rate": 0,
+          "proj_pts": 9,
+          "proj_reb": 5,
+          "proj_ast": 2,
           "proj_3pm": 1
         }
       ]
@@ -1574,8 +1612,8 @@
       "home_team": "NOP",
       "tip_time_et": "8:00 PM ET",
       "away_proj_score": 117,
-      "home_proj_score": 124,
-      "proj_total": 241,
+      "home_proj_score": 122,
+      "proj_total": 239,
       "injuries": [
         {
           "player": "Ben Simmons",
@@ -1615,7 +1653,7 @@
         },
         {
           "player": "Bryce McGowens",
-          "status": "Questionable"
+          "status": "Out"
         },
         {
           "player": "Jaron Pierre Jr.",
@@ -1685,7 +1723,7 @@
           "player_id": "666969",
           "position": "F",
           "confidence_rate": 90,
-          "proj_pts": 26,
+          "proj_pts": 27,
           "proj_reb": 6,
           "proj_ast": 4,
           "proj_3pm": 1

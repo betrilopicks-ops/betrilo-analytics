@@ -1,7 +1,7 @@
 {
   "result": "PASS",
   "file": "E:\\Betrilo\\NBA\\outputs\\site\\nba_player_projections_latest.json",
-  "run_at": "2026-12-18T15:16:24.943512+00:00",
+  "run_at": "2026-12-18T22:47:21.039326+00:00",
   "slate_date": "2026-12-18",
   "today_et": "2026-12-18",
   "player_count": 238,
@@ -34,51 +34,58 @@
     },
     "6_prior_season_cap": {
       "passed": true,
-      "dropped": [],
+      "dropped": [
+        {
+          "player": "Nah'Shon Hyland",
+          "player_id": "17896031",
+          "proj_pts": 21.0,
+          "avg_pts": 8.1,
+          "ratio": 2.58
+        }
+      ],
       "exempted": [],
-      "players_checked": 181,
-      "players_dropped": 0
+      "players_checked": 172,
+      "players_dropped": 1
     },
     "7_integrity": {
       "passed": true,
       "issues": [],
       "players_dropped": 0,
-      "skipped_clamp_teams": 10
+      "skipped_clamp_teams": 20
     },
     "6_7_systemic_guard": {
       "passed": true,
       "total_players": 238,
-      "players_dropped": 0,
-      "drop_pct": 0.0,
+      "players_dropped": 1,
+      "drop_pct": 0.004,
       "threshold": 0.05
     },
     "8_plausible_projections": {
       "passed": true,
       "issues": [],
-      "rotation_count": 218,
+      "rotation_count": 198,
       "median_rotation_pts": 8.0,
       "team_scores": {
         "OKC": 96.0,
         "NYK": 100.0,
         "WAS": 100.0,
-        "GSW": 100.0,
-        "TOR": 94.0,
+        "GSW": 103.0,
         "UTA": 101.0,
         "BOS": 103.0,
         "ORL": 100.0,
         "BKN": 97.0,
         "CLE": 101.0,
-        "DET": 108.0,
+        "DET": 106.0,
         "LAC": 108.0,
         "MIA": 105.0,
         "HOU": 109.0,
         "MEM": 102.0,
         "PHX": 103.0,
-        "MIL": 104.0,
+        "MIL": 103.0,
         "LAL": 103.0,
-        "MIN": 104.0,
+        "MIN": 103.0,
         "SAC": 107.0,
-        "NOP": 114.0,
+        "NOP": 112.0,
         "CHI": 98.0,
         "SAS": 103.0
       },
@@ -91,9 +98,20 @@
             "CHA: score=0<85"
           ],
           "label": "insufficient roster data"
+        },
+        {
+          "game": "GSW@TOR",
+          "game_id": "21718301",
+          "reasons": [
+            "TOR: score=0<85"
+          ],
+          "label": "insufficient roster data"
         }
       ],
       "thin_teams": {
+        "TOR": [
+          "score=0<85"
+        ],
         "CHA": [
           "score=0<85"
         ]
@@ -112,6 +130,12 @@
           "raw_total": 86.0,
           "calibrated_total": 105.0,
           "scale": 1.1
+        },
+        {
+          "team": "TOR",
+          "raw_total": 87.0,
+          "calibrated_total": 107.0,
+          "scale": 1.1
         }
       ]
     }
@@ -120,12 +144,18 @@
   "matchups_checks": {
     "slate_date_match": true,
     "game_count_before": 12,
-    "game_count_after": 11,
+    "game_count_after": 10,
     "dropped_games": [
       {
         "game": "OKC@CHA",
         "reasons": [
           "thin roster: CHA"
+        ]
+      },
+      {
+        "game": "GSW@TOR",
+        "reasons": [
+          "thin roster: TOR"
         ]
       }
     ]
