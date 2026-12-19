@@ -1,22 +1,22 @@
 {
   "result": "PASS",
   "file": "E:\\Betrilo\\NBA\\outputs\\site\\nba_player_projections_latest.json",
-  "run_at": "2026-12-18T22:47:21.039326+00:00",
-  "slate_date": "2026-12-18",
-  "today_et": "2026-12-18",
-  "player_count": 238,
-  "game_count": 12,
+  "run_at": "2026-12-19T12:03:03.678077+00:00",
+  "slate_date": "2026-12-19",
+  "today_et": "2026-12-19",
+  "player_count": 73,
+  "game_count": 4,
   "checks": {
     "1_slate_date_and_sample": {
       "passed": true,
-      "slate_date": "2026-12-18",
-      "expected_date": "2026-12-18",
+      "slate_date": "2026-12-19",
+      "expected_date": "2026-12-19",
       "is_sample": false
     },
     "2_game_count": {
       "passed": true,
-      "json_games": 12,
-      "scoreboard_games": 12
+      "json_games": 4,
+      "scoreboard_games": 4
     },
     "3_game_coverage": {
       "passed": true,
@@ -34,86 +34,52 @@
     },
     "6_prior_season_cap": {
       "passed": true,
-      "dropped": [
-        {
-          "player": "Nah'Shon Hyland",
-          "player_id": "17896031",
-          "proj_pts": 21.0,
-          "avg_pts": 8.1,
-          "ratio": 2.58
-        }
-      ],
+      "dropped": [],
       "exempted": [],
-      "players_checked": 172,
-      "players_dropped": 1
+      "players_checked": 62,
+      "players_dropped": 0
     },
     "7_integrity": {
       "passed": true,
       "issues": [],
       "players_dropped": 0,
-      "skipped_clamp_teams": 20
+      "skipped_clamp_teams": 0
     },
     "6_7_systemic_guard": {
       "passed": true,
-      "total_players": 238,
-      "players_dropped": 1,
-      "drop_pct": 0.004,
+      "total_players": 73,
+      "players_dropped": 0,
+      "drop_pct": 0.0,
       "threshold": 0.05
     },
     "8_plausible_projections": {
       "passed": true,
       "issues": [],
-      "rotation_count": 198,
-      "median_rotation_pts": 8.0,
+      "rotation_count": 56,
+      "median_rotation_pts": 10.0,
       "team_scores": {
-        "OKC": 96.0,
-        "NYK": 100.0,
-        "WAS": 100.0,
-        "GSW": 103.0,
-        "UTA": 101.0,
-        "BOS": 103.0,
-        "ORL": 100.0,
-        "BKN": 97.0,
-        "CLE": 101.0,
-        "DET": 106.0,
-        "LAC": 108.0,
-        "MIA": 105.0,
-        "HOU": 109.0,
-        "MEM": 102.0,
-        "PHX": 103.0,
-        "MIL": 103.0,
-        "LAL": 103.0,
-        "MIN": 103.0,
-        "SAC": 107.0,
-        "NOP": 112.0,
-        "CHI": 98.0,
-        "SAS": 103.0
+        "POR": 96.0,
+        "CHA": 100.0,
+        "ORL": 96.0,
+        "ATL": 99.0,
+        "CHI": 111.0,
+        "DAL": 105.0,
+        "LAL": 106.0
       },
       "zero_pts_pct": 0.0,
       "dropped_games": [
         {
-          "game": "OKC@CHA",
-          "game_id": "21718294",
+          "game": "LAL@DEN",
+          "game_id": "21718310",
           "reasons": [
-            "CHA: score=0<85"
-          ],
-          "label": "insufficient roster data"
-        },
-        {
-          "game": "GSW@TOR",
-          "game_id": "21718301",
-          "reasons": [
-            "TOR: score=0<85"
+            "DEN: players=7<8"
           ],
           "label": "insufficient roster data"
         }
       ],
       "thin_teams": {
-        "TOR": [
-          "score=0<85"
-        ],
-        "CHA": [
-          "score=0<85"
+        "DEN": [
+          "players=7<8"
         ]
       }
     },
@@ -124,38 +90,19 @@
     },
     "10_vegas_cal_clamp": {
       "passed": true,
-      "clamped_teams": [
-        {
-          "team": "CHA",
-          "raw_total": 86.0,
-          "calibrated_total": 105.0,
-          "scale": 1.1
-        },
-        {
-          "team": "TOR",
-          "raw_total": 87.0,
-          "calibrated_total": 107.0,
-          "scale": 1.1
-        }
-      ]
+      "clamped_teams": []
     }
   },
   "failures": [],
   "matchups_checks": {
     "slate_date_match": true,
-    "game_count_before": 12,
-    "game_count_after": 10,
+    "game_count_before": 4,
+    "game_count_after": 3,
     "dropped_games": [
       {
-        "game": "OKC@CHA",
+        "game": "LAL@DEN",
         "reasons": [
-          "thin roster: CHA"
-        ]
-      },
-      {
-        "game": "GSW@TOR",
-        "reasons": [
-          "thin roster: TOR"
+          "thin roster: DEN"
         ]
       }
     ]
