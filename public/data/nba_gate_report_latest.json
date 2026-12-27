@@ -1,10 +1,10 @@
 {
   "result": "PASS",
   "file": "E:\\Betrilo\\NBA\\outputs\\site\\nba_player_projections_latest.json",
-  "run_at": "2026-12-27T15:16:20.000449+00:00",
+  "run_at": "2026-12-27T22:47:11.740541+00:00",
   "slate_date": "2026-12-27",
   "today_et": "2026-12-27",
-  "player_count": 235,
+  "player_count": 232,
   "game_count": 12,
   "checks": {
     "1_slate_date_and_sample": {
@@ -44,18 +44,18 @@
         }
       ],
       "exempted": [],
-      "players_checked": 176,
+      "players_checked": 160,
       "players_dropped": 1
     },
     "7_integrity": {
       "passed": true,
       "issues": [],
       "players_dropped": 0,
-      "skipped_clamp_teams": 0
+      "skipped_clamp_teams": 10
     },
     "6_7_systemic_guard": {
       "passed": true,
-      "total_players": 235,
+      "total_players": 232,
       "players_dropped": 1,
       "drop_pct": 0.004,
       "threshold": 0.05
@@ -63,37 +63,49 @@
     "8_plausible_projections": {
       "passed": true,
       "issues": [],
-      "rotation_count": 235,
+      "rotation_count": 214,
       "median_rotation_pts": 9.0,
       "team_scores": {
         "OKC": 99.0,
-        "HOU": 99.0,
-        "WAS": 105.0,
+        "HOU": 102.0,
+        "WAS": 102.0,
         "CLE": 104.0,
-        "CHA": 98.0,
-        "MIA": 101.0,
+        "CHA": 100.0,
+        "MIA": 99.0,
         "BKN": 92.0,
         "NYK": 102.0,
         "MIL": 101.0,
-        "ORL": 101.0,
-        "UTA": 108.0,
+        "ORL": 100.0,
+        "UTA": 107.0,
         "SAC": 114.0,
-        "POR": 95.0,
-        "DET": 92.0,
-        "ATL": 93.0,
-        "SAS": 101.0,
-        "IND": 109.0,
+        "POR": 96.0,
+        "DET": 100.0,
+        "ATL": 96.0,
+        "IND": 103.0,
         "DEN": 108.0,
         "MIN": 104.0,
-        "GSW": 103.0,
-        "PHI": 100.0,
-        "LAC": 105.0,
-        "MEM": 100.0,
-        "LAL": 101.0
+        "GSW": 105.0,
+        "PHI": 99.0,
+        "LAC": 96.0,
+        "MEM": 102.0,
+        "LAL": 102.0
       },
       "zero_pts_pct": 0.0,
-      "dropped_games": [],
-      "thin_teams": {}
+      "dropped_games": [
+        {
+          "game": "ATL@SAS",
+          "game_id": "21718371",
+          "reasons": [
+            "SAS: score=0<85"
+          ],
+          "label": "insufficient roster data"
+        }
+      ],
+      "thin_teams": {
+        "SAS": [
+          "score=0<85"
+        ]
+      }
     },
     "9_core_player_missing": {
       "passed": true,
@@ -102,13 +114,20 @@
     },
     "10_vegas_cal_clamp": {
       "passed": true,
-      "clamped_teams": []
+      "clamped_teams": [
+        {
+          "team": "SAS",
+          "raw_total": 82.0,
+          "calibrated_total": 100.0,
+          "scale": 1.1
+        }
+      ]
     },
     "11_one_side": {
       "passed": true,
       "over_count": 0,
       "under_count": 0,
-      "no_line_count": 235,
+      "no_line_count": 232,
       "dominant_side": "N/A",
       "dominant_pct": 0.0,
       "warn_threshold": 0.7,
@@ -136,7 +155,14 @@
   "matchups_checks": {
     "slate_date_match": true,
     "game_count_before": 12,
-    "game_count_after": 12,
-    "dropped_games": []
+    "game_count_after": 11,
+    "dropped_games": [
+      {
+        "game": "ATL@SAS",
+        "reasons": [
+          "thin roster: SAS"
+        ]
+      }
+    ]
   }
 }
