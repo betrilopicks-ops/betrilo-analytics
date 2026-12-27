@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-26T08:03:07.927985-05:00",
+  "generated_at": "2026-12-27T06:00:24.486985-05:00",
   "dvp_method": "Based on 2026 (1.0x), 2025 (0.6x), 2024 (0.3x)",
   "games_note": "Games column shows total games across all weighted seasons (e.g., 34 = 17 per season x 2 seasons)",
   "rank_note": "Rank 1 = most yards/stats allowed to this position = easiest matchup for offense",
@@ -37,18 +37,8 @@
         "rushing_yards_per_game": 23.6
       },
       {
-        "team": "WAS",
-        "rank": 4,
-        "label": "Smash",
-        "games": 48,
-        "passing_yards_per_game": 249.2,
-        "passing_tds_per_game": 1.8,
-        "completions_per_game": 21.7,
-        "rushing_yards_per_game": 18.0
-      },
-      {
         "team": "TB",
-        "rank": 5,
+        "rank": 4,
         "label": "Smash",
         "games": 48,
         "passing_yards_per_game": 248.8,
@@ -58,7 +48,7 @@
       },
       {
         "team": "TEN",
-        "rank": 6,
+        "rank": 5,
         "label": "Smash",
         "games": 48,
         "passing_yards_per_game": 248.6,
@@ -67,18 +57,18 @@
         "rushing_yards_per_game": 21.0
       },
       {
-        "team": "CIN",
-        "rank": 7,
-        "label": "Favorable",
-        "games": 48,
-        "passing_yards_per_game": 244.9,
-        "passing_tds_per_game": 1.6,
-        "completions_per_game": 20.8,
-        "rushing_yards_per_game": 26.7
+        "team": "WAS",
+        "rank": 6,
+        "label": "Smash",
+        "games": 49,
+        "passing_yards_per_game": 248.6,
+        "passing_tds_per_game": 1.8,
+        "completions_per_game": 21.9,
+        "rushing_yards_per_game": 17.4
       },
       {
         "team": "PIT",
-        "rank": 8,
+        "rank": 7,
         "label": "Favorable",
         "games": 48,
         "passing_yards_per_game": 244.2,
@@ -87,18 +77,18 @@
         "rushing_yards_per_game": 12.2
       },
       {
-        "team": "IND",
-        "rank": 9,
+        "team": "CIN",
+        "rank": 8,
         "label": "Favorable",
-        "games": 48,
-        "passing_yards_per_game": 242.1,
-        "passing_tds_per_game": 1.5,
+        "games": 49,
+        "passing_yards_per_game": 243.9,
+        "passing_tds_per_game": 1.6,
         "completions_per_game": 20.7,
-        "rushing_yards_per_game": 15.4
+        "rushing_yards_per_game": 28.5
       },
       {
         "team": "CHI",
-        "rank": 10,
+        "rank": 9,
         "label": "Favorable",
         "games": 49,
         "passing_yards_per_game": 241.3,
@@ -108,13 +98,23 @@
       },
       {
         "team": "JAX",
-        "rank": 11,
+        "rank": 10,
         "label": "Favorable",
         "games": 48,
         "passing_yards_per_game": 238.4,
         "passing_tds_per_game": 1.4,
         "completions_per_game": 22.5,
         "rushing_yards_per_game": 18.3
+      },
+      {
+        "team": "IND",
+        "rank": 11,
+        "label": "Favorable",
+        "games": 49,
+        "passing_yards_per_game": 238.2,
+        "passing_tds_per_game": 1.6,
+        "completions_per_game": 20.6,
+        "rushing_yards_per_game": 15.3
       },
       {
         "team": "LV",
@@ -310,11 +310,11 @@
         "team": "MIN",
         "rank": 31,
         "label": "Avoid",
-        "games": 48,
-        "passing_yards_per_game": 200.8,
+        "games": 49,
+        "passing_yards_per_game": 201.4,
         "passing_tds_per_game": 0.9,
-        "completions_per_game": 18.4,
-        "rushing_yards_per_game": 10.8
+        "completions_per_game": 18.2,
+        "rushing_yards_per_game": 10.7
       },
       {
         "team": "SEA",
@@ -419,8 +419,18 @@
         "receiving_yards_per_game": 29.8
       },
       {
-        "team": "ATL",
+        "team": "IND",
         "rank": 10,
+        "label": "Favorable",
+        "games": 49,
+        "rushing_yards_per_game": 102.3,
+        "carries_per_game": 23.2,
+        "receptions_per_game": 3.9,
+        "receiving_yards_per_game": 31.2
+      },
+      {
+        "team": "ATL",
+        "rank": 11,
         "label": "Favorable",
         "games": 48,
         "rushing_yards_per_game": 100.8,
@@ -429,8 +439,18 @@
         "receiving_yards_per_game": 35.8
       },
       {
+        "team": "WAS",
+        "rank": 12,
+        "label": "Favorable",
+        "games": 49,
+        "rushing_yards_per_game": 100.7,
+        "carries_per_game": 23.9,
+        "receptions_per_game": 4.0,
+        "receiving_yards_per_game": 33.7
+      },
+      {
         "team": "PHI",
-        "rank": 11,
+        "rank": 13,
         "label": "Favorable",
         "games": 49,
         "rushing_yards_per_game": 100.4,
@@ -440,37 +460,27 @@
       },
       {
         "team": "CIN",
-        "rank": 12,
-        "label": "Favorable",
-        "games": 48,
-        "rushing_yards_per_game": 100.2,
-        "carries_per_game": 21.5,
-        "receptions_per_game": 4.5,
-        "receiving_yards_per_game": 34.5
-      },
-      {
-        "team": "IND",
-        "rank": 13,
-        "label": "Favorable",
-        "games": 48,
-        "rushing_yards_per_game": 99.9,
-        "carries_per_game": 23.0,
-        "receptions_per_game": 3.9,
-        "receiving_yards_per_game": 30.9
-      },
-      {
-        "team": "WAS",
         "rank": 14,
         "label": "Neutral",
-        "games": 48,
-        "rushing_yards_per_game": 99.9,
-        "carries_per_game": 24.0,
-        "receptions_per_game": 3.9,
-        "receiving_yards_per_game": 33.2
+        "games": 49,
+        "rushing_yards_per_game": 99.7,
+        "carries_per_game": 21.4,
+        "receptions_per_game": 4.5,
+        "receiving_yards_per_game": 33.8
+      },
+      {
+        "team": "MIN",
+        "rank": 15,
+        "label": "Neutral",
+        "games": 49,
+        "rushing_yards_per_game": 98.2,
+        "carries_per_game": 23.8,
+        "receptions_per_game": 3.5,
+        "receiving_yards_per_game": 23.5
       },
       {
         "team": "CLE",
-        "rank": 15,
+        "rank": 16,
         "label": "Neutral",
         "games": 48,
         "rushing_yards_per_game": 98.0,
@@ -480,23 +490,13 @@
       },
       {
         "team": "CHI",
-        "rank": 16,
+        "rank": 17,
         "label": "Neutral",
         "games": 49,
         "rushing_yards_per_game": 97.5,
         "carries_per_game": 20.7,
         "receptions_per_game": 4.1,
         "receiving_yards_per_game": 31.6
-      },
-      {
-        "team": "MIN",
-        "rank": 17,
-        "label": "Neutral",
-        "games": 48,
-        "rushing_yards_per_game": 96.9,
-        "carries_per_game": 23.6,
-        "receptions_per_game": 3.5,
-        "receiving_yards_per_game": 22.6
       },
       {
         "team": "LAC",
@@ -721,28 +721,8 @@
         "receiving_tds_per_game": 1.1
       },
       {
-        "team": "IND",
-        "rank": 8,
-        "label": "Favorable",
-        "games": 48,
-        "receiving_yards_per_game": 155.6,
-        "receptions_per_game": 11.5,
-        "targets_per_game": 18.3,
-        "receiving_tds_per_game": 0.9
-      },
-      {
-        "team": "WAS",
-        "rank": 9,
-        "label": "Favorable",
-        "games": 48,
-        "receiving_yards_per_game": 154.5,
-        "receptions_per_game": 12.2,
-        "targets_per_game": 18.9,
-        "receiving_tds_per_game": 1.0
-      },
-      {
         "team": "PIT",
-        "rank": 10,
+        "rank": 8,
         "label": "Favorable",
         "games": 48,
         "receiving_yards_per_game": 154.3,
@@ -751,13 +731,33 @@
         "receiving_tds_per_game": 0.7
       },
       {
+        "team": "WAS",
+        "rank": 9,
+        "label": "Favorable",
+        "games": 49,
+        "receiving_yards_per_game": 153.7,
+        "receptions_per_game": 12.3,
+        "targets_per_game": 19.0,
+        "receiving_tds_per_game": 1.0
+      },
+      {
         "team": "PHI",
-        "rank": 11,
+        "rank": 10,
         "label": "Favorable",
         "games": 49,
         "receiving_yards_per_game": 152.8,
         "receptions_per_game": 11.8,
         "targets_per_game": 19.8,
+        "receiving_tds_per_game": 0.9
+      },
+      {
+        "team": "IND",
+        "rank": 11,
+        "label": "Favorable",
+        "games": 49,
+        "receiving_yards_per_game": 151.8,
+        "receptions_per_game": 11.4,
+        "targets_per_game": 18.0,
         "receiving_tds_per_game": 0.9
       },
       {
@@ -901,19 +901,9 @@
         "receiving_tds_per_game": 0.9
       },
       {
-        "team": "CIN",
+        "team": "CLE",
         "rank": 26,
         "label": "Tough",
-        "games": 48,
-        "receiving_yards_per_game": 133.7,
-        "receptions_per_game": 9.8,
-        "targets_per_game": 16.1,
-        "receiving_tds_per_game": 0.9
-      },
-      {
-        "team": "CLE",
-        "rank": 27,
-        "label": "Avoid",
         "games": 48,
         "receiving_yards_per_game": 133.2,
         "receptions_per_game": 10.1,
@@ -921,13 +911,23 @@
         "receiving_tds_per_game": 0.9
       },
       {
+        "team": "CIN",
+        "rank": 27,
+        "label": "Avoid",
+        "games": 49,
+        "receiving_yards_per_game": 133.2,
+        "receptions_per_game": 9.8,
+        "targets_per_game": 16.2,
+        "receiving_tds_per_game": 0.9
+      },
+      {
         "team": "MIN",
         "rank": 28,
         "label": "Avoid",
-        "games": 48,
-        "receiving_yards_per_game": 133.0,
-        "receptions_per_game": 10.4,
-        "targets_per_game": 17.0,
+        "games": 49,
+        "receiving_yards_per_game": 132.3,
+        "receptions_per_game": 10.3,
+        "targets_per_game": 16.7,
         "receiving_tds_per_game": 0.6
       },
       {
@@ -976,31 +976,31 @@
         "team": "CIN",
         "rank": 1,
         "label": "Smash",
-        "games": 48,
-        "receiving_yards_per_game": 75.9,
+        "games": 49,
+        "receiving_yards_per_game": 76.2,
         "receptions_per_game": 6.4,
         "targets_per_game": 9.0,
         "receiving_tds_per_game": 0.6
       },
       {
-        "team": "WAS",
-        "rank": 2,
-        "label": "Smash",
-        "games": 48,
-        "receiving_yards_per_game": 62.2,
-        "receptions_per_game": 5.6,
-        "targets_per_game": 7.7,
-        "receiving_tds_per_game": 0.7
-      },
-      {
         "team": "TB",
-        "rank": 3,
+        "rank": 2,
         "label": "Smash",
         "games": 48,
         "receiving_yards_per_game": 62.0,
         "receptions_per_game": 5.9,
         "targets_per_game": 8.2,
         "receiving_tds_per_game": 0.6
+      },
+      {
+        "team": "WAS",
+        "rank": 3,
+        "label": "Smash",
+        "games": 49,
+        "receiving_yards_per_game": 61.9,
+        "receptions_per_game": 5.6,
+        "targets_per_game": 7.8,
+        "receiving_tds_per_game": 0.7
       },
       {
         "team": "DEN",
@@ -1063,24 +1063,24 @@
         "receiving_tds_per_game": 0.4
       },
       {
-        "team": "IND",
-        "rank": 10,
-        "label": "Favorable",
-        "games": 48,
-        "receiving_yards_per_game": 56.6,
-        "receptions_per_game": 5.3,
-        "targets_per_game": 7.3,
-        "receiving_tds_per_game": 0.5
-      },
-      {
         "team": "MIA",
-        "rank": 11,
+        "rank": 10,
         "label": "Favorable",
         "games": 48,
         "receiving_yards_per_game": 56.4,
         "receptions_per_game": 5.5,
         "targets_per_game": 7.2,
         "receiving_tds_per_game": 0.4
+      },
+      {
+        "team": "IND",
+        "rank": 11,
+        "label": "Favorable",
+        "games": 49,
+        "receiving_yards_per_game": 56.1,
+        "receptions_per_game": 5.3,
+        "targets_per_game": 7.3,
+        "receiving_tds_per_game": 0.5
       },
       {
         "team": "SF",
@@ -1103,23 +1103,23 @@
         "receiving_tds_per_game": 0.4
       },
       {
-        "team": "PIT",
+        "team": "BAL",
         "rank": 14,
         "label": "Neutral",
         "games": 48,
         "receiving_yards_per_game": 53.6,
         "receptions_per_game": 5.2,
-        "targets_per_game": 7.1,
+        "targets_per_game": 6.8,
         "receiving_tds_per_game": 0.4
       },
       {
-        "team": "BAL",
+        "team": "PIT",
         "rank": 15,
         "label": "Neutral",
         "games": 48,
         "receiving_yards_per_game": 53.6,
         "receptions_per_game": 5.2,
-        "targets_per_game": 6.8,
+        "targets_per_game": 7.1,
         "receiving_tds_per_game": 0.4
       },
       {
@@ -1183,23 +1183,23 @@
         "receiving_tds_per_game": 0.3
       },
       {
-        "team": "DAL",
-        "rank": 22,
-        "label": "Tough",
-        "games": 48,
-        "receiving_yards_per_game": 48.5,
-        "receptions_per_game": 4.9,
-        "targets_per_game": 6.4,
-        "receiving_tds_per_game": 0.3
-      },
-      {
         "team": "CHI",
-        "rank": 23,
+        "rank": 22,
         "label": "Tough",
         "games": 49,
         "receiving_yards_per_game": 48.5,
         "receptions_per_game": 4.9,
         "targets_per_game": 7.0,
+        "receiving_tds_per_game": 0.3
+      },
+      {
+        "team": "DAL",
+        "rank": 23,
+        "label": "Tough",
+        "games": 48,
+        "receiving_yards_per_game": 48.5,
+        "receptions_per_game": 4.9,
+        "targets_per_game": 6.4,
         "receiving_tds_per_game": 0.3
       },
       {
@@ -1243,8 +1243,18 @@
         "receiving_tds_per_game": 0.4
       },
       {
-        "team": "HOU",
+        "team": "MIN",
         "rank": 28,
+        "label": "Avoid",
+        "games": 49,
+        "receiving_yards_per_game": 45.7,
+        "receptions_per_game": 4.5,
+        "targets_per_game": 6.7,
+        "receiving_tds_per_game": 0.3
+      },
+      {
+        "team": "HOU",
+        "rank": 29,
         "label": "Avoid",
         "games": 49,
         "receiving_yards_per_game": 45.6,
@@ -1254,22 +1264,12 @@
       },
       {
         "team": "LA",
-        "rank": 29,
+        "rank": 30,
         "label": "Avoid",
         "games": 49,
         "receiving_yards_per_game": 45.6,
         "receptions_per_game": 5.1,
         "targets_per_game": 7.4,
-        "receiving_tds_per_game": 0.3
-      },
-      {
-        "team": "MIN",
-        "rank": 30,
-        "label": "Avoid",
-        "games": 48,
-        "receiving_yards_per_game": 45.4,
-        "receptions_per_game": 4.5,
-        "targets_per_game": 6.7,
         "receiving_tds_per_game": 0.3
       },
       {
