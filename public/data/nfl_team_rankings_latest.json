@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-28T07:29:17.595606-05:00",
+  "generated_at": "2026-12-28T18:45:16.501969-05:00",
   "dvp_method": "Based on 2026 (1.0x), 2025 (0.6x), 2024 (0.3x)",
   "games_note": "Games column shows total games across all weighted seasons (e.g., 34 = 17 per season x 2 seasons)",
   "rank_note": "Rank 1 = most yards/stats allowed to this position = easiest matchup for offense",
@@ -47,24 +47,24 @@
         "rushing_yards_per_game": 20.8
       },
       {
-        "team": "DAL",
-        "rank": 5,
-        "label": "Smash",
-        "games": 49,
-        "passing_yards_per_game": 247.0,
-        "passing_tds_per_game": 1.9,
-        "completions_per_game": 21.0,
-        "rushing_yards_per_game": 23.5
-      },
-      {
         "team": "TB",
-        "rank": 6,
+        "rank": 5,
         "label": "Smash",
         "games": 49,
         "passing_yards_per_game": 247.0,
         "passing_tds_per_game": 1.5,
         "completions_per_game": 21.9,
         "rushing_yards_per_game": 14.9
+      },
+      {
+        "team": "DAL",
+        "rank": 6,
+        "label": "Smash",
+        "games": 49,
+        "passing_yards_per_game": 247.0,
+        "passing_tds_per_game": 1.9,
+        "completions_per_game": 21.0,
+        "rushing_yards_per_game": 23.5
       },
       {
         "team": "CIN",
@@ -841,24 +841,24 @@
         "receiving_tds_per_game": 0.9
       },
       {
-        "team": "BUF",
-        "rank": 20,
-        "label": "Tough",
-        "games": 49,
-        "receiving_yards_per_game": 142.1,
-        "receptions_per_game": 11.2,
-        "targets_per_game": 18.5,
-        "receiving_tds_per_game": 0.9
-      },
-      {
         "team": "HOU",
-        "rank": 21,
+        "rank": 20,
         "label": "Tough",
         "games": 49,
         "receiving_yards_per_game": 142.1,
         "receptions_per_game": 10.0,
         "targets_per_game": 17.8,
         "receiving_tds_per_game": 0.7
+      },
+      {
+        "team": "BUF",
+        "rank": 21,
+        "label": "Tough",
+        "games": 49,
+        "receiving_yards_per_game": 142.1,
+        "receptions_per_game": 11.2,
+        "targets_per_game": 18.5,
+        "receiving_tds_per_game": 0.9
       },
       {
         "team": "NO",
@@ -1103,18 +1103,8 @@
         "receiving_tds_per_game": 0.4
       },
       {
-        "team": "SEA",
-        "rank": 14,
-        "label": "Neutral",
-        "games": 49,
-        "receiving_yards_per_game": 53.0,
-        "receptions_per_game": 5.5,
-        "targets_per_game": 7.9,
-        "receiving_tds_per_game": 0.3
-      },
-      {
         "team": "CAR",
-        "rank": 15,
+        "rank": 14,
         "label": "Neutral",
         "games": 49,
         "receiving_yards_per_game": 53.0,
@@ -1123,24 +1113,34 @@
         "receiving_tds_per_game": 0.4
       },
       {
-        "team": "NE",
-        "rank": 16,
+        "team": "SEA",
+        "rank": 15,
         "label": "Neutral",
-        "games": 48,
-        "receiving_yards_per_game": 51.8,
-        "receptions_per_game": 5.3,
+        "games": 49,
+        "receiving_yards_per_game": 53.0,
+        "receptions_per_game": 5.5,
         "targets_per_game": 7.9,
         "receiving_tds_per_game": 0.3
       },
       {
         "team": "PIT",
-        "rank": 17,
+        "rank": 16,
         "label": "Neutral",
         "games": 49,
         "receiving_yards_per_game": 51.8,
         "receptions_per_game": 5.0,
         "targets_per_game": 7.0,
         "receiving_tds_per_game": 0.4
+      },
+      {
+        "team": "NE",
+        "rank": 17,
+        "label": "Neutral",
+        "games": 48,
+        "receiving_yards_per_game": 51.8,
+        "receptions_per_game": 5.3,
+        "targets_per_game": 7.9,
+        "receiving_tds_per_game": 0.3
       },
       {
         "team": "LAC",
