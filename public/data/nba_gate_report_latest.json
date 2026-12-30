@@ -1,10 +1,10 @@
 {
   "result": "PASS",
   "file": "E:\\Betrilo\\NBA\\outputs\\site\\nba_player_projections_latest.json",
-  "run_at": "2026-12-30T15:16:07.033024+00:00",
+  "run_at": "2026-12-30T22:46:24.809097+00:00",
   "slate_date": "2026-12-30",
   "today_et": "2026-12-30",
-  "player_count": 120,
+  "player_count": 116,
   "game_count": 6,
   "checks": {
     "1_slate_date_and_sample": {
@@ -41,7 +41,7 @@
       "passed": true,
       "dropped": [],
       "exempted": [],
-      "players_checked": 101,
+      "players_checked": 96,
       "players_dropped": 0
     },
     "7_integrity": {
@@ -52,7 +52,7 @@
     },
     "6_7_systemic_guard": {
       "passed": true,
-      "total_players": 120,
+      "total_players": 116,
       "players_dropped": 0,
       "drop_pct": 0.0,
       "threshold": 0.05
@@ -60,20 +60,20 @@
     "8_plausible_projections": {
       "passed": true,
       "issues": [],
-      "rotation_count": 120,
+      "rotation_count": 116,
       "median_rotation_pts": 9.0,
       "team_scores": {
-        "NOP": 101.0,
-        "DET": 107.0,
-        "WAS": 100.0,
-        "TOR": 99.0,
+        "NOP": 99.0,
+        "DET": 98.0,
+        "WAS": 94.0,
+        "TOR": 98.0,
         "BOS": 110.0,
         "CHI": 101.0,
-        "PHI": 99.0,
+        "PHI": 108.0,
         "PHX": 107.0,
-        "NYK": 111.0,
-        "UTA": 103.0,
-        "HOU": 100.0,
+        "NYK": 103.0,
+        "UTA": 102.0,
+        "HOU": 101.0,
         "GSW": 101.0
       },
       "zero_pts_pct": 0.0,
@@ -93,7 +93,7 @@
       "passed": true,
       "over_count": 0,
       "under_count": 0,
-      "no_line_count": 120,
+      "no_line_count": 116,
       "dominant_side": "N/A",
       "dominant_pct": 0.0,
       "warn_threshold": 0.7,
