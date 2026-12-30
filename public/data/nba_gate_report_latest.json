@@ -1,7 +1,7 @@
 {
   "result": "PASS",
   "file": "E:\\Betrilo\\NBA\\outputs\\site\\nba_player_projections_latest.json",
-  "run_at": "2026-12-30T14:02:04.602585+00:00",
+  "run_at": "2026-12-30T15:16:07.033024+00:00",
   "slate_date": "2026-12-30",
   "today_et": "2026-12-30",
   "player_count": 120,
@@ -20,6 +20,11 @@
     },
     "3_game_coverage": {
       "passed": true,
+      "issues": []
+    },
+    "4a_injury_feed_valid": {
+      "passed": true,
+      "is_live_run": true,
       "issues": []
     },
     "4_no_out_players": {
@@ -63,7 +68,7 @@
         "WAS": 100.0,
         "TOR": 99.0,
         "BOS": 110.0,
-        "CHI": 100.0,
+        "CHI": 101.0,
         "PHI": 99.0,
         "PHX": 107.0,
         "NYK": 111.0,
