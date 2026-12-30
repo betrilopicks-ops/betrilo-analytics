@@ -1,7 +1,7 @@
 {
   "result": "PASS",
   "file": "E:\\Betrilo\\NBA\\outputs\\site\\nba_player_projections_latest.json",
-  "run_at": "2026-12-30T13:20:43.330019+00:00",
+  "run_at": "2026-12-30T13:32:28.229377+00:00",
   "slate_date": "2026-12-30",
   "today_et": "2026-12-30",
   "player_count": 120,
@@ -36,14 +36,14 @@
       "passed": true,
       "dropped": [],
       "exempted": [],
-      "players_checked": 100,
+      "players_checked": 96,
       "players_dropped": 0
     },
     "7_integrity": {
       "passed": true,
       "issues": [],
       "players_dropped": 0,
-      "skipped_clamp_teams": 0
+      "skipped_clamp_teams": 10
     },
     "6_7_systemic_guard": {
       "passed": true,
@@ -55,25 +55,37 @@
     "8_plausible_projections": {
       "passed": true,
       "issues": [],
-      "rotation_count": 120,
+      "rotation_count": 100,
       "median_rotation_pts": 9.0,
       "team_scores": {
         "NOP": 101.0,
-        "DET": 107.0,
-        "WAS": 100.0,
-        "TOR": 99.0,
+        "DET": 100.0,
+        "TOR": 103.0,
         "BOS": 110.0,
-        "CHI": 110.0,
+        "CHI": 103.0,
         "PHI": 99.0,
-        "PHX": 107.0,
-        "NYK": 111.0,
+        "PHX": 97.0,
+        "NYK": 110.0,
         "UTA": 103.0,
         "HOU": 100.0,
-        "GSW": 99.0
+        "GSW": 100.0
       },
       "zero_pts_pct": 0.0,
-      "dropped_games": [],
-      "thin_teams": {}
+      "dropped_games": [
+        {
+          "game": "WAS@TOR",
+          "game_id": "21718392",
+          "reasons": [
+            "WAS: score=0<85"
+          ],
+          "label": "insufficient roster data"
+        }
+      ],
+      "thin_teams": {
+        "WAS": [
+          "score=0<85"
+        ]
+      }
     },
     "9_core_player_missing": {
       "passed": true,
@@ -82,7 +94,14 @@
     },
     "10_vegas_cal_clamp": {
       "passed": true,
-      "clamped_teams": []
+      "clamped_teams": [
+        {
+          "team": "WAS",
+          "raw_total": 89.0,
+          "calibrated_total": 109.0,
+          "scale": 1.1
+        }
+      ]
     },
     "11_one_side": {
       "passed": true,
@@ -116,7 +135,14 @@
   "matchups_checks": {
     "slate_date_match": true,
     "game_count_before": 6,
-    "game_count_after": 6,
-    "dropped_games": []
+    "game_count_after": 5,
+    "dropped_games": [
+      {
+        "game": "WAS@TOR",
+        "reasons": [
+          "thin roster: WAS"
+        ]
+      }
+    ]
   }
 }
