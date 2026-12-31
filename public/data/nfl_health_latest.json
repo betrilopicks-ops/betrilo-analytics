@@ -1,32 +1,32 @@
 {
   "sport": "NFL",
-  "verdict": "ALL GOOD",
-  "headline": "All NFL surfaces current.",
-  "checked_at": "2026-12-31T09:55:14.705043",
+  "verdict": "ATTENTION NEEDED",
+  "headline": "sleeper_players_cache.json is 581m old \u2014 injury ingestor will reuse stale cache (not a fresh download)",
+  "checked_at": "2026-12-31T18:45:51.962932",
   "cadence_note": "NFL updates weekly (Wed/Thu/Fri). No games Tue-Wed is normal.",
   "surfaces": [
     {
       "name": "nfl_team_rankings",
       "status": "OK",
-      "last_updated": "2026-12-31T09:04:29.445739",
-      "age_hours": 0.8
+      "last_updated": "2026-12-31T18:45:16.785863",
+      "age_hours": 0.0
     },
     {
       "name": "nfl_schedule",
       "status": "OK",
-      "last_updated": "2026-12-31T09:54:41.866379",
+      "last_updated": "2026-12-31T18:45:18.322235",
       "age_hours": 0.0
     },
     {
       "name": "nfl_player_projections",
       "status": "OK",
-      "last_updated": "2026-12-31T09:54:48.416229",
+      "last_updated": "2026-12-31T18:45:24.939230",
       "age_hours": 0.0
     },
     {
       "name": "nfl_game_matchups",
       "status": "OK",
-      "last_updated": "2026-12-31T09:55:09.727476",
+      "last_updated": "2026-12-31T18:45:48.935054",
       "age_hours": 0.0
     },
     {
@@ -45,7 +45,7 @@
       "name": "gameday_staleness",
       "status": "OK",
       "detail": "Projections 0.0h old on game day \u2014 within 6h limit",
-      "generated_at": "2026-12-31T09:54:48.389997-05:00"
+      "generated_at": "2026-12-31T18:45:24.903580-05:00"
     },
     {
       "name": "refresh_ran",
@@ -54,8 +54,10 @@
     },
     {
       "name": "injury_cache",
-      "status": "OK",
-      "detail": "Cache is 51m old \u2014 fresh enough"
+      "status": "CACHE_REUSED",
+      "reason": "sleeper_players_cache.json is 581m old \u2014 injury ingestor will reuse stale cache (not a fresh download)",
+      "cache_mtime": "2026-12-31T09:04:24.898847",
+      "checked_at": "2026-12-31T18:45:51.962902"
     }
   ]
 }
