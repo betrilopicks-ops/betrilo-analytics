@@ -1,7 +1,7 @@
 {
   "result": "PASS",
   "file": "E:\\Betrilo\\NBA\\outputs\\site\\nba_player_projections_latest.json",
-  "run_at": "2026-12-31T12:05:06.125760+00:00",
+  "run_at": "2026-12-31T15:16:28.032805+00:00",
   "slate_date": "2026-12-31",
   "today_et": "2026-12-31",
   "player_count": 178,
@@ -16,7 +16,11 @@
     "2_game_count": {
       "passed": true,
       "json_games": 9,
-      "scoreboard_games": 9
+      "scoreboard_games": 9,
+      "gate_dropped_pre_tip": 0,
+      "gate_dropped_games": [
+        "21718398"
+      ]
     },
     "3_game_coverage": {
       "passed": true,
@@ -49,7 +53,7 @@
         }
       ],
       "exempted": [],
-      "players_checked": 126,
+      "players_checked": 127,
       "players_dropped": 1
     },
     "7_integrity": {
@@ -71,7 +75,7 @@
       "rotation_count": 158,
       "median_rotation_pts": 8.0,
       "team_scores": {
-        "SAS": 94.0,
+        "SAS": 93.0,
         "CHA": 93.0,
         "ATL": 108.0,
         "LAC": 105.0,
@@ -94,6 +98,7 @@
         {
           "game": "MIL@ATL",
           "game_id": "21718398",
+          "game_time": "3:00 PM ET",
           "reasons": [
             "MIL: score=0<85"
           ],
@@ -123,7 +128,7 @@
       ]
     },
     "11_one_side": {
-      "passed": true,
+      "passed": null,
       "over_count": 0,
       "under_count": 0,
       "no_line_count": 178,
@@ -131,23 +136,23 @@
       "dominant_pct": 0.0,
       "warn_threshold": 0.7,
       "block_threshold": 0.9,
-      "note": "OK"
+      "note": "NOT CHECKED \u2014 market_pts_line absent from all players"
     },
     "12_signed_avg_gap": {
-      "passed": true,
+      "passed": null,
       "signed_avg_gap": 0.0,
       "n_players": 0,
       "warn_threshold": 2.0,
       "block_threshold": 3.5,
-      "note": "OK"
+      "note": "NOT CHECKED \u2014 market_pts_line absent from all players"
     },
     "13_signed_game_total": {
-      "passed": true,
+      "passed": null,
       "signed_avg_diff": 0.0,
       "n_games": 0,
       "warn_threshold": 5.0,
       "block_threshold": 8.0,
-      "note": "OK"
+      "note": "NOT CHECKED \u2014 market_total absent from nba_matchups_latest.json"
     }
   },
   "failures": [],
