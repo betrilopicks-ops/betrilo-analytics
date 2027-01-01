@@ -1,24 +1,26 @@
 {
   "result": "PASS",
   "file": "E:\\Betrilo\\NBA\\outputs\\site\\nba_player_projections_latest.json",
-  "run_at": "2026-12-31T22:46:51.382567+00:00",
-  "slate_date": "2026-12-31",
-  "today_et": "2026-12-31",
-  "player_count": 158,
-  "game_count": 8,
+  "run_at": "2027-01-01T12:03:50.910847+00:00",
+  "slate_date": "2027-01-01",
+  "today_et": "2027-01-01",
+  "player_count": 117,
+  "game_count": 6,
   "checks": {
     "1_slate_date_and_sample": {
       "passed": true,
-      "slate_date": "2026-12-31",
-      "expected_date": "2026-12-31",
+      "slate_date": "2027-01-01",
+      "expected_date": "2027-01-01",
       "is_sample": false
     },
     "2_game_count": {
       "passed": true,
-      "json_games": 8,
-      "scoreboard_games": 9,
-      "gate_dropped_pre_tip": 1,
-      "gate_dropped_games": []
+      "json_games": 6,
+      "scoreboard_games": 6,
+      "gate_dropped_pre_tip": 0,
+      "gate_dropped_games": [
+        "21718407"
+      ]
     },
     "3_game_coverage": {
       "passed": true,
@@ -41,58 +43,59 @@
     },
     "6_prior_season_cap": {
       "passed": true,
-      "dropped": [
-        {
-          "player": "Jared McCain",
-          "player_id": "1028027372",
-          "proj_pts": 25.0,
-          "avg_pts": 8.6,
-          "ratio": 2.9
-        }
-      ],
+      "dropped": [],
       "exempted": [],
-      "players_checked": 118,
-      "players_dropped": 1
+      "players_checked": 88,
+      "players_dropped": 0
     },
     "7_integrity": {
       "passed": true,
       "issues": [],
       "players_dropped": 0,
-      "skipped_clamp_teams": 0
+      "skipped_clamp_teams": 9
     },
     "6_7_systemic_guard": {
       "passed": true,
-      "total_players": 158,
-      "players_dropped": 1,
-      "drop_pct": 0.006,
+      "total_players": 117,
+      "players_dropped": 0,
+      "drop_pct": 0.0,
       "threshold": 0.05
     },
     "8_plausible_projections": {
       "passed": true,
       "issues": [],
-      "rotation_count": 158,
-      "median_rotation_pts": 8.0,
+      "rotation_count": 98,
+      "median_rotation_pts": 9.0,
       "team_scores": {
-        "BKN": 102.0,
-        "SAC": 99.0,
-        "LAL": 103.0,
-        "NOP": 98.0,
-        "MIA": 109.0,
-        "OKC": 106.0,
-        "NYK": 96.0,
-        "PHX": 101.0,
-        "SAS": 93.0,
-        "CHA": 93.0,
-        "LAC": 105.0,
-        "CLE": 105.0,
-        "ORL": 106.0,
-        "IND": 104.0,
-        "DEN": 105.0,
-        "MIN": 105.0
+        "SAS": 100.0,
+        "ORL": 100.0,
+        "DET": 98.0,
+        "LAC": 106.0,
+        "TOR": 99.0,
+        "PHI": 103.0,
+        "MIL": 104.0,
+        "DAL": 100.0,
+        "HOU": 101.0,
+        "BOS": 104.0,
+        "UTA": 103.0
       },
       "zero_pts_pct": 0.0,
-      "dropped_games": [],
-      "thin_teams": {}
+      "dropped_games": [
+        {
+          "game": "SAS@WAS",
+          "game_id": "21718407",
+          "game_time": "5:00 PM ET",
+          "reasons": [
+            "WAS: score=0<85"
+          ],
+          "label": "insufficient roster data"
+        }
+      ],
+      "thin_teams": {
+        "WAS": [
+          "score=0<85"
+        ]
+      }
     },
     "9_core_player_missing": {
       "passed": true,
@@ -101,13 +104,20 @@
     },
     "10_vegas_cal_clamp": {
       "passed": true,
-      "clamped_teams": []
+      "clamped_teams": [
+        {
+          "team": "WAS",
+          "raw_total": 84.0,
+          "calibrated_total": 103.0,
+          "scale": 1.1
+        }
+      ]
     },
     "11_one_side": {
       "passed": null,
       "over_count": 0,
       "under_count": 0,
-      "no_line_count": 158,
+      "no_line_count": 117,
       "dominant_side": "N/A",
       "dominant_pct": 0.0,
       "warn_threshold": 0.7,
@@ -134,8 +144,15 @@
   "failures": [],
   "matchups_checks": {
     "slate_date_match": true,
-    "game_count_before": 8,
-    "game_count_after": 8,
-    "dropped_games": []
+    "game_count_before": 6,
+    "game_count_after": 5,
+    "dropped_games": [
+      {
+        "game": "SAS@WAS",
+        "reasons": [
+          "thin roster: WAS"
+        ]
+      }
+    ]
   }
 }
