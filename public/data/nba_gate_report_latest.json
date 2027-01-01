@@ -1,11 +1,11 @@
 {
   "result": "PASS",
   "file": "E:\\Betrilo\\NBA\\outputs\\site\\nba_player_projections_latest.json",
-  "run_at": "2027-01-01T15:16:12.150921+00:00",
+  "run_at": "2027-01-01T22:46:29.070620+00:00",
   "slate_date": "2027-01-01",
   "today_et": "2027-01-01",
-  "player_count": 116,
-  "game_count": 6,
+  "player_count": 96,
+  "game_count": 5,
   "checks": {
     "1_slate_date_and_sample": {
       "passed": true,
@@ -15,11 +15,10 @@
     },
     "2_game_count": {
       "passed": true,
-      "json_games": 6,
+      "json_games": 5,
       "scoreboard_games": 6,
-      "gate_dropped_pre_tip": 0,
+      "gate_dropped_pre_tip": 1,
       "gate_dropped_games": [
-        "21718407",
         "21718411"
       ]
     },
@@ -46,18 +45,18 @@
       "passed": true,
       "dropped": [],
       "exempted": [],
-      "players_checked": 79,
+      "players_checked": 71,
       "players_dropped": 0
     },
     "7_integrity": {
       "passed": true,
       "issues": [],
       "players_dropped": 0,
-      "skipped_clamp_teams": 18
+      "skipped_clamp_teams": 8
     },
     "6_7_systemic_guard": {
       "passed": true,
-      "total_players": 116,
+      "total_players": 96,
       "players_dropped": 0,
       "drop_pct": 0.0,
       "threshold": 0.05
@@ -68,28 +67,18 @@
       "rotation_count": 78,
       "median_rotation_pts": 9.0,
       "team_scores": {
-        "SAS": 98.0,
         "ORL": 100.0,
         "DET": 98.0,
-        "LAC": 106.0,
+        "LAC": 101.0,
         "TOR": 99.0,
         "PHI": 104.0,
-        "MIL": 104.0,
-        "HOU": 101.0,
-        "BOS": 104.0,
-        "UTA": 103.0
+        "MIL": 105.0,
+        "HOU": 100.0,
+        "BOS": 103.0,
+        "UTA": 102.0
       },
       "zero_pts_pct": 0.0,
       "dropped_games": [
-        {
-          "game": "SAS@WAS",
-          "game_id": "21718407",
-          "game_time": "5:00 PM ET",
-          "reasons": [
-            "WAS: score=0<85"
-          ],
-          "label": "insufficient roster data"
-        },
         {
           "game": "DAL@HOU",
           "game_id": "21718411",
@@ -102,9 +91,6 @@
       ],
       "thin_teams": {
         "DAL": [
-          "score=0<85"
-        ],
-        "WAS": [
           "score=0<85"
         ]
       }
@@ -120,7 +106,7 @@
         {
           "team": "WAS",
           "raw_total": 86.0,
-          "calibrated_total": 104.0,
+          "calibrated_total": 105.0,
           "scale": 1.1
         },
         {
@@ -135,7 +121,7 @@
       "passed": null,
       "over_count": 0,
       "under_count": 0,
-      "no_line_count": 116,
+      "no_line_count": 96,
       "dominant_side": "N/A",
       "dominant_pct": 0.0,
       "warn_threshold": 0.7,
@@ -163,14 +149,8 @@
   "matchups_checks": {
     "slate_date_match": true,
     "game_count_before": 6,
-    "game_count_after": 4,
+    "game_count_after": 5,
     "dropped_games": [
-      {
-        "game": "SAS@WAS",
-        "reasons": [
-          "thin roster: WAS"
-        ]
-      },
       {
         "game": "DAL@HOU",
         "reasons": [
