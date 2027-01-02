@@ -1,10 +1,10 @@
 {
   "result": "PASS",
   "file": "E:\\Betrilo\\NBA\\outputs\\site\\nba_player_projections_latest.json",
-  "run_at": "2027-01-02T12:05:23.001222+00:00",
+  "run_at": "2027-01-02T15:16:48.692087+00:00",
   "slate_date": "2027-01-02",
   "today_et": "2027-01-02",
-  "player_count": 198,
+  "player_count": 199,
   "game_count": 10,
   "checks": {
     "1_slate_date_and_sample": {
@@ -83,7 +83,7 @@
     },
     "6_7_systemic_guard": {
       "passed": true,
-      "total_players": 198,
+      "total_players": 199,
       "players_dropped": 1,
       "drop_pct": 0.005,
       "threshold": 0.05
@@ -91,12 +91,12 @@
     "8_plausible_projections": {
       "passed": true,
       "issues": [],
-      "rotation_count": 198,
+      "rotation_count": 199,
       "median_rotation_pts": 8.0,
       "team_scores": {
         "CLE": 98.0,
         "CHA": 100.0,
-        "NYK": 103.0,
+        "NYK": 104.0,
         "DEN": 109.0,
         "MIN": 110.0,
         "IND": 104.0,
@@ -109,10 +109,10 @@
         "UTA": 108.0,
         "OKC": 105.0,
         "BKN": 108.0,
-        "GSW": 104.0,
+        "GSW": 103.0,
         "SAC": 104.0,
         "PHX": 105.0,
-        "BOS": 99.0,
+        "BOS": 100.0,
         "POR": 99.0
       },
       "zero_pts_pct": 0.0,
@@ -132,7 +132,7 @@
       "passed": null,
       "over_count": 0,
       "under_count": 0,
-      "no_line_count": 198,
+      "no_line_count": 199,
       "dominant_side": "N/A",
       "dominant_pct": 0.0,
       "warn_threshold": 0.7,
