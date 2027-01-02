@@ -1,26 +1,24 @@
 {
   "result": "PASS",
   "file": "E:\\Betrilo\\NBA\\outputs\\site\\nba_player_projections_latest.json",
-  "run_at": "2027-01-01T22:46:29.070620+00:00",
-  "slate_date": "2027-01-01",
-  "today_et": "2027-01-01",
-  "player_count": 96,
-  "game_count": 5,
+  "run_at": "2027-01-02T12:05:23.001222+00:00",
+  "slate_date": "2027-01-02",
+  "today_et": "2027-01-02",
+  "player_count": 198,
+  "game_count": 10,
   "checks": {
     "1_slate_date_and_sample": {
       "passed": true,
-      "slate_date": "2027-01-01",
-      "expected_date": "2027-01-01",
+      "slate_date": "2027-01-02",
+      "expected_date": "2027-01-02",
       "is_sample": false
     },
     "2_game_count": {
       "passed": true,
-      "json_games": 5,
-      "scoreboard_games": 6,
-      "gate_dropped_pre_tip": 1,
-      "gate_dropped_games": [
-        "21718411"
-      ]
+      "json_games": 10,
+      "scoreboard_games": 10,
+      "gate_dropped_pre_tip": 0,
+      "gate_dropped_games": []
     },
     "3_game_coverage": {
       "passed": true,
@@ -38,62 +36,88 @@
     },
     "5_plausibility": {
       "passed": true,
-      "violations": [],
-      "players_dropped": 0
+      "violations": [
+        {
+          "player": "Cooper Flagg",
+          "player_id": "1057262088",
+          "stat": "proj_ast",
+          "value": 16.0,
+          "range": "0-15"
+        }
+      ],
+      "players_dropped": 1
     },
     "6_prior_season_cap": {
       "passed": true,
       "dropped": [],
-      "exempted": [],
-      "players_checked": 71,
+      "exempted": [
+        {
+          "player": "Terrence Shannon Jr.",
+          "player_id": "1028028501",
+          "proj_pts": 17.0,
+          "avg_pts": 6.7,
+          "ratio": 2.55,
+          "exempt": true,
+          "current_season_avg": 13.7,
+          "current_season_games": 23
+        },
+        {
+          "player": "Jared McCain",
+          "player_id": "1028027372",
+          "proj_pts": 23.0,
+          "avg_pts": 8.6,
+          "ratio": 2.66,
+          "exempt": true,
+          "current_season_avg": 16.6,
+          "current_season_games": 34
+        }
+      ],
+      "players_checked": 148,
       "players_dropped": 0
     },
     "7_integrity": {
       "passed": true,
       "issues": [],
       "players_dropped": 0,
-      "skipped_clamp_teams": 8
+      "skipped_clamp_teams": 0
     },
     "6_7_systemic_guard": {
       "passed": true,
-      "total_players": 96,
-      "players_dropped": 0,
-      "drop_pct": 0.0,
+      "total_players": 198,
+      "players_dropped": 1,
+      "drop_pct": 0.005,
       "threshold": 0.05
     },
     "8_plausible_projections": {
       "passed": true,
       "issues": [],
-      "rotation_count": 78,
-      "median_rotation_pts": 9.0,
+      "rotation_count": 198,
+      "median_rotation_pts": 8.0,
       "team_scores": {
-        "ORL": 100.0,
-        "DET": 98.0,
-        "LAC": 101.0,
-        "TOR": 99.0,
-        "PHI": 104.0,
-        "MIL": 105.0,
-        "HOU": 100.0,
-        "BOS": 103.0,
-        "UTA": 102.0
+        "CLE": 98.0,
+        "CHA": 100.0,
+        "NYK": 103.0,
+        "DEN": 109.0,
+        "MIN": 110.0,
+        "IND": 104.0,
+        "MIA": 106.0,
+        "NOP": 109.0,
+        "DAL": 103.0,
+        "ATL": 102.0,
+        "LAL": 106.0,
+        "CHI": 110.0,
+        "UTA": 108.0,
+        "OKC": 105.0,
+        "BKN": 108.0,
+        "GSW": 104.0,
+        "SAC": 104.0,
+        "PHX": 105.0,
+        "BOS": 99.0,
+        "POR": 99.0
       },
       "zero_pts_pct": 0.0,
-      "dropped_games": [
-        {
-          "game": "DAL@HOU",
-          "game_id": "21718411",
-          "game_time": "8:30 PM ET",
-          "reasons": [
-            "DAL: score=0<85"
-          ],
-          "label": "insufficient roster data"
-        }
-      ],
-      "thin_teams": {
-        "DAL": [
-          "score=0<85"
-        ]
-      }
+      "dropped_games": [],
+      "thin_teams": {}
     },
     "9_core_player_missing": {
       "passed": true,
@@ -102,26 +126,13 @@
     },
     "10_vegas_cal_clamp": {
       "passed": true,
-      "clamped_teams": [
-        {
-          "team": "WAS",
-          "raw_total": 86.0,
-          "calibrated_total": 105.0,
-          "scale": 1.1
-        },
-        {
-          "team": "DAL",
-          "raw_total": 88.0,
-          "calibrated_total": 106.0,
-          "scale": 1.1
-        }
-      ]
+      "clamped_teams": []
     },
     "11_one_side": {
       "passed": null,
       "over_count": 0,
       "under_count": 0,
-      "no_line_count": 96,
+      "no_line_count": 198,
       "dominant_side": "N/A",
       "dominant_pct": 0.0,
       "warn_threshold": 0.7,
@@ -148,15 +159,8 @@
   "failures": [],
   "matchups_checks": {
     "slate_date_match": true,
-    "game_count_before": 6,
-    "game_count_after": 5,
-    "dropped_games": [
-      {
-        "game": "DAL@HOU",
-        "reasons": [
-          "thin roster: DAL"
-        ]
-      }
-    ]
+    "game_count_before": 10,
+    "game_count_after": 10,
+    "dropped_games": []
   }
 }
